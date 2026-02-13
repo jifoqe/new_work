@@ -1,0 +1,48 @@
+[0.173s] Invoking command in '/home/u/work/build/ros2srrc_irb1200': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake /home/u/work/src/ros2_SimRealRobotControl/packages/ros2srrc_irb1200 -DCMAKE_INSTALL_PREFIX=/home/u/work/install/ros2srrc_irb1200
+[2.261s] -- The C compiler identification is GNU 11.4.0
+[2.261s] -- The CXX compiler identification is GNU 11.4.0
+[2.261s] -- Detecting C compiler ABI info
+[2.261s] -- Detecting C compiler ABI info - done
+[2.261s] -- Check for working C compiler: /usr/bin/cc - skipped
+[2.261s] -- Detecting C compile features
+[2.261s] -- Detecting C compile features - done
+[2.262s] -- Detecting CXX compiler ABI info
+[2.262s] -- Detecting CXX compiler ABI info - done
+[2.262s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.262s] -- Detecting CXX compile features
+[2.262s] -- Detecting CXX compile features - done
+[2.262s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.262s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[2.262s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.282s] -- Added test 'copyright' to check source files copyright and LICENSE
+[2.283s] -- Added test 'lint_cmake' to check CMake code style
+[2.290s] -- Added test 'xmllint' to check XML markup files
+[2.298s] -- Configuring done
+[2.306s] -- Generating done
+[2.306s] -- Build files have been written to: /home/u/work/build/ros2srrc_irb1200
+[2.325s] Invoked command in '/home/u/work/build/ros2srrc_irb1200' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake /home/u/work/src/ros2_SimRealRobotControl/packages/ros2srrc_irb1200 -DCMAKE_INSTALL_PREFIX=/home/u/work/install/ros2srrc_irb1200
+[2.326s] Invoking command in '/home/u/work/build/ros2srrc_irb1200': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --build /home/u/work/build/ros2srrc_irb1200 -- -j20 -l20
+[3.906s] Invoked command in '/home/u/work/build/ros2srrc_irb1200' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --build /home/u/work/build/ros2srrc_irb1200 -- -j20 -l20
+[3.907s] Invoking command in '/home/u/work/build/ros2srrc_irb1200': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --install /home/u/work/build/ros2srrc_irb1200
+[3.992s] -- Install configuration: ""
+[3.992s] -- Installing: /home/u/work/install/ros2srrc_irb1200/share/ros2srrc_irb1200/config
+[3.992s] -- Installing: /home/u/work/install/ros2srrc_irb1200/share/ros2srrc_irb1200/config/configurations.yaml
+[3.992s] -- Installing: /home/u/work/install/ros2srrc_irb1200/share/ros2srrc_irb1200/urdf
+[3.992s] -- Installing: /home/u/work/install/ros2srrc_irb1200/share/ros2srrc_irb1200/urdf/irb1200_egp64.urdf.xacro
+[3.992s] -- Installing: /home/u/work/install/ros2srrc_irb1200/share/ros2srrc_irb1200/urdf/irb1200.urdf.xacro
+[3.992s] -- Installing: /home/u/work/install/ros2srrc_irb1200/share/ament_index/resource_index/package_run_dependencies/ros2srrc_irb1200
+[3.993s] -- Installing: /home/u/work/install/ros2srrc_irb1200/share/ament_index/resource_index/parent_prefix_path/ros2srrc_irb1200
+[3.993s] -- Installing: /home/u/work/install/ros2srrc_irb1200/share/ros2srrc_irb1200/environment/ament_prefix_path.sh
+[3.993s] -- Installing: /home/u/work/install/ros2srrc_irb1200/share/ros2srrc_irb1200/environment/ament_prefix_path.dsv
+[3.993s] -- Installing: /home/u/work/install/ros2srrc_irb1200/share/ros2srrc_irb1200/environment/path.sh
+[3.993s] -- Installing: /home/u/work/install/ros2srrc_irb1200/share/ros2srrc_irb1200/environment/path.dsv
+[3.993s] -- Installing: /home/u/work/install/ros2srrc_irb1200/share/ros2srrc_irb1200/local_setup.bash
+[3.993s] -- Installing: /home/u/work/install/ros2srrc_irb1200/share/ros2srrc_irb1200/local_setup.sh
+[3.993s] -- Installing: /home/u/work/install/ros2srrc_irb1200/share/ros2srrc_irb1200/local_setup.zsh
+[3.993s] -- Installing: /home/u/work/install/ros2srrc_irb1200/share/ros2srrc_irb1200/local_setup.dsv
+[3.993s] -- Installing: /home/u/work/install/ros2srrc_irb1200/share/ros2srrc_irb1200/package.dsv
+[3.993s] -- Installing: /home/u/work/install/ros2srrc_irb1200/share/ament_index/resource_index/packages/ros2srrc_irb1200
+[3.993s] -- Installing: /home/u/work/install/ros2srrc_irb1200/share/ros2srrc_irb1200/cmake/ros2srrc_irb1200Config.cmake
+[3.994s] -- Installing: /home/u/work/install/ros2srrc_irb1200/share/ros2srrc_irb1200/cmake/ros2srrc_irb1200Config-version.cmake
+[3.994s] -- Installing: /home/u/work/install/ros2srrc_irb1200/share/ros2srrc_irb1200/package.xml
+[4.049s] Invoked command in '/home/u/work/build/ros2srrc_irb1200' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --install /home/u/work/build/ros2srrc_irb1200

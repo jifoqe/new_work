@@ -1,0 +1,23 @@
+[35m[1mConsolidate compiler generated dependencies of target abb_egm_rws_managers[0m
+[ 14%] [32mBuilding CXX object CMakeFiles/abb_egm_rws_managers.dir/src/system_data_parser.cpp.o[0m
+[ 28%] [32mBuilding CXX object CMakeFiles/abb_egm_rws_managers.dir/src/rws_manager.cpp.o[0m
+[ 42%] [32m[1mLinking CXX shared library libabb_egm_rws_managers.so[0m
+[100%] Built target abb_egm_rws_managers
+-- Install configuration: "RelWithDebInfo"
+-- Installing: /home/u/work/install/abb_egm_rws_managers/include
+-- Installing: /home/u/work/install/abb_egm_rws_managers/include/abb_egm_rws_managers
+-- Installing: /home/u/work/install/abb_egm_rws_managers/include/abb_egm_rws_managers/utilities.h
+-- Installing: /home/u/work/install/abb_egm_rws_managers/include/abb_egm_rws_managers/egm_manager.h
+-- Installing: /home/u/work/install/abb_egm_rws_managers/include/abb_egm_rws_managers/rws_manager.h
+-- Installing: /home/u/work/install/abb_egm_rws_managers/include/abb_egm_rws_managers/system_data_parser.h
+-- Installing: /home/u/work/install/abb_egm_rws_managers/include/abb_egm_rws_managers/data_containers.h
+-- Installing: /home/u/work/install/abb_egm_rws_managers/include/abb_egm_rws_managers/robot_controller_description.proto
+-- Installing: /home/u/work/install/abb_egm_rws_managers/include/abb_egm_rws_managers/robot_controller_description.pb.h
+-- Installing: /home/u/work/install/abb_egm_rws_managers/include/abb_egm_rws_managers/abb_egm_rws_managers_export.h
+-- Installing: /home/u/work/install/abb_egm_rws_managers/share/abb_egm_rws_managers/abb_egm_rws_managersConfig.cmake
+-- Installing: /home/u/work/install/abb_egm_rws_managers/share/abb_egm_rws_managers/abb_egm_rws_managersConfigVersion.cmake
+-- Installing: /home/u/work/install/abb_egm_rws_managers/share/abb_egm_rws_managers/package.xml
+-- Installing: /home/u/work/install/abb_egm_rws_managers/lib/libabb_egm_rws_managers.so
+-- Set runtime path of "/home/u/work/install/abb_egm_rws_managers/lib/libabb_egm_rws_managers.so" to ""
+-- Installing: /home/u/work/install/abb_egm_rws_managers/share/abb_egm_rws_managers/abb_egm_rws_managersTargets.cmake
+-- Installing: /home/u/work/install/abb_egm_rws_managers/share/abb_egm_rws_managers/abb_egm_rws_managersTargets-relwithdebinfo.cmake

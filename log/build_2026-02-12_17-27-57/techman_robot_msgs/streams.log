@@ -1,0 +1,234 @@
+[0.049s] Invoking command in '/home/u/work/build/techman_robot_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake /home/u/work/src/tmr_ros2/techman_robot_msgs -DCMAKE_INSTALL_PREFIX=/home/u/work/install/techman_robot_msgs
+[0.775s] -- The C compiler identification is GNU 11.4.0
+[0.775s] -- The CXX compiler identification is GNU 11.4.0
+[0.775s] -- Detecting C compiler ABI info
+[0.775s] -- Detecting C compiler ABI info - done
+[0.775s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.775s] -- Detecting C compile features
+[0.775s] -- Detecting C compile features - done
+[0.775s] -- Detecting CXX compiler ABI info
+[0.775s] -- Detecting CXX compiler ABI info - done
+[0.775s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.775s] -- Detecting CXX compile features
+[0.775s] -- Detecting CXX compile features - done
+[0.775s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.775s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.775s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.776s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.776s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.814s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.860s] -- Found action_msgs: 1.2.2 (/opt/ros/humble/share/action_msgs/cmake)
+[0.909s] -- Found std_msgs: 4.9.0 (/opt/ros/humble/share/std_msgs/cmake)
+[0.922s] -- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[1.426s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.761s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.210s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.281s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[2.283s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[2.330s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[2.330s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[2.330s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[2.330s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[2.356s] -- Found PythonExtra: .so  
+[2.500s] -- Configuring done
+[2.534s] -- Generating done
+[2.542s] -- Build files have been written to: /home/u/work/build/techman_robot_msgs
+[2.778s] Invoked command in '/home/u/work/build/techman_robot_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake /home/u/work/src/tmr_ros2/techman_robot_msgs -DCMAKE_INSTALL_PREFIX=/home/u/work/install/techman_robot_msgs
+[2.783s] Invoking command in '/home/u/work/build/techman_robot_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --build /home/u/work/build/techman_robot_msgs -- -j20 -l20
+[2.893s] [  3%] [34m[1mGenerating C code for ROS interfaces[0m
+[2.916s] [  6%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[2.923s] [  6%] Built target ament_cmake_python_copy_techman_robot_msgs
+[3.453s] [  9%] [32mBuilding C object CMakeFiles/techman_robot_msgs__rosidl_generator_c.dir/rosidl_generator_c/techman_robot_msgs/srv/detail/techman_robot_command__functions.c.o[0m
+[3.576s] running egg_info
+[3.582s] creating techman_robot_msgs.egg-info
+[3.582s] writing techman_robot_msgs.egg-info/PKG-INFO
+[3.582s] writing dependency_links to techman_robot_msgs.egg-info/dependency_links.txt
+[3.582s] writing top-level names to techman_robot_msgs.egg-info/top_level.txt
+[3.582s] writing manifest file 'techman_robot_msgs.egg-info/SOURCES.txt'
+[3.587s] reading manifest file 'techman_robot_msgs.egg-info/SOURCES.txt'
+[3.590s] writing manifest file 'techman_robot_msgs.egg-info/SOURCES.txt'
+[3.643s] [ 12%] [32m[1mLinking C shared library libtechman_robot_msgs__rosidl_generator_c.so[0m
+[3.689s] [ 12%] Built target techman_robot_msgs__cpp
+[3.713s] [ 12%] Built target techman_robot_msgs__rosidl_generator_c
+[3.721s] [ 16%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[3.730s] [ 19%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[3.733s] [ 19%] Built target ament_cmake_python_build_techman_robot_msgs_egg
+[3.733s] [ 22%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[3.745s] [ 25%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[3.756s] [ 29%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[3.781s] [ 32%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[4.168s] [ 35%] [32mBuilding CXX object CMakeFiles/techman_robot_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/techman_robot_msgs/srv/detail/dds_fastrtps/techman_robot_command__type_support.cpp.o[0m
+[4.384s] [ 38%] [32mBuilding CXX object CMakeFiles/techman_robot_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/techman_robot_msgs/srv/techman_robot_command__type_support.cpp.o[0m
+[4.428s] [ 41%] [32mBuilding CXX object CMakeFiles/techman_robot_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/techman_robot_msgs/srv/techman_robot_command__type_support.cpp.o[0m
+[4.517s] [ 45%] [32mBuilding CXX object CMakeFiles/techman_robot_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/techman_robot_msgs/srv/detail/techman_robot_command__type_support.cpp.o[0m
+[4.525s] [ 48%] [32mBuilding C object CMakeFiles/techman_robot_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/techman_robot_msgs/srv/detail/techman_robot_command__type_support.c.o[0m
+[4.533s] [ 51%] [32m[1mLinking CXX shared library libtechman_robot_msgs__rosidl_typesupport_c.so[0m
+[4.654s] [ 54%] [32m[1mLinking C shared library libtechman_robot_msgs__rosidl_typesupport_introspection_c.so[0m
+[4.690s] [ 54%] Built target techman_robot_msgs__rosidl_typesupport_c
+[4.714s] [ 58%] [32mBuilding CXX object CMakeFiles/techman_robot_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/techman_robot_msgs/srv/detail/techman_robot_command__type_support_c.cpp.o[0m
+[4.759s] [ 58%] Built target techman_robot_msgs__rosidl_typesupport_introspection_c
+[5.248s] [ 61%] [32m[1mLinking CXX shared library libtechman_robot_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[5.385s] [ 64%] [32m[1mLinking CXX shared library libtechman_robot_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[5.415s] [ 67%] [32m[1mLinking CXX shared library libtechman_robot_msgs__rosidl_typesupport_cpp.so[0m
+[5.441s] [ 67%] Built target techman_robot_msgs__rosidl_typesupport_fastrtps_cpp
+[5.512s] [ 67%] Built target techman_robot_msgs__rosidl_typesupport_cpp
+[5.534s] [ 67%] Built target techman_robot_msgs__rosidl_typesupport_introspection_cpp
+[5.727s] [ 70%] [32m[1mLinking CXX shared library libtechman_robot_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[5.939s] [ 70%] Built target techman_robot_msgs__rosidl_typesupport_fastrtps_c
+[5.989s] [ 70%] Built target techman_robot_msgs
+[6.032s] [ 74%] [34m[1mGenerating Python code for ROS interfaces[0m
+[6.828s] [ 74%] Built target techman_robot_msgs__py
+[6.868s] [ 77%] [32mBuilding C object CMakeFiles/techman_robot_msgs__rosidl_generator_py.dir/rosidl_generator_py/techman_robot_msgs/srv/_techman_robot_command_s.c.o[0m
+[7.103s] [ 80%] [32m[1mLinking C shared library rosidl_generator_py/techman_robot_msgs/libtechman_robot_msgs__rosidl_generator_py.so[0m
+[7.193s] [ 80%] Built target techman_robot_msgs__rosidl_generator_py
+[7.231s] [ 83%] [32mBuilding C object CMakeFiles/techman_robot_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/techman_robot_msgs/_techman_robot_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[7.240s] [ 87%] [32mBuilding C object CMakeFiles/techman_robot_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/techman_robot_msgs/_techman_robot_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[7.257s] [ 90%] [32mBuilding C object CMakeFiles/techman_robot_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/techman_robot_msgs/_techman_robot_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[7.495s] [ 93%] [32m[1mLinking C shared library rosidl_generator_py/techman_robot_msgs/techman_robot_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[7.506s] [ 96%] [32m[1mLinking C shared library rosidl_generator_py/techman_robot_msgs/techman_robot_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[7.511s] [100%] [32m[1mLinking C shared library rosidl_generator_py/techman_robot_msgs/techman_robot_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[7.605s] [100%] Built target techman_robot_msgs__rosidl_typesupport_c__pyext
+[7.613s] [100%] Built target techman_robot_msgs__rosidl_typesupport_fastrtps_c__pyext
+[7.627s] [100%] Built target techman_robot_msgs__rosidl_typesupport_introspection_c__pyext
+[7.670s] Invoked command in '/home/u/work/build/techman_robot_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --build /home/u/work/build/techman_robot_msgs -- -j20 -l20
+[7.670s] Invoking command in '/home/u/work/build/techman_robot_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --install /home/u/work/build/techman_robot_msgs
+[9.311s] -- Install configuration: ""
+[9.311s] -- Installing: /home/u/work/install/techman_robot_msgs/share/ament_index/resource_index/rosidl_interfaces/techman_robot_msgs
+[9.311s] -- Installing: /home/u/work/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs
+[9.311s] -- Installing: /home/u/work/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv
+[9.312s] -- Installing: /home/u/work/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv/techman_robot_command.h
+[9.312s] -- Installing: /home/u/work/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv/detail
+[9.312s] -- Installing: /home/u/work/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv/detail/techman_robot_command__type_support.h
+[9.312s] -- Installing: /home/u/work/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv/detail/techman_robot_command__functions.c
+[9.312s] -- Installing: /home/u/work/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv/detail/techman_robot_command__struct.h
+[9.312s] -- Installing: /home/u/work/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv/detail/techman_robot_command__functions.h
+[9.312s] -- Installing: /home/u/work/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/msg
+[9.312s] -- Installing: /home/u/work/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/msg/rosidl_generator_c__visibility_control.h
+[9.312s] -- Installing: /home/u/work/install/techman_robot_msgs/share/techman_robot_msgs/environment/library_path.sh
+[9.312s] -- Installing: /home/u/work/install/techman_robot_msgs/share/techman_robot_msgs/environment/library_path.dsv
+[9.312s] -- Installing: /home/u/work/install/techman_robot_msgs/lib/libtechman_robot_msgs__rosidl_generator_c.so
+[9.312s] -- Set runtime path of "/home/u/work/install/techman_robot_msgs/lib/libtechman_robot_msgs__rosidl_generator_c.so" to ""
+[9.312s] -- Up-to-date: /home/u/work/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs
+[9.312s] -- Up-to-date: /home/u/work/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv
+[9.312s] -- Up-to-date: /home/u/work/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv/detail
+[9.312s] -- Installing: /home/u/work/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv/detail/techman_robot_command__rosidl_typesupport_fastrtps_c.h
+[9.313s] -- Up-to-date: /home/u/work/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/msg
+[9.313s] -- Installing: /home/u/work/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[9.313s] -- Installing: /home/u/work/install/techman_robot_msgs/lib/libtechman_robot_msgs__rosidl_typesupport_fastrtps_c.so
+[9.313s] -- Set runtime path of "/home/u/work/install/techman_robot_msgs/lib/libtechman_robot_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[9.313s] -- Up-to-date: /home/u/work/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs
+[9.313s] -- Up-to-date: /home/u/work/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv
+[9.313s] -- Up-to-date: /home/u/work/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv/detail
+[9.313s] -- Installing: /home/u/work/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv/detail/techman_robot_command__type_support.c
+[9.313s] -- Installing: /home/u/work/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv/detail/techman_robot_command__rosidl_typesupport_introspection_c.h
+[9.313s] -- Up-to-date: /home/u/work/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/msg
+[9.313s] -- Installing: /home/u/work/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[9.313s] -- Installing: /home/u/work/install/techman_robot_msgs/lib/libtechman_robot_msgs__rosidl_typesupport_introspection_c.so
+[9.313s] -- Set runtime path of "/home/u/work/install/techman_robot_msgs/lib/libtechman_robot_msgs__rosidl_typesupport_introspection_c.so" to ""
+[9.313s] -- Installing: /home/u/work/install/techman_robot_msgs/lib/libtechman_robot_msgs__rosidl_typesupport_c.so
+[9.313s] -- Set runtime path of "/home/u/work/install/techman_robot_msgs/lib/libtechman_robot_msgs__rosidl_typesupport_c.so" to ""
+[9.313s] -- Up-to-date: /home/u/work/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs
+[9.314s] -- Up-to-date: /home/u/work/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv
+[9.314s] -- Installing: /home/u/work/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv/techman_robot_command.hpp
+[9.314s] -- Up-to-date: /home/u/work/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv/detail
+[9.314s] -- Installing: /home/u/work/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv/detail/techman_robot_command__struct.hpp
+[9.314s] -- Installing: /home/u/work/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv/detail/techman_robot_command__builder.hpp
+[9.314s] -- Installing: /home/u/work/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv/detail/techman_robot_command__type_support.hpp
+[9.314s] -- Installing: /home/u/work/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv/detail/techman_robot_command__traits.hpp
+[9.314s] -- Up-to-date: /home/u/work/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/msg
+[9.314s] -- Installing: /home/u/work/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[9.314s] -- Up-to-date: /home/u/work/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs
+[9.314s] -- Up-to-date: /home/u/work/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv
+[9.314s] -- Up-to-date: /home/u/work/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv/detail
+[9.314s] -- Installing: /home/u/work/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv/detail/dds_fastrtps
+[9.314s] -- Installing: /home/u/work/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv/detail/techman_robot_command__rosidl_typesupport_fastrtps_cpp.hpp
+[9.314s] -- Up-to-date: /home/u/work/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/msg
+[9.314s] -- Installing: /home/u/work/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[9.315s] -- Installing: /home/u/work/install/techman_robot_msgs/lib/libtechman_robot_msgs__rosidl_typesupport_fastrtps_cpp.so
+[9.318s] -- Set runtime path of "/home/u/work/install/techman_robot_msgs/lib/libtechman_robot_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[9.326s] -- Up-to-date: /home/u/work/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs
+[9.326s] -- Up-to-date: /home/u/work/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv
+[9.326s] -- Up-to-date: /home/u/work/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv/detail
+[9.326s] -- Installing: /home/u/work/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv/detail/techman_robot_command__type_support.cpp
+[9.326s] -- Installing: /home/u/work/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv/detail/techman_robot_command__rosidl_typesupport_introspection_cpp.hpp
+[9.326s] -- Installing: /home/u/work/install/techman_robot_msgs/lib/libtechman_robot_msgs__rosidl_typesupport_introspection_cpp.so
+[9.326s] -- Set runtime path of "/home/u/work/install/techman_robot_msgs/lib/libtechman_robot_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[9.326s] -- Installing: /home/u/work/install/techman_robot_msgs/lib/libtechman_robot_msgs__rosidl_typesupport_cpp.so
+[9.326s] -- Set runtime path of "/home/u/work/install/techman_robot_msgs/lib/libtechman_robot_msgs__rosidl_typesupport_cpp.so" to ""
+[9.326s] -- Installing: /home/u/work/install/techman_robot_msgs/share/techman_robot_msgs/environment/pythonpath.sh
+[9.326s] -- Installing: /home/u/work/install/techman_robot_msgs/share/techman_robot_msgs/environment/pythonpath.dsv
+[9.327s] -- Installing: /home/u/work/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs-1.0.0-py3.10.egg-info
+[9.327s] -- Installing: /home/u/work/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs-1.0.0-py3.10.egg-info/dependency_links.txt
+[9.327s] -- Installing: /home/u/work/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs-1.0.0-py3.10.egg-info/SOURCES.txt
+[9.327s] -- Installing: /home/u/work/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs-1.0.0-py3.10.egg-info/PKG-INFO
+[9.327s] -- Installing: /home/u/work/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs-1.0.0-py3.10.egg-info/top_level.txt
+[9.327s] -- Installing: /home/u/work/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs
+[9.327s] -- Installing: /home/u/work/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs/_techman_robot_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[9.327s] -- Installing: /home/u/work/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs/libtechman_robot_msgs__rosidl_generator_py.so
+[9.327s] -- Installing: /home/u/work/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs/srv
+[9.327s] -- Installing: /home/u/work/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs/srv/_techman_robot_command.py
+[9.327s] -- Installing: /home/u/work/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs/srv/__init__.py
+[9.327s] -- Installing: /home/u/work/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs/srv/_techman_robot_command_s.c
+[9.327s] -- Installing: /home/u/work/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs/__init__.py
+[9.327s] -- Installing: /home/u/work/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs/techman_robot_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[9.327s] -- Installing: /home/u/work/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs/_techman_robot_msgs_s.ep.rosidl_typesupport_c.c
+[9.327s] -- Installing: /home/u/work/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs/_techman_robot_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[9.328s] -- Installing: /home/u/work/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs/techman_robot_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[9.328s] -- Installing: /home/u/work/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs/techman_robot_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[9.328s] Listing '/home/u/work/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs'...
+[9.328s] Compiling '/home/u/work/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs/__init__.py'...
+[9.328s] Listing '/home/u/work/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs/srv'...
+[9.328s] Compiling '/home/u/work/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs/srv/__init__.py'...
+[9.328s] Compiling '/home/u/work/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs/srv/_techman_robot_command.py'...
+[9.328s] -- Installing: /home/u/work/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs/techman_robot_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[9.328s] -- Set runtime path of "/home/u/work/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs/techman_robot_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[9.328s] -- Installing: /home/u/work/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs/techman_robot_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[9.328s] -- Set runtime path of "/home/u/work/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs/techman_robot_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[9.328s] -- Installing: /home/u/work/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs/techman_robot_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[9.328s] -- Set runtime path of "/home/u/work/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs/techman_robot_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[9.328s] -- Installing: /home/u/work/install/techman_robot_msgs/lib/libtechman_robot_msgs__rosidl_generator_py.so
+[9.328s] -- Set runtime path of "/home/u/work/install/techman_robot_msgs/lib/libtechman_robot_msgs__rosidl_generator_py.so" to ""
+[9.328s] -- Installing: /home/u/work/install/techman_robot_msgs/share/techman_robot_msgs/srv/TechmanRobotCommand.idl
+[9.329s] -- Installing: /home/u/work/install/techman_robot_msgs/share/techman_robot_msgs/srv/TechmanRobotCommand.srv
+[9.329s] -- Installing: /home/u/work/install/techman_robot_msgs/share/techman_robot_msgs/srv/TechmanRobotCommand_Request.msg
+[9.329s] -- Installing: /home/u/work/install/techman_robot_msgs/share/techman_robot_msgs/srv/TechmanRobotCommand_Response.msg
+[9.329s] -- Installing: /home/u/work/install/techman_robot_msgs/share/ament_index/resource_index/package_run_dependencies/techman_robot_msgs
+[9.329s] -- Installing: /home/u/work/install/techman_robot_msgs/share/ament_index/resource_index/parent_prefix_path/techman_robot_msgs
+[9.329s] -- Installing: /home/u/work/install/techman_robot_msgs/share/techman_robot_msgs/environment/ament_prefix_path.sh
+[9.332s] -- Installing: /home/u/work/install/techman_robot_msgs/share/techman_robot_msgs/environment/ament_prefix_path.dsv
+[9.332s] -- Installing: /home/u/work/install/techman_robot_msgs/share/techman_robot_msgs/environment/path.sh
+[9.332s] -- Installing: /home/u/work/install/techman_robot_msgs/share/techman_robot_msgs/environment/path.dsv
+[9.332s] -- Installing: /home/u/work/install/techman_robot_msgs/share/techman_robot_msgs/local_setup.bash
+[9.332s] -- Installing: /home/u/work/install/techman_robot_msgs/share/techman_robot_msgs/local_setup.sh
+[9.332s] -- Installing: /home/u/work/install/techman_robot_msgs/share/techman_robot_msgs/local_setup.zsh
+[9.332s] -- Installing: /home/u/work/install/techman_robot_msgs/share/techman_robot_msgs/local_setup.dsv
+[9.333s] -- Installing: /home/u/work/install/techman_robot_msgs/share/techman_robot_msgs/package.dsv
+[9.333s] -- Installing: /home/u/work/install/techman_robot_msgs/share/ament_index/resource_index/packages/techman_robot_msgs
+[9.333s] -- Installing: /home/u/work/install/techman_robot_msgs/share/techman_robot_msgs/cmake/export_techman_robot_msgs__rosidl_generator_cExport.cmake
+[9.333s] -- Installing: /home/u/work/install/techman_robot_msgs/share/techman_robot_msgs/cmake/export_techman_robot_msgs__rosidl_generator_cExport-noconfig.cmake
+[9.333s] -- Installing: /home/u/work/install/techman_robot_msgs/share/techman_robot_msgs/cmake/export_techman_robot_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[9.333s] -- Installing: /home/u/work/install/techman_robot_msgs/share/techman_robot_msgs/cmake/export_techman_robot_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[9.333s] -- Installing: /home/u/work/install/techman_robot_msgs/share/techman_robot_msgs/cmake/techman_robot_msgs__rosidl_typesupport_introspection_cExport.cmake
+[9.333s] -- Installing: /home/u/work/install/techman_robot_msgs/share/techman_robot_msgs/cmake/techman_robot_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[9.333s] -- Installing: /home/u/work/install/techman_robot_msgs/share/techman_robot_msgs/cmake/techman_robot_msgs__rosidl_typesupport_cExport.cmake
+[9.333s] -- Installing: /home/u/work/install/techman_robot_msgs/share/techman_robot_msgs/cmake/techman_robot_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[9.333s] -- Installing: /home/u/work/install/techman_robot_msgs/share/techman_robot_msgs/cmake/export_techman_robot_msgs__rosidl_generator_cppExport.cmake
+[9.333s] -- Installing: /home/u/work/install/techman_robot_msgs/share/techman_robot_msgs/cmake/export_techman_robot_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[9.333s] -- Installing: /home/u/work/install/techman_robot_msgs/share/techman_robot_msgs/cmake/export_techman_robot_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[9.359s] -- Installing: /home/u/work/install/techman_robot_msgs/share/techman_robot_msgs/cmake/techman_robot_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[9.359s] -- Installing: /home/u/work/install/techman_robot_msgs/share/techman_robot_msgs/cmake/techman_robot_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[9.359s] -- Installing: /home/u/work/install/techman_robot_msgs/share/techman_robot_msgs/cmake/techman_robot_msgs__rosidl_typesupport_cppExport.cmake
+[9.360s] -- Installing: /home/u/work/install/techman_robot_msgs/share/techman_robot_msgs/cmake/techman_robot_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[9.360s] -- Installing: /home/u/work/install/techman_robot_msgs/share/techman_robot_msgs/cmake/export_techman_robot_msgs__rosidl_generator_pyExport.cmake
+[9.360s] -- Installing: /home/u/work/install/techman_robot_msgs/share/techman_robot_msgs/cmake/export_techman_robot_msgs__rosidl_generator_pyExport-noconfig.cmake
+[9.360s] -- Installing: /home/u/work/install/techman_robot_msgs/share/techman_robot_msgs/cmake/rosidl_cmake-extras.cmake
+[9.360s] -- Installing: /home/u/work/install/techman_robot_msgs/share/techman_robot_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[9.360s] -- Installing: /home/u/work/install/techman_robot_msgs/share/techman_robot_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[9.364s] -- Installing: /home/u/work/install/techman_robot_msgs/share/techman_robot_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[9.365s] -- Installing: /home/u/work/install/techman_robot_msgs/share/techman_robot_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[9.365s] -- Installing: /home/u/work/install/techman_robot_msgs/share/techman_robot_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[9.365s] -- Installing: /home/u/work/install/techman_robot_msgs/share/techman_robot_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[9.366s] -- Installing: /home/u/work/install/techman_robot_msgs/share/techman_robot_msgs/cmake/techman_robot_msgsConfig.cmake
+[9.366s] -- Installing: /home/u/work/install/techman_robot_msgs/share/techman_robot_msgs/cmake/techman_robot_msgsConfig-version.cmake
+[9.366s] -- Installing: /home/u/work/install/techman_robot_msgs/share/techman_robot_msgs/package.xml
+[9.433s] Invoked command in '/home/u/work/build/techman_robot_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --install /home/u/work/build/techman_robot_msgs

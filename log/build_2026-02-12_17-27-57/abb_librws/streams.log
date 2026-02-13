@@ -1,0 +1,52 @@
+[0.047s] Invoking command in '/home/u/work/build/abb_librws': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake /home/u/work/src/ABBDriver/abb_librws -DCMAKE_INSTALL_PREFIX=/home/u/work/install/abb_librws
+[0.124s] -- The CXX compiler identification is GNU 11.4.0
+[0.129s] -- Detecting CXX compiler ABI info
+[0.211s] -- Detecting CXX compiler ABI info - done
+[0.220s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.220s] -- Detecting CXX compile features
+[0.220s] -- Detecting CXX compile features - done
+[0.223s] -- Searching for Poco library...
+[0.257s] --   Found Poco!
+[0.257s] -- components found: Foundation, Net, Util, XML.
+[0.260s] -- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY
+[0.344s] -- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY - Success
+[0.345s] -- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY
+[0.431s] -- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY - Success
+[0.431s] -- Performing Test COMPILER_HAS_DEPRECATED_ATTR
+[0.521s] -- Performing Test COMPILER_HAS_DEPRECATED_ATTR - Success
+[0.522s] -- Configuring done
+[0.528s] -- Generating done
+[0.528s] -- Build files have been written to: /home/u/work/build/abb_librws
+[0.536s] Invoked command in '/home/u/work/build/abb_librws' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake /home/u/work/src/ABBDriver/abb_librws -DCMAKE_INSTALL_PREFIX=/home/u/work/install/abb_librws
+[0.538s] Invoking command in '/home/u/work/build/abb_librws': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --build /home/u/work/build/abb_librws -- -j20 -l20
+[0.843s] [ 14%] [32mBuilding CXX object CMakeFiles/abb_librws.dir/src/rws_common.cpp.o[0m
+[0.843s] [ 28%] [32mBuilding CXX object CMakeFiles/abb_librws.dir/src/rws_interface.cpp.o[0m
+[0.843s] [ 42%] [32mBuilding CXX object CMakeFiles/abb_librws.dir/src/rws_client.cpp.o[0m
+[0.843s] [ 57%] [32mBuilding CXX object CMakeFiles/abb_librws.dir/src/rws_rapid.cpp.o[0m
+[0.843s] [ 71%] [32mBuilding CXX object CMakeFiles/abb_librws.dir/src/rws_poco_client.cpp.o[0m
+[0.843s] [ 85%] [32mBuilding CXX object CMakeFiles/abb_librws.dir/src/rws_state_machine_interface.cpp.o[0m
+[2.506s] [100%] [32m[1mLinking CXX shared library libabb_librws.so[0m
+[2.716s] [100%] Built target abb_librws
+[2.863s] Invoked command in '/home/u/work/build/abb_librws' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --build /home/u/work/build/abb_librws -- -j20 -l20
+[2.864s] Invoking command in '/home/u/work/build/abb_librws': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --install /home/u/work/build/abb_librws
+[2.954s] -- Install configuration: ""
+[2.954s] -- Installing: /home/u/work/install/abb_librws/include
+[2.954s] -- Installing: /home/u/work/install/abb_librws/include/abb_librws
+[2.954s] -- Installing: /home/u/work/install/abb_librws/include/abb_librws/rws_common.h
+[2.954s] -- Installing: /home/u/work/install/abb_librws/include/abb_librws/rws_interface.h
+[2.954s] -- Installing: /home/u/work/install/abb_librws/include/abb_librws/rws_rapid.h
+[2.954s] -- Installing: /home/u/work/install/abb_librws/include/abb_librws/rws_poco_client.h
+[2.955s] -- Installing: /home/u/work/install/abb_librws/include/abb_librws/rws_cfg.h
+[2.955s] -- Installing: /home/u/work/install/abb_librws/include/abb_librws/rws_client.h
+[2.955s] -- Installing: /home/u/work/install/abb_librws/include/abb_librws/rws_state_machine_interface.h
+[2.955s] -- Installing: /home/u/work/install/abb_librws/include/abb_librws/abb_librws_export.h
+[2.955s] -- Installing: /home/u/work/install/abb_librws/share/abb_librws/cmake
+[2.955s] -- Installing: /home/u/work/install/abb_librws/share/abb_librws/cmake/README.md
+[2.955s] -- Installing: /home/u/work/install/abb_librws/share/abb_librws/cmake/FindPoco.cmake
+[2.955s] -- Installing: /home/u/work/install/abb_librws/lib/libabb_librws.so
+[2.955s] -- Installing: /home/u/work/install/abb_librws/share/abb_librws/abb_librwsConfig.cmake
+[2.955s] -- Installing: /home/u/work/install/abb_librws/share/abb_librws/abb_librwsConfigVersion.cmake
+[2.955s] -- Installing: /home/u/work/install/abb_librws/share/abb_librws/package.xml
+[2.955s] -- Installing: /home/u/work/install/abb_librws/share/abb_librws/abb_librwsTargets.cmake
+[2.955s] -- Installing: /home/u/work/install/abb_librws/share/abb_librws/abb_librwsTargets-noconfig.cmake
+[2.968s] Invoked command in '/home/u/work/build/abb_librws' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --install /home/u/work/build/abb_librws

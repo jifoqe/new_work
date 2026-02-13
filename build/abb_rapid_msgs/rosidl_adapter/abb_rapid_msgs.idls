@@ -1,0 +1,11 @@
+/home/u/work/build/abb_rapid_msgs/rosidl_adapter/abb_rapid_msgs:msg/ConfData.idl
+/home/u/work/build/abb_rapid_msgs/rosidl_adapter/abb_rapid_msgs:msg/ExtJoint.idl
+/home/u/work/build/abb_rapid_msgs/rosidl_adapter/abb_rapid_msgs:msg/JointTarget.idl
+/home/u/work/build/abb_rapid_msgs/rosidl_adapter/abb_rapid_msgs:msg/LoadData.idl
+/home/u/work/build/abb_rapid_msgs/rosidl_adapter/abb_rapid_msgs:msg/Orient.idl
+/home/u/work/build/abb_rapid_msgs/rosidl_adapter/abb_rapid_msgs:msg/Pos.idl
+/home/u/work/build/abb_rapid_msgs/rosidl_adapter/abb_rapid_msgs:msg/Pose.idl
+/home/u/work/build/abb_rapid_msgs/rosidl_adapter/abb_rapid_msgs:msg/RobJoint.idl
+/home/u/work/build/abb_rapid_msgs/rosidl_adapter/abb_rapid_msgs:msg/RobTarget.idl
+/home/u/work/build/abb_rapid_msgs/rosidl_adapter/abb_rapid_msgs:msg/ToolData.idl
+/home/u/work/build/abb_rapid_msgs/rosidl_adapter/abb_rapid_msgs:msg/WObjData.idl

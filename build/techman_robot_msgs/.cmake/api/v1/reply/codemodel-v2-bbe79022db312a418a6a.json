@@ -1,0 +1,233 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-0a179144a5d5a06a049b.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				},
+				{
+					"build" : "techman_robot_msgs__py",
+					"jsonFile" : "directory-techman_robot_msgs__py-8551d51412d8135138b8.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/u/work/build/techman_robot_msgs/techman_robot_msgs__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "techman_robot_msgs",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_techman_robot_msgs_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_techman_robot_msgs_egg-ceb887227c0f4c671332.json",
+					"name" : "ament_cmake_python_build_techman_robot_msgs_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_techman_robot_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_techman_robot_msgs-2e844f4c33d55fe31269.json",
+					"name" : "ament_cmake_python_copy_techman_robot_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "techman_robot_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-techman_robot_msgs-4544e5af60b02981cc07.json",
+					"name" : "techman_robot_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "techman_robot_msgs__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-techman_robot_msgs__cpp-d845b51bb4082a3dc929.json",
+					"name" : "techman_robot_msgs__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "techman_robot_msgs__py::@7bbb5d936f938851588a",
+					"jsonFile" : "target-techman_robot_msgs__py-d5bd88ed5b8e30b7d083.json",
+					"name" : "techman_robot_msgs__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "techman_robot_msgs__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-techman_robot_msgs__rosidl_generator_c-1370a3642d69506b5c80.json",
+					"name" : "techman_robot_msgs__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "techman_robot_msgs__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-techman_robot_msgs__rosidl_generator_py-9dda34b482d072659972.json",
+					"name" : "techman_robot_msgs__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "techman_robot_msgs__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-techman_robot_msgs__rosidl_typesupport_c-2eeb78c45409821621d9.json",
+					"name" : "techman_robot_msgs__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "techman_robot_msgs__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-techman_robot_msgs__rosidl_typesupport_c__pyext-00bc2aef30497a2ec521.json",
+					"name" : "techman_robot_msgs__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "techman_robot_msgs__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-techman_robot_msgs__rosidl_typesupport_cpp-3548762632cb85d98c8f.json",
+					"name" : "techman_robot_msgs__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "techman_robot_msgs__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-techman_robot_msgs__rosidl_typesupport_fastrtps_c-f064e47a28bfa986658d.json",
+					"name" : "techman_robot_msgs__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "techman_robot_msgs__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-techman_robot_msgs__rosidl_typesupport_fastrtps_c__pyext-8791bedbbd52d217c697.json",
+					"name" : "techman_robot_msgs__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "techman_robot_msgs__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-techman_robot_msgs__rosidl_typesupport_fastrtps_cpp-4e3f98f106086007aac5.json",
+					"name" : "techman_robot_msgs__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "techman_robot_msgs__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-techman_robot_msgs__rosidl_typesupport_introspection_c-9fbbb0b16bba53441caf.json",
+					"name" : "techman_robot_msgs__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "techman_robot_msgs__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-techman_robot_msgs__rosidl_typesupport_introspection_c__pyext-e3218c56fe42a05beb94.json",
+					"name" : "techman_robot_msgs__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "techman_robot_msgs__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-techman_robot_msgs__rosidl_typesupport_introspection_cpp-59cef3419f2c8df3e4cc.json",
+					"name" : "techman_robot_msgs__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "techman_robot_msgs_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-techman_robot_msgs_uninstall-28853bdbb450bf8db567.json",
+					"name" : "techman_robot_msgs_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-a0a9fbb4475962dd07dc.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/u/work/build/techman_robot_msgs",
+		"source" : "/home/u/work/src/tmr_ros2/techman_robot_msgs"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

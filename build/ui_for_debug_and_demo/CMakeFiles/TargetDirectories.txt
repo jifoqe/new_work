@@ -1,0 +1,11 @@
+/home/u/work/build/ui_for_debug_and_demo/CMakeFiles/uninstall.dir
+/home/u/work/build/ui_for_debug_and_demo/CMakeFiles/ui_for_debug_and_demo_uninstall.dir
+/home/u/work/build/ui_for_debug_and_demo/CMakeFiles/robot_ui.dir
+/home/u/work/build/ui_for_debug_and_demo/CMakeFiles/test.dir
+/home/u/work/build/ui_for_debug_and_demo/CMakeFiles/edit_cache.dir
+/home/u/work/build/ui_for_debug_and_demo/CMakeFiles/rebuild_cache.dir
+/home/u/work/build/ui_for_debug_and_demo/CMakeFiles/list_install_components.dir
+/home/u/work/build/ui_for_debug_and_demo/CMakeFiles/install.dir
+/home/u/work/build/ui_for_debug_and_demo/CMakeFiles/install/local.dir
+/home/u/work/build/ui_for_debug_and_demo/CMakeFiles/install/strip.dir
+/home/u/work/build/ui_for_debug_and_demo/CMakeFiles/robot_ui_autogen.dir

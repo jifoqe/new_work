@@ -1,0 +1,122 @@
+[0.056s] Invoking command in '/home/u/work/build/ros2_objectpose': CMAKE_PREFIX_PATH=/home/u/work/install/objectpose_msgs:/home/u/work/install/ui_for_debug_and_demo:/home/u/work/install/ros2srrc_execution:/home/u/work/install/ros2_objectpose:/home/u/work/install/ros2_linkpose:/home/u/work/install/ros2_linkattacher:/home/u/work/install/objectpose_gazebo:/home/u/work/install/linkpose_gazebo:/home/u/work/install/gazebo_ros2_control_demos:/home/u/work/install/gazebo_ros2_control:/home/u/work/install/abb_hardware_interface:/home/u/work/install/tm_driver:/home/u/work/install/demo:/home/u/work/install/tm_msgs:/home/u/work/install/tm_gazebo:/home/u/work/install/tm5x-900_moveit_config:/home/u/work/install/tm5x-700_moveit_config:/home/u/work/install/tm5-900_moveit_config:/home/u/work/install/tm5-700_moveit_config:/home/u/work/install/tm20_moveit_config:/home/u/work/install/tm16_moveit_config:/home/u/work/install/tm14x_moveit_config:/home/u/work/install/tm14_moveit_config:/home/u/work/install/tm12x_moveit_config:/home/u/work/install/tm12_moveit_config:/home/u/work/install/arm_try:/home/u/work/install/tm_description:/home/u/work/install/custom_package:/home/u/work/install/techman_robot_msgs:/home/u/work/install/ros2srrc_ur5e:/home/u/work/install/ros2srrc_ur5:/home/u/work/install/ros2srrc_ur3e:/home/u/work/install/ros2srrc_ur3:/home/u/work/install/ros2srrc_ur20:/home/u/work/install/ros2srrc_ur16e:/home/u/work/install/ros2srrc_ur10e:/home/u/work/install/ros2srrc_ur10:/home/u/work/install/ros2srrc_rx160:/home/u/work/install/ros2srrc_robots:/home/u/work/install/ros2srrc_moveit:/home/u/work/install/ros2srrc_launch:/home/u/work/install/ros2srrc_irb6640:/home/u/work/install/ros2srrc_irb1600:/home/u/work/install/ros2srrc_irb1200:/home/u/work/install/ros2srrc_irb120:/home/u/work/install/ros2srrc_iiwa:/home/u/work/install/ros2srrc_gazebo:/home/u/work/install/ros2srrc_endeffectors:/home/u/work/install/ros2srrc_data:/home/u/work/install/ros2srrc_ar4:/home/u/work/install/ros2_robotiqgripper:/home/u/work/install/linkpose_msgs:/home/u/work/install/linkattacher_msgs:/home/u/work/install/abb_ros2:/home/u/work/install/abb_robot_msgs:/home/u/work/install/abb_resources:/home/u/work/install/abb_rapid_sm_addin_msgs:/home/u/work/install/abb_rapid_msgs:/home/u/work/install/abb_egm_rws_managers:/home/u/work/install/abb_librws:/home/u/work/install/abb_libegm:/home/u/work/install/abb_irb4600_support:/home/u/work/install/abb_irb1200_5_90_moveit_config:/home/u/work/install/abb_irb1200_support:/home/u/work/install/abb_egm_msgs:/home/u/work/install/abb_bringup:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble LD_LIBRARY_PATH=/home/u/work/install/objectpose_msgs/lib:/home/u/work/install/ros2_objectpose/lib:/home/u/work/install/ros2_linkpose/lib:/home/u/work/install/ros2_linkattacher/lib:/home/u/work/install/gazebo_ros2_control/lib:/home/u/work/install/abb_hardware_interface/lib:/home/u/work/install/tm_msgs/lib:/home/u/work/install/techman_robot_msgs/lib:/home/u/work/install/ros2srrc_data/lib:/home/u/work/install/ros2_robotiqgripper/lib:/home/u/work/install/linkpose_msgs/lib:/home/u/work/install/linkattacher_msgs/lib:/home/u/work/install/abb_robot_msgs/lib:/home/u/work/install/abb_rapid_sm_addin_msgs/lib:/home/u/work/install/abb_rapid_msgs/lib:/home/u/work/install/abb_egm_rws_managers/lib:/home/u/work/install/abb_librws/lib:/home/u/work/install/abb_libegm/lib:/home/u/work/install/abb_egm_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake /home/u/work/src/IFRA_ObjectPose/ros2_objectpose -DCMAKE_INSTALL_PREFIX=/home/u/work/install/ros2_objectpose
+[1.909s] -- The C compiler identification is GNU 11.4.0
+[1.909s] -- The CXX compiler identification is GNU 11.4.0
+[1.909s] -- Detecting C compiler ABI info
+[1.909s] -- Detecting C compiler ABI info - done
+[1.909s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.909s] -- Detecting C compile features
+[1.909s] -- Detecting C compile features - done
+[1.909s] -- Detecting CXX compiler ABI info
+[1.930s] -- Detecting CXX compiler ABI info - done
+[1.931s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.941s] -- Detecting CXX compile features
+[1.941s] -- Detecting CXX compile features - done
+[1.941s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.941s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[2.039s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.162s] -- Found gazebo_ros: 3.9.0 (/opt/ros/humble/share/gazebo_ros/cmake)
+[2.408s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[2.408s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[2.419s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[2.424s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.448s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.601s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[2.623s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[2.946s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[3.012s] -- Found FastRTPS: /opt/ros/humble/include  
+[3.113s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[3.164s] -- Looking for pthread.h
+[3.389s] -- Looking for pthread.h - found
+[3.389s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[3.552s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[3.552s] -- Found Threads: TRUE  
+[3.859s] -- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2") 
+[3.862s] -- Checking for module 'bullet>=2.82'
+[3.913s] --   Found bullet, version 3.05
+[4.355s] -- Found fcl: /usr/include (found suitable version "0.7.0", minimum required is "0.5.0") 
+[4.651s] -- Found assimp: /usr/include (found version "5.2.0") 
+[4.795s] -- Found DART: /usr/include (Required is at least version "6.6") found components: dart 
+[5.072s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.40.0") found components: thread system filesystem program_options regex iostreams date_time 
+[5.123s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") 
+[5.170s] -- Looking for ignition-math6 -- found version 6.15.1
+[5.216s] -- Searching for dependencies of ignition-math6
+[5.229s] -- Looking for OGRE...
+[5.258s] -- OGRE_PREFIX_WATCH changed.
+[5.265s] -- Checking for module 'OGRE'
+[5.350s] --   Found OGRE, version 1.9.0
+[5.495s] -- Found Ogre Ghadamon (1.9.0)
+[5.591s] -- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so
+[5.644s] -- Looking for OGRE_Paging...
+[5.742s] -- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so
+[5.742s] -- Looking for OGRE_Terrain...
+[5.823s] -- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so
+[5.830s] -- Looking for OGRE_Property...
+[5.893s] -- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so
+[5.893s] -- Looking for OGRE_RTShaderSystem...
+[5.962s] -- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so
+[5.965s] -- Looking for OGRE_Volume...
+[6.055s] -- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so
+[6.055s] -- Looking for OGRE_Overlay...
+[6.165s] -- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so
+[6.958s] -- Looking for ignition-math6 -- found version 6.15.1
+[6.971s] -- Looking for ignition-transport8 -- found version 8.2.1
+[6.971s] -- Searching for dependencies of ignition-transport8
+[7.003s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") 
+[7.030s] -- Config-file not installed for ZeroMQ -- checking for pkg-config
+[7.043s] -- Checking for module 'libzmq >= 4'
+[7.078s] --   Found libzmq , version 4.3.4
+[7.144s] -- Found ZeroMQ: TRUE (Required is at least version "4") 
+[7.145s] -- Checking for module 'uuid'
+[7.177s] --   Found uuid, version 2.37.2
+[7.263s] -- Found UUID: TRUE  
+[7.272s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[7.273s] -- Searching for dependencies of ignition-msgs5
+[7.296s] -- Looking for ignition-math6 -- found version 6.15.1
+[7.302s] -- Checking for module 'tinyxml2'
+[7.340s] --   Found tinyxml2, version 9.0.0
+[7.438s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[7.447s] -- Looking for ignition-common3 -- found version 3.14.0
+[7.447s] -- Searching for dependencies of ignition-common3
+[7.456s] -- Looking for dlfcn.h - found
+[7.457s] -- Looking for libdl - found
+[7.461s] -- Found DL: TRUE  
+[7.495s] -- Found tinyobjloader: /usr/lib/x86_64-linux-gnu/cmake/tinyobjloader/tinyobjloader-config.cmake (found version "2.0.0") 
+[7.496s] -- Searching for <ignition-common3> component [graphics]
+[7.511s] -- Looking for ignition-common3-graphics -- found version 3.14.0
+[7.512s] -- Searching for dependencies of ignition-common3-graphics
+[7.513s] -- Looking for ignition-math6 -- found version 6.15.1
+[7.527s] -- Looking for ignition-fuel_tools4 -- found version 4.4.0
+[7.530s] -- Searching for dependencies of ignition-fuel_tools4
+[7.746s] -- Found CURL: /usr/lib/x86_64-linux-gnu/libcurl.so (found version "7.81.0")  
+[7.778s] -- Checking for module 'jsoncpp'
+[7.817s] --   Found jsoncpp, version 1.9.5
+[7.899s] -- Found JSONCPP: TRUE  
+[7.911s] -- Checking for module 'libzip'
+[7.953s] --   Found libzip, version 1.7.3
+[8.036s] -- Found ZIP: TRUE  
+[8.037s] -- Looking for ignition-common3 -- found version 3.14.0
+[8.038s] -- Looking for ignition-math6 -- found version 6.15.1
+[8.038s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[8.052s] -- Gazebo version: 11.10
+[8.052s] -- Checking for module 'tbb'
+[8.086s] --   Found tbb, version 2021.5.0
+[8.176s] -- Found gazebo_msgs: 3.9.0 (/opt/ros/humble/share/gazebo_msgs/cmake)
+[8.307s] -- Found objectpose_msgs: 0.0.0 (/home/u/work/install/objectpose_msgs/share/objectpose_msgs/cmake)
+[8.434s] -- Added test 'copyright' to check source files copyright and LICENSE
+[8.437s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[8.438s] -- Configured cppcheck include dirs: /home/u/work/src/IFRA_ObjectPose/ros2_objectpose/include
+[8.438s] -- Configured cppcheck exclude dirs and/or files: 
+[8.444s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[8.444s] -- Configured cpplint exclude dirs and/or files: 
+[8.445s] -- Added test 'flake8' to check Python code syntax and style conventions
+[8.451s] -- Added test 'lint_cmake' to check CMake code style
+[8.452s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[8.454s] -- Added test 'uncrustify' to check C / C++ code style
+[8.454s] -- Configured uncrustify additional arguments: 
+[8.466s] -- Added test 'xmllint' to check XML markup files
+[8.472s] -- Configuring done
+[8.539s] -- Generating done
+[8.557s] -- Build files have been written to: /home/u/work/build/ros2_objectpose
+[8.600s] Invoked command in '/home/u/work/build/ros2_objectpose' returned '0': CMAKE_PREFIX_PATH=/home/u/work/install/objectpose_msgs:/home/u/work/install/ui_for_debug_and_demo:/home/u/work/install/ros2srrc_execution:/home/u/work/install/ros2_objectpose:/home/u/work/install/ros2_linkpose:/home/u/work/install/ros2_linkattacher:/home/u/work/install/objectpose_gazebo:/home/u/work/install/linkpose_gazebo:/home/u/work/install/gazebo_ros2_control_demos:/home/u/work/install/gazebo_ros2_control:/home/u/work/install/abb_hardware_interface:/home/u/work/install/tm_driver:/home/u/work/install/demo:/home/u/work/install/tm_msgs:/home/u/work/install/tm_gazebo:/home/u/work/install/tm5x-900_moveit_config:/home/u/work/install/tm5x-700_moveit_config:/home/u/work/install/tm5-900_moveit_config:/home/u/work/install/tm5-700_moveit_config:/home/u/work/install/tm20_moveit_config:/home/u/work/install/tm16_moveit_config:/home/u/work/install/tm14x_moveit_config:/home/u/work/install/tm14_moveit_config:/home/u/work/install/tm12x_moveit_config:/home/u/work/install/tm12_moveit_config:/home/u/work/install/arm_try:/home/u/work/install/tm_description:/home/u/work/install/custom_package:/home/u/work/install/techman_robot_msgs:/home/u/work/install/ros2srrc_ur5e:/home/u/work/install/ros2srrc_ur5:/home/u/work/install/ros2srrc_ur3e:/home/u/work/install/ros2srrc_ur3:/home/u/work/install/ros2srrc_ur20:/home/u/work/install/ros2srrc_ur16e:/home/u/work/install/ros2srrc_ur10e:/home/u/work/install/ros2srrc_ur10:/home/u/work/install/ros2srrc_rx160:/home/u/work/install/ros2srrc_robots:/home/u/work/install/ros2srrc_moveit:/home/u/work/install/ros2srrc_launch:/home/u/work/install/ros2srrc_irb6640:/home/u/work/install/ros2srrc_irb1600:/home/u/work/install/ros2srrc_irb1200:/home/u/work/install/ros2srrc_irb120:/home/u/work/install/ros2srrc_iiwa:/home/u/work/install/ros2srrc_gazebo:/home/u/work/install/ros2srrc_endeffectors:/home/u/work/install/ros2srrc_data:/home/u/work/install/ros2srrc_ar4:/home/u/work/install/ros2_robotiqgripper:/home/u/work/install/linkpose_msgs:/home/u/work/install/linkattacher_msgs:/home/u/work/install/abb_ros2:/home/u/work/install/abb_robot_msgs:/home/u/work/install/abb_resources:/home/u/work/install/abb_rapid_sm_addin_msgs:/home/u/work/install/abb_rapid_msgs:/home/u/work/install/abb_egm_rws_managers:/home/u/work/install/abb_librws:/home/u/work/install/abb_libegm:/home/u/work/install/abb_irb4600_support:/home/u/work/install/abb_irb1200_5_90_moveit_config:/home/u/work/install/abb_irb1200_support:/home/u/work/install/abb_egm_msgs:/home/u/work/install/abb_bringup:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble LD_LIBRARY_PATH=/home/u/work/install/objectpose_msgs/lib:/home/u/work/install/ros2_objectpose/lib:/home/u/work/install/ros2_linkpose/lib:/home/u/work/install/ros2_linkattacher/lib:/home/u/work/install/gazebo_ros2_control/lib:/home/u/work/install/abb_hardware_interface/lib:/home/u/work/install/tm_msgs/lib:/home/u/work/install/techman_robot_msgs/lib:/home/u/work/install/ros2srrc_data/lib:/home/u/work/install/ros2_robotiqgripper/lib:/home/u/work/install/linkpose_msgs/lib:/home/u/work/install/linkattacher_msgs/lib:/home/u/work/install/abb_robot_msgs/lib:/home/u/work/install/abb_rapid_sm_addin_msgs/lib:/home/u/work/install/abb_rapid_msgs/lib:/home/u/work/install/abb_egm_rws_managers/lib:/home/u/work/install/abb_librws/lib:/home/u/work/install/abb_libegm/lib:/home/u/work/install/abb_egm_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake /home/u/work/src/IFRA_ObjectPose/ros2_objectpose -DCMAKE_INSTALL_PREFIX=/home/u/work/install/ros2_objectpose
+[8.600s] Invoking command in '/home/u/work/build/ros2_objectpose': CMAKE_PREFIX_PATH=/home/u/work/install/objectpose_msgs:/home/u/work/install/ui_for_debug_and_demo:/home/u/work/install/ros2srrc_execution:/home/u/work/install/ros2_objectpose:/home/u/work/install/ros2_linkpose:/home/u/work/install/ros2_linkattacher:/home/u/work/install/objectpose_gazebo:/home/u/work/install/linkpose_gazebo:/home/u/work/install/gazebo_ros2_control_demos:/home/u/work/install/gazebo_ros2_control:/home/u/work/install/abb_hardware_interface:/home/u/work/install/tm_driver:/home/u/work/install/demo:/home/u/work/install/tm_msgs:/home/u/work/install/tm_gazebo:/home/u/work/install/tm5x-900_moveit_config:/home/u/work/install/tm5x-700_moveit_config:/home/u/work/install/tm5-900_moveit_config:/home/u/work/install/tm5-700_moveit_config:/home/u/work/install/tm20_moveit_config:/home/u/work/install/tm16_moveit_config:/home/u/work/install/tm14x_moveit_config:/home/u/work/install/tm14_moveit_config:/home/u/work/install/tm12x_moveit_config:/home/u/work/install/tm12_moveit_config:/home/u/work/install/arm_try:/home/u/work/install/tm_description:/home/u/work/install/custom_package:/home/u/work/install/techman_robot_msgs:/home/u/work/install/ros2srrc_ur5e:/home/u/work/install/ros2srrc_ur5:/home/u/work/install/ros2srrc_ur3e:/home/u/work/install/ros2srrc_ur3:/home/u/work/install/ros2srrc_ur20:/home/u/work/install/ros2srrc_ur16e:/home/u/work/install/ros2srrc_ur10e:/home/u/work/install/ros2srrc_ur10:/home/u/work/install/ros2srrc_rx160:/home/u/work/install/ros2srrc_robots:/home/u/work/install/ros2srrc_moveit:/home/u/work/install/ros2srrc_launch:/home/u/work/install/ros2srrc_irb6640:/home/u/work/install/ros2srrc_irb1600:/home/u/work/install/ros2srrc_irb1200:/home/u/work/install/ros2srrc_irb120:/home/u/work/install/ros2srrc_iiwa:/home/u/work/install/ros2srrc_gazebo:/home/u/work/install/ros2srrc_endeffectors:/home/u/work/install/ros2srrc_data:/home/u/work/install/ros2srrc_ar4:/home/u/work/install/ros2_robotiqgripper:/home/u/work/install/linkpose_msgs:/home/u/work/install/linkattacher_msgs:/home/u/work/install/abb_ros2:/home/u/work/install/abb_robot_msgs:/home/u/work/install/abb_resources:/home/u/work/install/abb_rapid_sm_addin_msgs:/home/u/work/install/abb_rapid_msgs:/home/u/work/install/abb_egm_rws_managers:/home/u/work/install/abb_librws:/home/u/work/install/abb_libegm:/home/u/work/install/abb_irb4600_support:/home/u/work/install/abb_irb1200_5_90_moveit_config:/home/u/work/install/abb_irb1200_support:/home/u/work/install/abb_egm_msgs:/home/u/work/install/abb_bringup:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble LD_LIBRARY_PATH=/home/u/work/install/objectpose_msgs/lib:/home/u/work/install/ros2_objectpose/lib:/home/u/work/install/ros2_linkpose/lib:/home/u/work/install/ros2_linkattacher/lib:/home/u/work/install/gazebo_ros2_control/lib:/home/u/work/install/abb_hardware_interface/lib:/home/u/work/install/tm_msgs/lib:/home/u/work/install/techman_robot_msgs/lib:/home/u/work/install/ros2srrc_data/lib:/home/u/work/install/ros2_robotiqgripper/lib:/home/u/work/install/linkpose_msgs/lib:/home/u/work/install/linkattacher_msgs/lib:/home/u/work/install/abb_robot_msgs/lib:/home/u/work/install/abb_rapid_sm_addin_msgs/lib:/home/u/work/install/abb_rapid_msgs/lib:/home/u/work/install/abb_egm_rws_managers/lib:/home/u/work/install/abb_librws/lib:/home/u/work/install/abb_libegm/lib:/home/u/work/install/abb_egm_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/u/work/build/ros2_objectpose -- -j20 -l20
+[8.769s] [ 50%] [32mBuilding CXX object CMakeFiles/ros2_objectpose_plugin.dir/src/ros2_objectpose_plugin.cpp.o[0m

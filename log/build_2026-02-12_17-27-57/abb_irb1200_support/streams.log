@@ -1,0 +1,65 @@
+[0.045s] Invoking command in '/home/u/work/build/abb_irb1200_support': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake /home/u/work/src/ABBDriver/abb_ros2/robot_specific_config/abb_irb1200_support -DCMAKE_INSTALL_PREFIX=/home/u/work/install/abb_irb1200_support
+[0.105s] -- The C compiler identification is GNU 11.4.0
+[0.166s] -- The CXX compiler identification is GNU 11.4.0
+[0.177s] -- Detecting C compiler ABI info
+[0.245s] -- Detecting C compiler ABI info - done
+[0.256s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.256s] -- Detecting C compile features
+[0.258s] -- Detecting C compile features - done
+[0.260s] -- Detecting CXX compiler ABI info
+[0.347s] -- Detecting CXX compiler ABI info - done
+[0.355s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.355s] -- Detecting CXX compile features
+[0.356s] -- Detecting CXX compile features - done
+[0.357s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.539s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.783s] -- Configuring done
+[0.783s] -- Generating done
+[0.786s] -- Build files have been written to: /home/u/work/build/abb_irb1200_support
+[0.801s] Invoked command in '/home/u/work/build/abb_irb1200_support' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake /home/u/work/src/ABBDriver/abb_ros2/robot_specific_config/abb_irb1200_support -DCMAKE_INSTALL_PREFIX=/home/u/work/install/abb_irb1200_support
+[0.802s] Invoking command in '/home/u/work/build/abb_irb1200_support': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --build /home/u/work/build/abb_irb1200_support -- -j20 -l20
+[2.405s] Invoked command in '/home/u/work/build/abb_irb1200_support' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --build /home/u/work/build/abb_irb1200_support -- -j20 -l20
+[2.406s] Invoking command in '/home/u/work/build/abb_irb1200_support': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --install /home/u/work/build/abb_irb1200_support
+[2.452s] -- Install configuration: ""
+[2.452s] -- Installing: /home/u/work/install/abb_irb1200_support/share/ament_index/resource_index/package_run_dependencies/abb_irb1200_support
+[2.452s] -- Installing: /home/u/work/install/abb_irb1200_support/share/ament_index/resource_index/parent_prefix_path/abb_irb1200_support
+[2.452s] -- Installing: /home/u/work/install/abb_irb1200_support/share/abb_irb1200_support/environment/ament_prefix_path.sh
+[2.452s] -- Installing: /home/u/work/install/abb_irb1200_support/share/abb_irb1200_support/environment/ament_prefix_path.dsv
+[2.456s] -- Installing: /home/u/work/install/abb_irb1200_support/share/abb_irb1200_support/environment/path.sh
+[2.456s] -- Installing: /home/u/work/install/abb_irb1200_support/share/abb_irb1200_support/environment/path.dsv
+[2.456s] -- Installing: /home/u/work/install/abb_irb1200_support/share/abb_irb1200_support/local_setup.bash
+[2.456s] -- Installing: /home/u/work/install/abb_irb1200_support/share/abb_irb1200_support/local_setup.sh
+[2.456s] -- Installing: /home/u/work/install/abb_irb1200_support/share/abb_irb1200_support/local_setup.zsh
+[2.456s] -- Installing: /home/u/work/install/abb_irb1200_support/share/abb_irb1200_support/local_setup.dsv
+[2.457s] -- Installing: /home/u/work/install/abb_irb1200_support/share/abb_irb1200_support/package.dsv
+[2.457s] -- Installing: /home/u/work/install/abb_irb1200_support/share/ament_index/resource_index/packages/abb_irb1200_support
+[2.457s] -- Installing: /home/u/work/install/abb_irb1200_support/share/abb_irb1200_support/cmake/abb_irb1200_supportConfig.cmake
+[2.457s] -- Installing: /home/u/work/install/abb_irb1200_support/share/abb_irb1200_support/cmake/abb_irb1200_supportConfig-version.cmake
+[2.460s] -- Installing: /home/u/work/install/abb_irb1200_support/share/abb_irb1200_support/package.xml
+[2.460s] -- Installing: /home/u/work/install/abb_irb1200_support/share/abb_irb1200_support/launch
+[2.460s] -- Installing: /home/u/work/install/abb_irb1200_support/share/abb_irb1200_support/launch/view_robot.launch.py
+[2.460s] -- Installing: /home/u/work/install/abb_irb1200_support/share/abb_irb1200_support/meshes
+[2.461s] -- Installing: /home/u/work/install/abb_irb1200_support/share/abb_irb1200_support/meshes/irb1200_5_90
+[2.461s] -- Installing: /home/u/work/install/abb_irb1200_support/share/abb_irb1200_support/meshes/irb1200_5_90/collision
+[2.461s] -- Installing: /home/u/work/install/abb_irb1200_support/share/abb_irb1200_support/meshes/irb1200_5_90/collision/link_6.stl
+[2.461s] -- Installing: /home/u/work/install/abb_irb1200_support/share/abb_irb1200_support/meshes/irb1200_5_90/collision/link_1.stl
+[2.461s] -- Installing: /home/u/work/install/abb_irb1200_support/share/abb_irb1200_support/meshes/irb1200_5_90/collision/link_4.stl
+[2.461s] -- Installing: /home/u/work/install/abb_irb1200_support/share/abb_irb1200_support/meshes/irb1200_5_90/collision/link_3.stl
+[2.461s] -- Installing: /home/u/work/install/abb_irb1200_support/share/abb_irb1200_support/meshes/irb1200_5_90/collision/base_link.stl
+[2.461s] -- Installing: /home/u/work/install/abb_irb1200_support/share/abb_irb1200_support/meshes/irb1200_5_90/collision/link_2.stl
+[2.461s] -- Installing: /home/u/work/install/abb_irb1200_support/share/abb_irb1200_support/meshes/irb1200_5_90/collision/link_5.stl
+[2.461s] -- Installing: /home/u/work/install/abb_irb1200_support/share/abb_irb1200_support/meshes/irb1200_5_90/visual
+[2.461s] -- Installing: /home/u/work/install/abb_irb1200_support/share/abb_irb1200_support/meshes/irb1200_5_90/visual/link_1.dae
+[2.461s] -- Installing: /home/u/work/install/abb_irb1200_support/share/abb_irb1200_support/meshes/irb1200_5_90/visual/link_4.dae
+[2.468s] -- Installing: /home/u/work/install/abb_irb1200_support/share/abb_irb1200_support/meshes/irb1200_5_90/visual/link_6.dae
+[2.468s] -- Installing: /home/u/work/install/abb_irb1200_support/share/abb_irb1200_support/meshes/irb1200_5_90/visual/link_3.dae
+[2.472s] -- Installing: /home/u/work/install/abb_irb1200_support/share/abb_irb1200_support/meshes/irb1200_5_90/visual/base_link.dae
+[2.474s] -- Installing: /home/u/work/install/abb_irb1200_support/share/abb_irb1200_support/meshes/irb1200_5_90/visual/link_5.dae
+[2.474s] -- Installing: /home/u/work/install/abb_irb1200_support/share/abb_irb1200_support/meshes/irb1200_5_90/visual/link_2.dae
+[2.480s] -- Installing: /home/u/work/install/abb_irb1200_support/share/abb_irb1200_support/rviz
+[2.480s] -- Installing: /home/u/work/install/abb_irb1200_support/share/abb_irb1200_support/rviz/urdf_description.rviz
+[2.481s] -- Installing: /home/u/work/install/abb_irb1200_support/share/abb_irb1200_support/urdf
+[2.481s] -- Installing: /home/u/work/install/abb_irb1200_support/share/abb_irb1200_support/urdf/irb1200.ros2_control.xacro
+[2.481s] -- Installing: /home/u/work/install/abb_irb1200_support/share/abb_irb1200_support/urdf/irb1200_5_90_macro.xacro
+[2.481s] -- Installing: /home/u/work/install/abb_irb1200_support/share/abb_irb1200_support/urdf/irb1200_5_90.xacro
+[2.591s] Invoked command in '/home/u/work/build/abb_irb1200_support' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --install /home/u/work/build/abb_irb1200_support

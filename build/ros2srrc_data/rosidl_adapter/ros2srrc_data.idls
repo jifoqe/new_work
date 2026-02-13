@@ -1,0 +1,13 @@
+/home/u/work/build/ros2srrc_data/rosidl_adapter/ros2srrc_data:msg/Specs.idl
+/home/u/work/build/ros2srrc_data/rosidl_adapter/ros2srrc_data:msg/Robmove.idl
+/home/u/work/build/ros2srrc_data/rosidl_adapter/ros2srrc_data:msg/Joint.idl
+/home/u/work/build/ros2srrc_data/rosidl_adapter/ros2srrc_data:msg/Joints.idl
+/home/u/work/build/ros2srrc_data/rosidl_adapter/ros2srrc_data:msg/Xyz.idl
+/home/u/work/build/ros2srrc_data/rosidl_adapter/ros2srrc_data:msg/Xyzypr.idl
+/home/u/work/build/ros2srrc_data/rosidl_adapter/ros2srrc_data:msg/Ypr.idl
+/home/u/work/build/ros2srrc_data/rosidl_adapter/ros2srrc_data:msg/Action.idl
+/home/u/work/build/ros2srrc_data/rosidl_adapter/ros2srrc_data:msg/Linkattacher.idl
+/home/u/work/build/ros2srrc_data/rosidl_adapter/ros2srrc_data:msg/Robpose.idl
+/home/u/work/build/ros2srrc_data/rosidl_adapter/ros2srrc_data:action/Move.idl
+/home/u/work/build/ros2srrc_data/rosidl_adapter/ros2srrc_data:action/Sequence.idl
+/home/u/work/build/ros2srrc_data/rosidl_adapter/ros2srrc_data:action/Robmove.idl

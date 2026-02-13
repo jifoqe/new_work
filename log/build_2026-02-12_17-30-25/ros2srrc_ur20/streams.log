@@ -1,0 +1,26 @@
+[0.073s] Invoking command in '/home/u/work/build/ros2srrc_ur20': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/u/work/build/ros2srrc_ur20 -- -j20 -l20
+[1.107s] Invoked command in '/home/u/work/build/ros2srrc_ur20' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/u/work/build/ros2srrc_ur20 -- -j20 -l20
+[1.109s] Invoking command in '/home/u/work/build/ros2srrc_ur20': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/u/work/build/ros2srrc_ur20
+[1.205s] -- Install configuration: ""
+[1.205s] -- Up-to-date: /home/u/work/install/ros2srrc_ur20/share/ros2srrc_ur20/config
+[1.206s] -- Up-to-date: /home/u/work/install/ros2srrc_ur20/share/ros2srrc_ur20/config/configurations.yaml
+[1.206s] -- Up-to-date: /home/u/work/install/ros2srrc_ur20/share/ros2srrc_ur20/urdf
+[1.206s] -- Up-to-date: /home/u/work/install/ros2srrc_ur20/share/ros2srrc_ur20/urdf/ur20_robotiq_2f85.urdf.xacro
+[1.206s] -- Up-to-date: /home/u/work/install/ros2srrc_ur20/share/ros2srrc_ur20/urdf/ur20.urdf.xacro
+[1.206s] -- Up-to-date: /home/u/work/install/ros2srrc_ur20/share/ros2srrc_ur20/urdf/ur20_robotiq_hande.urdf.xacro
+[1.206s] -- Up-to-date: /home/u/work/install/ros2srrc_ur20/share/ament_index/resource_index/package_run_dependencies/ros2srrc_ur20
+[1.206s] -- Up-to-date: /home/u/work/install/ros2srrc_ur20/share/ament_index/resource_index/parent_prefix_path/ros2srrc_ur20
+[1.206s] -- Up-to-date: /home/u/work/install/ros2srrc_ur20/share/ros2srrc_ur20/environment/ament_prefix_path.sh
+[1.206s] -- Up-to-date: /home/u/work/install/ros2srrc_ur20/share/ros2srrc_ur20/environment/ament_prefix_path.dsv
+[1.206s] -- Up-to-date: /home/u/work/install/ros2srrc_ur20/share/ros2srrc_ur20/environment/path.sh
+[1.206s] -- Up-to-date: /home/u/work/install/ros2srrc_ur20/share/ros2srrc_ur20/environment/path.dsv
+[1.206s] -- Up-to-date: /home/u/work/install/ros2srrc_ur20/share/ros2srrc_ur20/local_setup.bash
+[1.209s] -- Up-to-date: /home/u/work/install/ros2srrc_ur20/share/ros2srrc_ur20/local_setup.sh
+[1.209s] -- Up-to-date: /home/u/work/install/ros2srrc_ur20/share/ros2srrc_ur20/local_setup.zsh
+[1.209s] -- Up-to-date: /home/u/work/install/ros2srrc_ur20/share/ros2srrc_ur20/local_setup.dsv
+[1.210s] -- Up-to-date: /home/u/work/install/ros2srrc_ur20/share/ros2srrc_ur20/package.dsv
+[1.210s] -- Up-to-date: /home/u/work/install/ros2srrc_ur20/share/ament_index/resource_index/packages/ros2srrc_ur20
+[1.210s] -- Up-to-date: /home/u/work/install/ros2srrc_ur20/share/ros2srrc_ur20/cmake/ros2srrc_ur20Config.cmake
+[1.210s] -- Up-to-date: /home/u/work/install/ros2srrc_ur20/share/ros2srrc_ur20/cmake/ros2srrc_ur20Config-version.cmake
+[1.210s] -- Up-to-date: /home/u/work/install/ros2srrc_ur20/share/ros2srrc_ur20/package.xml
+[1.283s] Invoked command in '/home/u/work/build/ros2srrc_ur20' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/u/work/build/ros2srrc_ur20

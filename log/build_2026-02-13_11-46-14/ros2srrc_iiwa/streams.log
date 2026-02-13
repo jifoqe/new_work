@@ -1,0 +1,25 @@
+[0.138s] Invoking command in '/home/u/work/build/ros2srrc_iiwa': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --build /home/u/work/build/ros2srrc_iiwa -- -j20 -l20
+[0.202s] Invoked command in '/home/u/work/build/ros2srrc_iiwa' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --build /home/u/work/build/ros2srrc_iiwa -- -j20 -l20
+[0.202s] Invoking command in '/home/u/work/build/ros2srrc_iiwa': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --install /home/u/work/build/ros2srrc_iiwa
+[0.241s] -- Install configuration: ""
+[0.241s] -- Up-to-date: /home/u/work/install/ros2srrc_iiwa/share/ros2srrc_iiwa/config
+[0.241s] -- Up-to-date: /home/u/work/install/ros2srrc_iiwa/share/ros2srrc_iiwa/config/configurations.yaml
+[0.241s] -- Up-to-date: /home/u/work/install/ros2srrc_iiwa/share/ros2srrc_iiwa/urdf
+[0.241s] -- Up-to-date: /home/u/work/install/ros2srrc_iiwa/share/ros2srrc_iiwa/urdf/iiwa.urdf.xacro
+[0.241s] -- Up-to-date: /home/u/work/install/ros2srrc_iiwa/share/ros2srrc_iiwa/urdf/iiwa_robotiq_2f85.urdf.xacro
+[0.241s] -- Up-to-date: /home/u/work/install/ros2srrc_iiwa/share/ament_index/resource_index/package_run_dependencies/ros2srrc_iiwa
+[0.241s] -- Up-to-date: /home/u/work/install/ros2srrc_iiwa/share/ament_index/resource_index/parent_prefix_path/ros2srrc_iiwa
+[0.241s] -- Up-to-date: /home/u/work/install/ros2srrc_iiwa/share/ros2srrc_iiwa/environment/ament_prefix_path.sh
+[0.241s] -- Up-to-date: /home/u/work/install/ros2srrc_iiwa/share/ros2srrc_iiwa/environment/ament_prefix_path.dsv
+[0.241s] -- Up-to-date: /home/u/work/install/ros2srrc_iiwa/share/ros2srrc_iiwa/environment/path.sh
+[0.241s] -- Up-to-date: /home/u/work/install/ros2srrc_iiwa/share/ros2srrc_iiwa/environment/path.dsv
+[0.241s] -- Up-to-date: /home/u/work/install/ros2srrc_iiwa/share/ros2srrc_iiwa/local_setup.bash
+[0.241s] -- Up-to-date: /home/u/work/install/ros2srrc_iiwa/share/ros2srrc_iiwa/local_setup.sh
+[0.241s] -- Up-to-date: /home/u/work/install/ros2srrc_iiwa/share/ros2srrc_iiwa/local_setup.zsh
+[0.242s] -- Up-to-date: /home/u/work/install/ros2srrc_iiwa/share/ros2srrc_iiwa/local_setup.dsv
+[0.242s] -- Installing: /home/u/work/install/ros2srrc_iiwa/share/ros2srrc_iiwa/package.dsv
+[0.242s] -- Up-to-date: /home/u/work/install/ros2srrc_iiwa/share/ament_index/resource_index/packages/ros2srrc_iiwa
+[0.242s] -- Up-to-date: /home/u/work/install/ros2srrc_iiwa/share/ros2srrc_iiwa/cmake/ros2srrc_iiwaConfig.cmake
+[0.242s] -- Up-to-date: /home/u/work/install/ros2srrc_iiwa/share/ros2srrc_iiwa/cmake/ros2srrc_iiwaConfig-version.cmake
+[0.242s] -- Up-to-date: /home/u/work/install/ros2srrc_iiwa/share/ros2srrc_iiwa/package.xml
+[0.358s] Invoked command in '/home/u/work/build/ros2srrc_iiwa' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --install /home/u/work/build/ros2srrc_iiwa

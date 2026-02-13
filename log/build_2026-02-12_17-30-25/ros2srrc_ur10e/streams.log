@@ -1,0 +1,26 @@
+[0.073s] Invoking command in '/home/u/work/build/ros2srrc_ur10e': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/u/work/build/ros2srrc_ur10e -- -j20 -l20
+[1.093s] Invoked command in '/home/u/work/build/ros2srrc_ur10e' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/u/work/build/ros2srrc_ur10e -- -j20 -l20
+[1.097s] Invoking command in '/home/u/work/build/ros2srrc_ur10e': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/u/work/build/ros2srrc_ur10e
+[1.200s] -- Install configuration: ""
+[1.200s] -- Up-to-date: /home/u/work/install/ros2srrc_ur10e/share/ros2srrc_ur10e/config
+[1.200s] -- Up-to-date: /home/u/work/install/ros2srrc_ur10e/share/ros2srrc_ur10e/config/configurations.yaml
+[1.200s] -- Up-to-date: /home/u/work/install/ros2srrc_ur10e/share/ros2srrc_ur10e/urdf
+[1.200s] -- Up-to-date: /home/u/work/install/ros2srrc_ur10e/share/ros2srrc_ur10e/urdf/ur10e_robotiq_hande.urdf.xacro
+[1.200s] -- Up-to-date: /home/u/work/install/ros2srrc_ur10e/share/ros2srrc_ur10e/urdf/ur10e_robotiq_2f85.urdf.xacro
+[1.200s] -- Up-to-date: /home/u/work/install/ros2srrc_ur10e/share/ros2srrc_ur10e/urdf/ur10e.urdf.xacro
+[1.200s] -- Up-to-date: /home/u/work/install/ros2srrc_ur10e/share/ament_index/resource_index/package_run_dependencies/ros2srrc_ur10e
+[1.200s] -- Up-to-date: /home/u/work/install/ros2srrc_ur10e/share/ament_index/resource_index/parent_prefix_path/ros2srrc_ur10e
+[1.200s] -- Up-to-date: /home/u/work/install/ros2srrc_ur10e/share/ros2srrc_ur10e/environment/ament_prefix_path.sh
+[1.200s] -- Up-to-date: /home/u/work/install/ros2srrc_ur10e/share/ros2srrc_ur10e/environment/ament_prefix_path.dsv
+[1.200s] -- Up-to-date: /home/u/work/install/ros2srrc_ur10e/share/ros2srrc_ur10e/environment/path.sh
+[1.200s] -- Up-to-date: /home/u/work/install/ros2srrc_ur10e/share/ros2srrc_ur10e/environment/path.dsv
+[1.200s] -- Up-to-date: /home/u/work/install/ros2srrc_ur10e/share/ros2srrc_ur10e/local_setup.bash
+[1.201s] -- Up-to-date: /home/u/work/install/ros2srrc_ur10e/share/ros2srrc_ur10e/local_setup.sh
+[1.201s] -- Up-to-date: /home/u/work/install/ros2srrc_ur10e/share/ros2srrc_ur10e/local_setup.zsh
+[1.201s] -- Up-to-date: /home/u/work/install/ros2srrc_ur10e/share/ros2srrc_ur10e/local_setup.dsv
+[1.201s] -- Up-to-date: /home/u/work/install/ros2srrc_ur10e/share/ros2srrc_ur10e/package.dsv
+[1.201s] -- Up-to-date: /home/u/work/install/ros2srrc_ur10e/share/ament_index/resource_index/packages/ros2srrc_ur10e
+[1.201s] -- Up-to-date: /home/u/work/install/ros2srrc_ur10e/share/ros2srrc_ur10e/cmake/ros2srrc_ur10eConfig.cmake
+[1.201s] -- Up-to-date: /home/u/work/install/ros2srrc_ur10e/share/ros2srrc_ur10e/cmake/ros2srrc_ur10eConfig-version.cmake
+[1.201s] -- Up-to-date: /home/u/work/install/ros2srrc_ur10e/share/ros2srrc_ur10e/package.xml
+[1.259s] Invoked command in '/home/u/work/build/ros2srrc_ur10e' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/u/work/build/ros2srrc_ur10e

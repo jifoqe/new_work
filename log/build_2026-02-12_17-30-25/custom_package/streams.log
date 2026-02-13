@@ -1,0 +1,31 @@
+[0.102s] Invoking command in '/home/u/work/build/custom_package': AMENT_PREFIX_PATH=/home/u/work/install/techman_robot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/u/work/install/techman_robot_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/u/work/install/techman_robot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/u/work/install/techman_robot_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/u/work/build/custom_package -- -j20 -l20
+[0.162s] [35m[1mConsolidate compiler generated dependencies of target tm_send_command[0m
+[0.184s] [ 50%] Built target tm_send_command
+[0.184s] [ 75%] [32mBuilding CXX object CMakeFiles/sub_img.dir/src/sub_img.cpp.o[0m
+[13.907s] [100%] [32m[1mLinking CXX executable sub_img[0m
+[14.712s] [100%] Built target sub_img
+[14.737s] Invoked command in '/home/u/work/build/custom_package' returned '0': AMENT_PREFIX_PATH=/home/u/work/install/techman_robot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/u/work/install/techman_robot_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/u/work/install/techman_robot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/u/work/install/techman_robot_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/u/work/build/custom_package -- -j20 -l20
+[14.739s] Invoking command in '/home/u/work/build/custom_package': AMENT_PREFIX_PATH=/home/u/work/install/techman_robot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/u/work/install/techman_robot_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/u/work/install/techman_robot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/u/work/install/techman_robot_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/u/work/build/custom_package
+[14.748s] -- Install configuration: ""
+[14.748s] -- Installing: /home/u/work/install/custom_package/lib/custom_package/tm_send_command
+[14.749s] -- Set runtime path of "/home/u/work/install/custom_package/lib/custom_package/tm_send_command" to ""
+[14.749s] -- Installing: /home/u/work/install/custom_package/lib/custom_package/sub_img
+[14.753s] -- Set runtime path of "/home/u/work/install/custom_package/lib/custom_package/sub_img" to ""
+[14.753s] -- Installing: /home/u/work/install/custom_package/share/custom_package/image
+[14.753s] -- Installing: /home/u/work/install/custom_package/share/custom_package/image/techman_robot.jpg
+[14.755s] -- Installing: /home/u/work/install/custom_package/share/ament_index/resource_index/package_run_dependencies/custom_package
+[14.755s] -- Installing: /home/u/work/install/custom_package/share/ament_index/resource_index/parent_prefix_path/custom_package
+[14.756s] -- Installing: /home/u/work/install/custom_package/share/custom_package/environment/ament_prefix_path.sh
+[14.756s] -- Installing: /home/u/work/install/custom_package/share/custom_package/environment/ament_prefix_path.dsv
+[14.756s] -- Installing: /home/u/work/install/custom_package/share/custom_package/environment/path.sh
+[14.756s] -- Installing: /home/u/work/install/custom_package/share/custom_package/environment/path.dsv
+[14.756s] -- Installing: /home/u/work/install/custom_package/share/custom_package/local_setup.bash
+[14.756s] -- Installing: /home/u/work/install/custom_package/share/custom_package/local_setup.sh
+[14.757s] -- Installing: /home/u/work/install/custom_package/share/custom_package/local_setup.zsh
+[14.757s] -- Installing: /home/u/work/install/custom_package/share/custom_package/local_setup.dsv
+[14.757s] -- Installing: /home/u/work/install/custom_package/share/custom_package/package.dsv
+[14.758s] -- Installing: /home/u/work/install/custom_package/share/ament_index/resource_index/packages/custom_package
+[14.758s] -- Installing: /home/u/work/install/custom_package/share/custom_package/cmake/custom_packageConfig.cmake
+[14.758s] -- Installing: /home/u/work/install/custom_package/share/custom_package/cmake/custom_packageConfig-version.cmake
+[14.758s] -- Installing: /home/u/work/install/custom_package/share/custom_package/package.xml
+[14.761s] Invoked command in '/home/u/work/build/custom_package' returned '0': AMENT_PREFIX_PATH=/home/u/work/install/techman_robot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/u/work/install/techman_robot_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/u/work/install/techman_robot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/u/work/install/techman_robot_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/u/work/build/custom_package

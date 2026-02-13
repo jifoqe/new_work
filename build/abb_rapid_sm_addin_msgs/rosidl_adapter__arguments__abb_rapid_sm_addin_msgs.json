@@ -1,0 +1,16 @@
+{
+  "package_name": "abb_rapid_sm_addin_msgs",
+  "non_idl_tuples": [
+    "/home/u/work/src/ABBDriver/abb_ros2_msgs/abb_rapid_sm_addin_msgs:msg/EGMActivateSettings.msg",
+    "/home/u/work/src/ABBDriver/abb_ros2_msgs/abb_rapid_sm_addin_msgs:msg/EGMRunSettings.msg",
+    "/home/u/work/src/ABBDriver/abb_ros2_msgs/abb_rapid_sm_addin_msgs:msg/EGMSettings.msg",
+    "/home/u/work/src/ABBDriver/abb_ros2_msgs/abb_rapid_sm_addin_msgs:msg/EGMSetupSettings.msg",
+    "/home/u/work/src/ABBDriver/abb_ros2_msgs/abb_rapid_sm_addin_msgs:msg/EGMStopSettings.msg",
+    "/home/u/work/src/ABBDriver/abb_ros2_msgs/abb_rapid_sm_addin_msgs:msg/RuntimeState.msg",
+    "/home/u/work/src/ABBDriver/abb_ros2_msgs/abb_rapid_sm_addin_msgs:msg/StateMachineState.msg",
+    "/home/u/work/src/ABBDriver/abb_ros2_msgs/abb_rapid_sm_addin_msgs:srv/GetEGMSettings.srv",
+    "/home/u/work/src/ABBDriver/abb_ros2_msgs/abb_rapid_sm_addin_msgs:srv/SetEGMSettings.srv",
+    "/home/u/work/src/ABBDriver/abb_ros2_msgs/abb_rapid_sm_addin_msgs:srv/SetRAPIDRoutine.srv",
+    "/home/u/work/src/ABBDriver/abb_ros2_msgs/abb_rapid_sm_addin_msgs:srv/SetSGCommand.srv"
+  ]
+}

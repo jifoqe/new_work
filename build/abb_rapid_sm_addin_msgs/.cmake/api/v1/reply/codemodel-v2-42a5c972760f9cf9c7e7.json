@@ -1,0 +1,233 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-9da0e2da2c090abbdefd.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				},
+				{
+					"build" : "abb_rapid_sm_addin_msgs__py",
+					"jsonFile" : "directory-abb_rapid_sm_addin_msgs__py-ef45de61ce2f83bd0344.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/u/work/build/abb_rapid_sm_addin_msgs/abb_rapid_sm_addin_msgs__py",
+					"targetIndexes" : 
+					[
+						2
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "abb_rapid_sm_addin_msgs",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "abb_rapid_sm_addin_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-abb_rapid_sm_addin_msgs-d44b931aed1368738517.json",
+					"name" : "abb_rapid_sm_addin_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "abb_rapid_sm_addin_msgs__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-abb_rapid_sm_addin_msgs__cpp-eaa78eaaab014dd30542.json",
+					"name" : "abb_rapid_sm_addin_msgs__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "abb_rapid_sm_addin_msgs__py::@59f3d77fc5bc2e1ea213",
+					"jsonFile" : "target-abb_rapid_sm_addin_msgs__py-74ce5625d282ccc53685.json",
+					"name" : "abb_rapid_sm_addin_msgs__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "abb_rapid_sm_addin_msgs__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-abb_rapid_sm_addin_msgs__rosidl_generator_c-93030ee495b11600ae4c.json",
+					"name" : "abb_rapid_sm_addin_msgs__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "abb_rapid_sm_addin_msgs__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-abb_rapid_sm_addin_msgs__rosidl_generator_py-202fe0b944ccb98214f3.json",
+					"name" : "abb_rapid_sm_addin_msgs__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "abb_rapid_sm_addin_msgs__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-abb_rapid_sm_addin_msgs__rosidl_typesupport_c-757f039ebed708ad49cd.json",
+					"name" : "abb_rapid_sm_addin_msgs__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "abb_rapid_sm_addin_msgs__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-abb_rapid_sm_addin_msgs__rosidl_typesupport_c__pyext-eb7961d05a312416ed7d.json",
+					"name" : "abb_rapid_sm_addin_msgs__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "abb_rapid_sm_addin_msgs__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-abb_rapid_sm_addin_msgs__rosidl_typesupport_cpp-eb02168b96961051b86a.json",
+					"name" : "abb_rapid_sm_addin_msgs__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "abb_rapid_sm_addin_msgs__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-abb_rapid_sm_addin_msgs__rosidl_typesupport_fastrtps_c-3637571a5c5c3f0e8119.json",
+					"name" : "abb_rapid_sm_addin_msgs__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "abb_rapid_sm_addin_msgs__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-abb_rapid_sm_addin_msgs__rosidl_typesupport_fastrtps_c__pyext-8510186cd3304f70e43f.json",
+					"name" : "abb_rapid_sm_addin_msgs__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "abb_rapid_sm_addin_msgs__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-abb_rapid_sm_addin_msgs__rosidl_typesupport_fastrtps_cpp-e305b8b0bcee453775a7.json",
+					"name" : "abb_rapid_sm_addin_msgs__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "abb_rapid_sm_addin_msgs__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-abb_rapid_sm_addin_msgs__rosidl_typesupport_introspection_c-0ba03c8a8f0e3baae12c.json",
+					"name" : "abb_rapid_sm_addin_msgs__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "abb_rapid_sm_addin_msgs__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-abb_rapid_sm_addin_msgs__rosidl_typesupport_introspection_c__pyext-163cda01103c3417341a.json",
+					"name" : "abb_rapid_sm_addin_msgs__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "abb_rapid_sm_addin_msgs__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-abb_rapid_sm_addin_msgs__rosidl_typesupport_introspection_cpp-b0cc1af810f9ccf1cdb3.json",
+					"name" : "abb_rapid_sm_addin_msgs__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "abb_rapid_sm_addin_msgs_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-abb_rapid_sm_addin_msgs_uninstall-62b8802d5e47d6ae3dbe.json",
+					"name" : "abb_rapid_sm_addin_msgs_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_abb_rapid_sm_addin_msgs_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_abb_rapid_sm_addin_msgs_egg-1f8646d4197b8f028d49.json",
+					"name" : "ament_cmake_python_build_abb_rapid_sm_addin_msgs_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_abb_rapid_sm_addin_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_abb_rapid_sm_addin_msgs-e4274bcdb8c5b023127f.json",
+					"name" : "ament_cmake_python_copy_abb_rapid_sm_addin_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-d2d3ead936a25c757688.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/u/work/build/abb_rapid_sm_addin_msgs",
+		"source" : "/home/u/work/src/ABBDriver/abb_ros2_msgs/abb_rapid_sm_addin_msgs"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

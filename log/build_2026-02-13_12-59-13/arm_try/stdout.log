@@ -1,0 +1,41 @@
+-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/u/work/build/arm_try
+-- Install configuration: ""
+-- Up-to-date: /home/u/work/install/arm_try/share/ament_index/resource_index/package_run_dependencies/arm_try
+-- Installing: /home/u/work/install/arm_try/share/ament_index/resource_index/parent_prefix_path/arm_try
+-- Up-to-date: /home/u/work/install/arm_try/share/arm_try/environment/ament_prefix_path.sh
+-- Installing: /home/u/work/install/arm_try/share/arm_try/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/u/work/install/arm_try/share/arm_try/environment/path.sh
+-- Installing: /home/u/work/install/arm_try/share/arm_try/environment/path.dsv
+-- Up-to-date: /home/u/work/install/arm_try/share/arm_try/local_setup.bash
+-- Up-to-date: /home/u/work/install/arm_try/share/arm_try/local_setup.sh
+-- Up-to-date: /home/u/work/install/arm_try/share/arm_try/local_setup.zsh
+-- Installing: /home/u/work/install/arm_try/share/arm_try/local_setup.dsv
+-- Installing: /home/u/work/install/arm_try/share/arm_try/package.dsv
+-- Up-to-date: /home/u/work/install/arm_try/share/ament_index/resource_index/packages/arm_try
+-- Up-to-date: /home/u/work/install/arm_try/share/arm_try/cmake/arm_tryConfig.cmake
+-- Up-to-date: /home/u/work/install/arm_try/share/arm_try/cmake/arm_tryConfig-version.cmake
+-- Installing: /home/u/work/install/arm_try/share/arm_try/package.xml
+-- Up-to-date: /home/u/work/install/arm_try/share/arm_try/launch
+-- Installing: /home/u/work/install/arm_try/share/arm_try/launch/rsp.launch.py
+-- Installing: /home/u/work/install/arm_try/share/arm_try/launch/moveit_rviz.launch.py
+-- Installing: /home/u/work/install/arm_try/share/arm_try/launch/move_group.launch.py
+-- Installing: /home/u/work/install/arm_try/share/arm_try/launch/demo.launch.py
+-- Installing: /home/u/work/install/arm_try/share/arm_try/launch/static_virtual_joint_tfs.launch.py
+-- Installing: /home/u/work/install/arm_try/share/arm_try/launch/spawn_controllers.launch.py
+-- Installing: /home/u/work/install/arm_try/share/arm_try/launch/warehouse_db.launch.py
+-- Installing: /home/u/work/install/arm_try/share/arm_try/launch/setup_assistant.launch.py
+-- Up-to-date: /home/u/work/install/arm_try/share/arm_try/config
+-- Installing: /home/u/work/install/arm_try/share/arm_try/config/joint_limits.yaml
+-- Installing: /home/u/work/install/arm_try/share/arm_try/config/initial_positions.yaml
+-- Installing: /home/u/work/install/arm_try/share/arm_try/config/pilz_cartesian_limits.yaml
+-- Installing: /home/u/work/install/arm_try/share/arm_try/config/tm5x-700.ros2_control.xacro
+-- Installing: /home/u/work/install/arm_try/share/arm_try/config/tm5x-700.srdf
+-- Installing: /home/u/work/install/arm_try/share/arm_try/config/moveit.rviz
+-- Installing: /home/u/work/install/arm_try/share/arm_try/config/ros2_controllers.yaml
+-- Installing: /home/u/work/install/arm_try/share/arm_try/config/kinematics.yaml
+-- Installing: /home/u/work/install/arm_try/share/arm_try/config/moveit_controllers.yaml
+-- Installing: /home/u/work/install/arm_try/share/arm_try/config/tm5x-700.urdf.xacro
+-- Installing: /home/u/work/install/arm_try/share/arm_try/.setup_assistant

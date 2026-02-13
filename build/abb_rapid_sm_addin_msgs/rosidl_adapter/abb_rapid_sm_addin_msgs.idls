@@ -1,0 +1,11 @@
+/home/u/work/build/abb_rapid_sm_addin_msgs/rosidl_adapter/abb_rapid_sm_addin_msgs:msg/EGMActivateSettings.idl
+/home/u/work/build/abb_rapid_sm_addin_msgs/rosidl_adapter/abb_rapid_sm_addin_msgs:msg/EGMRunSettings.idl
+/home/u/work/build/abb_rapid_sm_addin_msgs/rosidl_adapter/abb_rapid_sm_addin_msgs:msg/EGMSettings.idl
+/home/u/work/build/abb_rapid_sm_addin_msgs/rosidl_adapter/abb_rapid_sm_addin_msgs:msg/EGMSetupSettings.idl
+/home/u/work/build/abb_rapid_sm_addin_msgs/rosidl_adapter/abb_rapid_sm_addin_msgs:msg/EGMStopSettings.idl
+/home/u/work/build/abb_rapid_sm_addin_msgs/rosidl_adapter/abb_rapid_sm_addin_msgs:msg/RuntimeState.idl
+/home/u/work/build/abb_rapid_sm_addin_msgs/rosidl_adapter/abb_rapid_sm_addin_msgs:msg/StateMachineState.idl
+/home/u/work/build/abb_rapid_sm_addin_msgs/rosidl_adapter/abb_rapid_sm_addin_msgs:srv/GetEGMSettings.idl
+/home/u/work/build/abb_rapid_sm_addin_msgs/rosidl_adapter/abb_rapid_sm_addin_msgs:srv/SetEGMSettings.idl
+/home/u/work/build/abb_rapid_sm_addin_msgs/rosidl_adapter/abb_rapid_sm_addin_msgs:srv/SetRAPIDRoutine.idl
+/home/u/work/build/abb_rapid_sm_addin_msgs/rosidl_adapter/abb_rapid_sm_addin_msgs:srv/SetSGCommand.idl

@@ -1,0 +1,17 @@
+/home/u/work/install/ros2srrc_gazebo/share/ros2srrc_gazebo/worlds/empty.world
+/home/u/work/install/ros2srrc_gazebo/share/ros2srrc_gazebo/worlds/ros2srrc_gazebo.world
+/home/u/work/install/ros2srrc_gazebo/share/ament_index/resource_index/package_run_dependencies/ros2srrc_gazebo
+/home/u/work/install/ros2srrc_gazebo/share/ament_index/resource_index/parent_prefix_path/ros2srrc_gazebo
+/home/u/work/install/ros2srrc_gazebo/share/ros2srrc_gazebo/environment/ament_prefix_path.sh
+/home/u/work/install/ros2srrc_gazebo/share/ros2srrc_gazebo/environment/ament_prefix_path.dsv
+/home/u/work/install/ros2srrc_gazebo/share/ros2srrc_gazebo/environment/path.sh
+/home/u/work/install/ros2srrc_gazebo/share/ros2srrc_gazebo/environment/path.dsv
+/home/u/work/install/ros2srrc_gazebo/share/ros2srrc_gazebo/local_setup.bash
+/home/u/work/install/ros2srrc_gazebo/share/ros2srrc_gazebo/local_setup.sh
+/home/u/work/install/ros2srrc_gazebo/share/ros2srrc_gazebo/local_setup.zsh
+/home/u/work/install/ros2srrc_gazebo/share/ros2srrc_gazebo/local_setup.dsv
+/home/u/work/install/ros2srrc_gazebo/share/ros2srrc_gazebo/package.dsv
+/home/u/work/install/ros2srrc_gazebo/share/ament_index/resource_index/packages/ros2srrc_gazebo
+/home/u/work/install/ros2srrc_gazebo/share/ros2srrc_gazebo/cmake/ros2srrc_gazeboConfig.cmake
+/home/u/work/install/ros2srrc_gazebo/share/ros2srrc_gazebo/cmake/ros2srrc_gazeboConfig-version.cmake
+/home/u/work/install/ros2srrc_gazebo/share/ros2srrc_gazebo/package.xml

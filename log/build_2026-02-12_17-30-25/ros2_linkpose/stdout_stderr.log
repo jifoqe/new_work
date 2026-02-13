@@ -1,0 +1,27 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/ros2_linkpose_plugin.dir/src/ros2_linkpose_plugin.cpp.o[0m
+[100%] [32m[1mLinking CXX shared library libros2_linkpose_plugin.so[0m
+[100%] Built target ros2_linkpose_plugin
+-- Install configuration: ""
+-- Installing: /home/u/work/install/ros2_linkpose/share/ros2_linkpose/environment/library_path.sh
+-- Installing: /home/u/work/install/ros2_linkpose/share/ros2_linkpose/environment/library_path.dsv
+-- Installing: /home/u/work/install/ros2_linkpose/lib/libros2_linkpose_plugin.so
+-- Set runtime path of "/home/u/work/install/ros2_linkpose/lib/libros2_linkpose_plugin.so" to ""
+-- Installing: /home/u/work/install/ros2_linkpose/share/ros2_linkpose/python
+-- Installing: /home/u/work/install/ros2_linkpose/share/ros2_linkpose/python/SpawnObject.py
+-- Installing: /home/u/work/install/ros2_linkpose/lib/ros2_linkpose/SpawnObject.py
+-- Installing: /home/u/work/install/ros2_linkpose/share/ament_index/resource_index/package_run_dependencies/ros2_linkpose
+-- Installing: /home/u/work/install/ros2_linkpose/share/ament_index/resource_index/parent_prefix_path/ros2_linkpose
+-- Installing: /home/u/work/install/ros2_linkpose/share/ros2_linkpose/environment/ament_prefix_path.sh
+-- Installing: /home/u/work/install/ros2_linkpose/share/ros2_linkpose/environment/ament_prefix_path.dsv
+-- Installing: /home/u/work/install/ros2_linkpose/share/ros2_linkpose/environment/path.sh
+-- Installing: /home/u/work/install/ros2_linkpose/share/ros2_linkpose/environment/path.dsv
+-- Installing: /home/u/work/install/ros2_linkpose/share/ros2_linkpose/local_setup.bash
+-- Installing: /home/u/work/install/ros2_linkpose/share/ros2_linkpose/local_setup.sh
+-- Installing: /home/u/work/install/ros2_linkpose/share/ros2_linkpose/local_setup.zsh
+-- Installing: /home/u/work/install/ros2_linkpose/share/ros2_linkpose/local_setup.dsv
+-- Installing: /home/u/work/install/ros2_linkpose/share/ros2_linkpose/package.dsv
+-- Installing: /home/u/work/install/ros2_linkpose/share/ament_index/resource_index/packages/ros2_linkpose
+-- Installing: /home/u/work/install/ros2_linkpose/share/ros2_linkpose/cmake/ament_cmake_export_libraries-extras.cmake
+-- Installing: /home/u/work/install/ros2_linkpose/share/ros2_linkpose/cmake/ros2_linkposeConfig.cmake
+-- Installing: /home/u/work/install/ros2_linkpose/share/ros2_linkpose/cmake/ros2_linkposeConfig-version.cmake
+-- Installing: /home/u/work/install/ros2_linkpose/share/ros2_linkpose/package.xml

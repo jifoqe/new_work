@@ -1,0 +1,233 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-a8ae7a593b7047bebe56.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				},
+				{
+					"build" : "objectpose_msgs__py",
+					"jsonFile" : "directory-objectpose_msgs__py-683304ce03415394876a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/u/work/build/objectpose_msgs/objectpose_msgs__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "objectpose_msgs",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_objectpose_msgs_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_objectpose_msgs_egg-e75c06d3ccaded039043.json",
+					"name" : "ament_cmake_python_build_objectpose_msgs_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_objectpose_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_objectpose_msgs-b543e4931d1c9ebf85af.json",
+					"name" : "ament_cmake_python_copy_objectpose_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "objectpose_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-objectpose_msgs-417e88f565fe77f97a28.json",
+					"name" : "objectpose_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "objectpose_msgs__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-objectpose_msgs__cpp-b6fe2b6789133fe3a4a1.json",
+					"name" : "objectpose_msgs__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "objectpose_msgs__py::@e5c205b8f887f85a7f69",
+					"jsonFile" : "target-objectpose_msgs__py-236225b497965cee0e62.json",
+					"name" : "objectpose_msgs__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "objectpose_msgs__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-objectpose_msgs__rosidl_generator_c-e5f4a0cb787af2abbf90.json",
+					"name" : "objectpose_msgs__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "objectpose_msgs__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-objectpose_msgs__rosidl_generator_py-a0f84d70979f52fa04ff.json",
+					"name" : "objectpose_msgs__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "objectpose_msgs__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-objectpose_msgs__rosidl_typesupport_c-59018c82a21e21807535.json",
+					"name" : "objectpose_msgs__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "objectpose_msgs__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-objectpose_msgs__rosidl_typesupport_c__pyext-9dc259750428643626ca.json",
+					"name" : "objectpose_msgs__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "objectpose_msgs__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-objectpose_msgs__rosidl_typesupport_cpp-8380a1552b64b3d2f509.json",
+					"name" : "objectpose_msgs__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "objectpose_msgs__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-objectpose_msgs__rosidl_typesupport_fastrtps_c-00e938844934194b916d.json",
+					"name" : "objectpose_msgs__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "objectpose_msgs__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-objectpose_msgs__rosidl_typesupport_fastrtps_c__pyext-6cb51c26fce78e0da623.json",
+					"name" : "objectpose_msgs__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "objectpose_msgs__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-objectpose_msgs__rosidl_typesupport_fastrtps_cpp-1fd1ca4ec6d625ae5b17.json",
+					"name" : "objectpose_msgs__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "objectpose_msgs__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-objectpose_msgs__rosidl_typesupport_introspection_c-d4302fd4575e22b59ed5.json",
+					"name" : "objectpose_msgs__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "objectpose_msgs__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-objectpose_msgs__rosidl_typesupport_introspection_c__pyext-b3511956e0833090e66c.json",
+					"name" : "objectpose_msgs__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "objectpose_msgs__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-objectpose_msgs__rosidl_typesupport_introspection_cpp-f7b3450094e9664990ef.json",
+					"name" : "objectpose_msgs__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "objectpose_msgs_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-objectpose_msgs_uninstall-18738f45634d8285971d.json",
+					"name" : "objectpose_msgs_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-097ac1b3a7bee3cab6eb.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/u/work/build/objectpose_msgs",
+		"source" : "/home/u/work/src/IFRA_ObjectPose/objectpose_msgs"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

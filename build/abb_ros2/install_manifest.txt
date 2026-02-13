@@ -1,0 +1,15 @@
+/home/u/work/install/abb_ros2/share/ament_index/resource_index/package_run_dependencies/abb_ros2
+/home/u/work/install/abb_ros2/share/ament_index/resource_index/parent_prefix_path/abb_ros2
+/home/u/work/install/abb_ros2/share/abb_ros2/environment/ament_prefix_path.sh
+/home/u/work/install/abb_ros2/share/abb_ros2/environment/ament_prefix_path.dsv
+/home/u/work/install/abb_ros2/share/abb_ros2/environment/path.sh
+/home/u/work/install/abb_ros2/share/abb_ros2/environment/path.dsv
+/home/u/work/install/abb_ros2/share/abb_ros2/local_setup.bash
+/home/u/work/install/abb_ros2/share/abb_ros2/local_setup.sh
+/home/u/work/install/abb_ros2/share/abb_ros2/local_setup.zsh
+/home/u/work/install/abb_ros2/share/abb_ros2/local_setup.dsv
+/home/u/work/install/abb_ros2/share/abb_ros2/package.dsv
+/home/u/work/install/abb_ros2/share/ament_index/resource_index/packages/abb_ros2
+/home/u/work/install/abb_ros2/share/abb_ros2/cmake/abb_ros2Config.cmake
+/home/u/work/install/abb_ros2/share/abb_ros2/cmake/abb_ros2Config-version.cmake
+/home/u/work/install/abb_ros2/share/abb_ros2/package.xml

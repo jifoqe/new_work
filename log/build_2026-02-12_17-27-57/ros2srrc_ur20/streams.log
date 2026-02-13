@@ -1,0 +1,49 @@
+[0.167s] Invoking command in '/home/u/work/build/ros2srrc_ur20': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake /home/u/work/src/ros2_SimRealRobotControl/packages/ros2srrc_ur20 -DCMAKE_INSTALL_PREFIX=/home/u/work/install/ros2srrc_ur20
+[2.140s] -- The C compiler identification is GNU 11.4.0
+[2.140s] -- The CXX compiler identification is GNU 11.4.0
+[2.140s] -- Detecting C compiler ABI info
+[2.140s] -- Detecting C compiler ABI info - done
+[2.140s] -- Check for working C compiler: /usr/bin/cc - skipped
+[2.140s] -- Detecting C compile features
+[2.140s] -- Detecting C compile features - done
+[2.140s] -- Detecting CXX compiler ABI info
+[2.140s] -- Detecting CXX compiler ABI info - done
+[2.140s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.140s] -- Detecting CXX compile features
+[2.140s] -- Detecting CXX compile features - done
+[2.140s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.140s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[2.140s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.335s] -- Added test 'copyright' to check source files copyright and LICENSE
+[2.338s] -- Added test 'lint_cmake' to check CMake code style
+[2.338s] -- Added test 'xmllint' to check XML markup files
+[2.338s] -- Configuring done
+[2.338s] -- Generating done
+[2.338s] -- Build files have been written to: /home/u/work/build/ros2srrc_ur20
+[2.523s] Invoked command in '/home/u/work/build/ros2srrc_ur20' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake /home/u/work/src/ros2_SimRealRobotControl/packages/ros2srrc_ur20 -DCMAKE_INSTALL_PREFIX=/home/u/work/install/ros2srrc_ur20
+[2.523s] Invoking command in '/home/u/work/build/ros2srrc_ur20': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --build /home/u/work/build/ros2srrc_ur20 -- -j20 -l20
+[2.832s] Invoked command in '/home/u/work/build/ros2srrc_ur20' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --build /home/u/work/build/ros2srrc_ur20 -- -j20 -l20
+[2.840s] Invoking command in '/home/u/work/build/ros2srrc_ur20': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --install /home/u/work/build/ros2srrc_ur20
+[2.935s] -- Install configuration: ""
+[2.935s] -- Installing: /home/u/work/install/ros2srrc_ur20/share/ros2srrc_ur20/config
+[2.935s] -- Installing: /home/u/work/install/ros2srrc_ur20/share/ros2srrc_ur20/config/configurations.yaml
+[2.935s] -- Installing: /home/u/work/install/ros2srrc_ur20/share/ros2srrc_ur20/urdf
+[2.936s] -- Installing: /home/u/work/install/ros2srrc_ur20/share/ros2srrc_ur20/urdf/ur20_robotiq_2f85.urdf.xacro
+[2.936s] -- Installing: /home/u/work/install/ros2srrc_ur20/share/ros2srrc_ur20/urdf/ur20.urdf.xacro
+[2.936s] -- Installing: /home/u/work/install/ros2srrc_ur20/share/ros2srrc_ur20/urdf/ur20_robotiq_hande.urdf.xacro
+[2.936s] -- Installing: /home/u/work/install/ros2srrc_ur20/share/ament_index/resource_index/package_run_dependencies/ros2srrc_ur20
+[2.936s] -- Installing: /home/u/work/install/ros2srrc_ur20/share/ament_index/resource_index/parent_prefix_path/ros2srrc_ur20
+[2.936s] -- Installing: /home/u/work/install/ros2srrc_ur20/share/ros2srrc_ur20/environment/ament_prefix_path.sh
+[2.936s] -- Installing: /home/u/work/install/ros2srrc_ur20/share/ros2srrc_ur20/environment/ament_prefix_path.dsv
+[2.936s] -- Installing: /home/u/work/install/ros2srrc_ur20/share/ros2srrc_ur20/environment/path.sh
+[2.936s] -- Installing: /home/u/work/install/ros2srrc_ur20/share/ros2srrc_ur20/environment/path.dsv
+[2.936s] -- Installing: /home/u/work/install/ros2srrc_ur20/share/ros2srrc_ur20/local_setup.bash
+[2.936s] -- Installing: /home/u/work/install/ros2srrc_ur20/share/ros2srrc_ur20/local_setup.sh
+[2.937s] -- Installing: /home/u/work/install/ros2srrc_ur20/share/ros2srrc_ur20/local_setup.zsh
+[2.937s] -- Installing: /home/u/work/install/ros2srrc_ur20/share/ros2srrc_ur20/local_setup.dsv
+[2.937s] -- Installing: /home/u/work/install/ros2srrc_ur20/share/ros2srrc_ur20/package.dsv
+[2.937s] -- Installing: /home/u/work/install/ros2srrc_ur20/share/ament_index/resource_index/packages/ros2srrc_ur20
+[2.937s] -- Installing: /home/u/work/install/ros2srrc_ur20/share/ros2srrc_ur20/cmake/ros2srrc_ur20Config.cmake
+[2.937s] -- Installing: /home/u/work/install/ros2srrc_ur20/share/ros2srrc_ur20/cmake/ros2srrc_ur20Config-version.cmake
+[2.937s] -- Installing: /home/u/work/install/ros2srrc_ur20/share/ros2srrc_ur20/package.xml
+[3.060s] Invoked command in '/home/u/work/build/ros2srrc_ur20' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --install /home/u/work/build/ros2srrc_ur20

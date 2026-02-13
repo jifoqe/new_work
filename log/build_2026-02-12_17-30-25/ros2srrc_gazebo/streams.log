@@ -1,0 +1,23 @@
+[0.105s] Invoking command in '/home/u/work/build/ros2srrc_gazebo': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/u/work/build/ros2srrc_gazebo -- -j20 -l20
+[0.207s] Invoked command in '/home/u/work/build/ros2srrc_gazebo' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/u/work/build/ros2srrc_gazebo -- -j20 -l20
+[0.207s] Invoking command in '/home/u/work/build/ros2srrc_gazebo': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/u/work/build/ros2srrc_gazebo
+[0.221s] -- Install configuration: ""
+[0.221s] -- Up-to-date: /home/u/work/install/ros2srrc_gazebo/share/ros2srrc_gazebo/worlds
+[0.221s] -- Up-to-date: /home/u/work/install/ros2srrc_gazebo/share/ros2srrc_gazebo/worlds/empty.world
+[0.221s] -- Up-to-date: /home/u/work/install/ros2srrc_gazebo/share/ros2srrc_gazebo/worlds/ros2srrc_gazebo.world
+[0.221s] -- Up-to-date: /home/u/work/install/ros2srrc_gazebo/share/ament_index/resource_index/package_run_dependencies/ros2srrc_gazebo
+[0.221s] -- Up-to-date: /home/u/work/install/ros2srrc_gazebo/share/ament_index/resource_index/parent_prefix_path/ros2srrc_gazebo
+[0.221s] -- Up-to-date: /home/u/work/install/ros2srrc_gazebo/share/ros2srrc_gazebo/environment/ament_prefix_path.sh
+[0.221s] -- Up-to-date: /home/u/work/install/ros2srrc_gazebo/share/ros2srrc_gazebo/environment/ament_prefix_path.dsv
+[0.221s] -- Up-to-date: /home/u/work/install/ros2srrc_gazebo/share/ros2srrc_gazebo/environment/path.sh
+[0.221s] -- Up-to-date: /home/u/work/install/ros2srrc_gazebo/share/ros2srrc_gazebo/environment/path.dsv
+[0.221s] -- Up-to-date: /home/u/work/install/ros2srrc_gazebo/share/ros2srrc_gazebo/local_setup.bash
+[0.221s] -- Up-to-date: /home/u/work/install/ros2srrc_gazebo/share/ros2srrc_gazebo/local_setup.sh
+[0.221s] -- Up-to-date: /home/u/work/install/ros2srrc_gazebo/share/ros2srrc_gazebo/local_setup.zsh
+[0.221s] -- Up-to-date: /home/u/work/install/ros2srrc_gazebo/share/ros2srrc_gazebo/local_setup.dsv
+[0.222s] -- Installing: /home/u/work/install/ros2srrc_gazebo/share/ros2srrc_gazebo/package.dsv
+[0.222s] -- Up-to-date: /home/u/work/install/ros2srrc_gazebo/share/ament_index/resource_index/packages/ros2srrc_gazebo
+[0.222s] -- Up-to-date: /home/u/work/install/ros2srrc_gazebo/share/ros2srrc_gazebo/cmake/ros2srrc_gazeboConfig.cmake
+[0.222s] -- Up-to-date: /home/u/work/install/ros2srrc_gazebo/share/ros2srrc_gazebo/cmake/ros2srrc_gazeboConfig-version.cmake
+[0.222s] -- Up-to-date: /home/u/work/install/ros2srrc_gazebo/share/ros2srrc_gazebo/package.xml
+[0.303s] Invoked command in '/home/u/work/build/ros2srrc_gazebo' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/u/work/build/ros2srrc_gazebo

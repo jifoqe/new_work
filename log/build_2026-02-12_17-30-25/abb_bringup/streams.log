@@ -1,0 +1,34 @@
+[0.125s] Invoking command in '/home/u/work/build/abb_bringup': AMENT_PREFIX_PATH=/home/u/work/install/abb_irb1200_5_90_moveit_config:/home/u/work/install/abb_resources:/home/u/work/install/abb_irb1200_support:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/u/work/install/abb_irb1200_5_90_moveit_config:/home/u/work/install/abb_resources:/home/u/work/install/abb_irb1200_support:/opt/ros/humble /usr/bin/cmake --build /home/u/work/build/abb_bringup -- -j20 -l20
+[0.841s] [35m[1mConsolidate compiler generated dependencies of target gtest[0m
+[0.841s] [35m[1mConsolidate compiler generated dependencies of target gtest_main[0m
+[0.841s] [ 33%] Built target gtest_main
+[0.841s] [ 66%] Built target gtest
+[0.841s] [ 83%] [32mBuilding CXX object CMakeFiles/test_command_topics.dir/test/test_command_topics.cpp.o[0m
+[7.687s] [100%] [32m[1mLinking CXX executable test_command_topics[0m
+[8.169s] [100%] Built target test_command_topics
+[8.306s] Invoked command in '/home/u/work/build/abb_bringup' returned '0': AMENT_PREFIX_PATH=/home/u/work/install/abb_irb1200_5_90_moveit_config:/home/u/work/install/abb_resources:/home/u/work/install/abb_irb1200_support:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/u/work/install/abb_irb1200_5_90_moveit_config:/home/u/work/install/abb_resources:/home/u/work/install/abb_irb1200_support:/opt/ros/humble /usr/bin/cmake --build /home/u/work/build/abb_bringup -- -j20 -l20
+[8.387s] Invoking command in '/home/u/work/build/abb_bringup': AMENT_PREFIX_PATH=/home/u/work/install/abb_irb1200_5_90_moveit_config:/home/u/work/install/abb_resources:/home/u/work/install/abb_irb1200_support:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/u/work/install/abb_irb1200_5_90_moveit_config:/home/u/work/install/abb_resources:/home/u/work/install/abb_irb1200_support:/opt/ros/humble /usr/bin/cmake --install /home/u/work/build/abb_bringup
+[8.392s] -- Install configuration: ""
+[8.392s] -- Installing: /home/u/work/install/abb_bringup/share/abb_bringup/config
+[8.392s] -- Installing: /home/u/work/install/abb_bringup/share/abb_bringup/config/abb_controllers.yaml
+[8.392s] -- Installing: /home/u/work/install/abb_bringup/share/abb_bringup/launch
+[8.392s] -- Installing: /home/u/work/install/abb_bringup/share/abb_bringup/launch/abb_control.launch.py
+[8.392s] -- Installing: /home/u/work/install/abb_bringup/share/abb_bringup/launch/abb_moveit.launch.py
+[8.396s] -- Installing: /home/u/work/install/abb_bringup/share/abb_bringup/launch/abb_rws_client.launch.py
+[8.396s] -- Installing: /home/u/work/install/abb_bringup/share/ament_index/resource_index/package_run_dependencies/abb_bringup
+[8.397s] -- Installing: /home/u/work/install/abb_bringup/share/ament_index/resource_index/parent_prefix_path/abb_bringup
+[8.397s] -- Installing: /home/u/work/install/abb_bringup/share/abb_bringup/environment/ament_prefix_path.sh
+[8.397s] -- Installing: /home/u/work/install/abb_bringup/share/abb_bringup/environment/ament_prefix_path.dsv
+[8.397s] -- Installing: /home/u/work/install/abb_bringup/share/abb_bringup/environment/path.sh
+[8.397s] -- Installing: /home/u/work/install/abb_bringup/share/abb_bringup/environment/path.dsv
+[8.397s] -- Installing: /home/u/work/install/abb_bringup/share/abb_bringup/local_setup.bash
+[8.398s] -- Installing: /home/u/work/install/abb_bringup/share/abb_bringup/local_setup.sh
+[8.398s] -- Installing: /home/u/work/install/abb_bringup/share/abb_bringup/local_setup.zsh
+[8.398s] -- Installing: /home/u/work/install/abb_bringup/share/abb_bringup/local_setup.dsv
+[8.398s] -- Installing: /home/u/work/install/abb_bringup/share/abb_bringup/package.dsv
+[8.398s] -- Installing: /home/u/work/install/abb_bringup/share/ament_index/resource_index/packages/abb_bringup
+[8.398s] -- Installing: /home/u/work/install/abb_bringup/share/abb_bringup/cmake/ament_cmake_export_dependencies-extras.cmake
+[8.398s] -- Installing: /home/u/work/install/abb_bringup/share/abb_bringup/cmake/abb_bringupConfig.cmake
+[8.398s] -- Installing: /home/u/work/install/abb_bringup/share/abb_bringup/cmake/abb_bringupConfig-version.cmake
+[8.398s] -- Installing: /home/u/work/install/abb_bringup/share/abb_bringup/package.xml
+[8.605s] Invoked command in '/home/u/work/build/abb_bringup' returned '0': AMENT_PREFIX_PATH=/home/u/work/install/abb_irb1200_5_90_moveit_config:/home/u/work/install/abb_resources:/home/u/work/install/abb_irb1200_support:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/u/work/install/abb_irb1200_5_90_moveit_config:/home/u/work/install/abb_resources:/home/u/work/install/abb_irb1200_support:/opt/ros/humble /usr/bin/cmake --install /home/u/work/build/abb_bringup

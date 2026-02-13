@@ -1,0 +1,233 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-56075534e4c2bb2a9cdd.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				},
+				{
+					"build" : "ros2_robotiqgripper__py",
+					"jsonFile" : "directory-ros2_robotiqgripper__py-98d53c92ebea9e79a95f.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/u/work/build/ros2_robotiqgripper/ros2_robotiqgripper__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "ros2_robotiqgripper",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_ros2_robotiqgripper_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_ros2_robotiqgripper_egg-d8993dfe19460a736b42.json",
+					"name" : "ament_cmake_python_build_ros2_robotiqgripper_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_ros2_robotiqgripper::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_ros2_robotiqgripper-152ed3c042c41ca232f4.json",
+					"name" : "ament_cmake_python_copy_ros2_robotiqgripper",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros2_robotiqgripper::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros2_robotiqgripper-fefc28910695694eb177.json",
+					"name" : "ros2_robotiqgripper",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros2_robotiqgripper__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros2_robotiqgripper__cpp-32fafd76d746f0bcb389.json",
+					"name" : "ros2_robotiqgripper__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ros2_robotiqgripper__py::@273750ccbba68adad7ed",
+					"jsonFile" : "target-ros2_robotiqgripper__py-be9f449cefe5cc0f8d22.json",
+					"name" : "ros2_robotiqgripper__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros2_robotiqgripper__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros2_robotiqgripper__rosidl_generator_c-aef7b1f12769d2045d6b.json",
+					"name" : "ros2_robotiqgripper__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros2_robotiqgripper__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros2_robotiqgripper__rosidl_generator_py-caf24c16a302a45caf03.json",
+					"name" : "ros2_robotiqgripper__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros2_robotiqgripper__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros2_robotiqgripper__rosidl_typesupport_c-75759203f052f4c84052.json",
+					"name" : "ros2_robotiqgripper__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros2_robotiqgripper__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros2_robotiqgripper__rosidl_typesupport_c__pyext-eb8ec265825a59403e69.json",
+					"name" : "ros2_robotiqgripper__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros2_robotiqgripper__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros2_robotiqgripper__rosidl_typesupport_cpp-b193b17db3bc89fc535a.json",
+					"name" : "ros2_robotiqgripper__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros2_robotiqgripper__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros2_robotiqgripper__rosidl_typesupport_fastrtps_c-169882418c1cfaa4a530.json",
+					"name" : "ros2_robotiqgripper__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros2_robotiqgripper__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros2_robotiqgripper__rosidl_typesupport_fastrtps_c__pyext-f6b220305650221e36af.json",
+					"name" : "ros2_robotiqgripper__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros2_robotiqgripper__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros2_robotiqgripper__rosidl_typesupport_fastrtps_cpp-82914c5d23fc83af4875.json",
+					"name" : "ros2_robotiqgripper__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros2_robotiqgripper__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros2_robotiqgripper__rosidl_typesupport_introspection_c-d7bd8cfa4ddcca7bbd41.json",
+					"name" : "ros2_robotiqgripper__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros2_robotiqgripper__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros2_robotiqgripper__rosidl_typesupport_introspection_c__pyext-352ebae3a99a610719ef.json",
+					"name" : "ros2_robotiqgripper__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros2_robotiqgripper__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros2_robotiqgripper__rosidl_typesupport_introspection_cpp-8f2e9c0d8746ecba8245.json",
+					"name" : "ros2_robotiqgripper__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros2_robotiqgripper_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros2_robotiqgripper_uninstall-541bd6d57c1d07a4cb8b.json",
+					"name" : "ros2_robotiqgripper_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-eb2b807ab4bcbc9f23fa.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/u/work/build/ros2_robotiqgripper",
+		"source" : "/home/u/work/src/ros2_RobotiqGripper"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

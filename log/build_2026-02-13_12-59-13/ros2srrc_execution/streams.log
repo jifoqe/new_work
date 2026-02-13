@@ -1,0 +1,77 @@
+[0.172s] Invoking command in '/home/u/work/build/ros2srrc_execution': AMENT_PREFIX_PATH=/home/u/work/install/ros2_objectpose:/home/u/work/install/ros2_linkpose:/home/u/work/install/ros2_linkattacher:/home/u/work/install/ros2srrc_data:/home/u/work/install/ros2_robotiqgripper:/home/u/work/install/objectpose_msgs:/home/u/work/install/linkpose_msgs:/home/u/work/install/linkattacher_msgs:/home/u/work/install/abb_robot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/u/work/install/ros2_objectpose:/home/u/work/install/ros2_linkpose:/home/u/work/install/ros2_linkattacher:/home/u/work/install/ros2srrc_data:/home/u/work/install/ros2_robotiqgripper:/home/u/work/install/objectpose_msgs:/home/u/work/install/linkpose_msgs:/home/u/work/install/linkattacher_msgs:/home/u/work/install/abb_robot_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/u/work/install/ros2_objectpose/lib:/home/u/work/install/ros2_linkpose/lib:/home/u/work/install/ros2_linkattacher/lib:/home/u/work/install/ros2srrc_data/lib:/home/u/work/install/ros2_robotiqgripper/lib:/home/u/work/install/objectpose_msgs/lib:/home/u/work/install/linkpose_msgs/lib:/home/u/work/install/linkattacher_msgs/lib:/home/u/work/install/abb_robot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/u/work/install/ros2srrc_data/local/lib/python3.10/dist-packages:/home/u/work/install/ros2_robotiqgripper/local/lib/python3.10/dist-packages:/home/u/work/install/objectpose_msgs/local/lib/python3.10/dist-packages:/home/u/work/install/linkpose_msgs/local/lib/python3.10/dist-packages:/home/u/work/install/linkattacher_msgs/local/lib/python3.10/dist-packages:/home/u/work/install/abb_robot_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/u/work/build/ros2srrc_execution -- -j20 -l20
+[0.232s] [ 16%] Built target robpose
+[0.232s] [ 33%] Built target robmove
+[0.237s] [100%] Built target move
+[0.272s] Invoked command in '/home/u/work/build/ros2srrc_execution' returned '0': AMENT_PREFIX_PATH=/home/u/work/install/ros2_objectpose:/home/u/work/install/ros2_linkpose:/home/u/work/install/ros2_linkattacher:/home/u/work/install/ros2srrc_data:/home/u/work/install/ros2_robotiqgripper:/home/u/work/install/objectpose_msgs:/home/u/work/install/linkpose_msgs:/home/u/work/install/linkattacher_msgs:/home/u/work/install/abb_robot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/u/work/install/ros2_objectpose:/home/u/work/install/ros2_linkpose:/home/u/work/install/ros2_linkattacher:/home/u/work/install/ros2srrc_data:/home/u/work/install/ros2_robotiqgripper:/home/u/work/install/objectpose_msgs:/home/u/work/install/linkpose_msgs:/home/u/work/install/linkattacher_msgs:/home/u/work/install/abb_robot_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/u/work/install/ros2_objectpose/lib:/home/u/work/install/ros2_linkpose/lib:/home/u/work/install/ros2_linkattacher/lib:/home/u/work/install/ros2srrc_data/lib:/home/u/work/install/ros2_robotiqgripper/lib:/home/u/work/install/objectpose_msgs/lib:/home/u/work/install/linkpose_msgs/lib:/home/u/work/install/linkattacher_msgs/lib:/home/u/work/install/abb_robot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/u/work/install/ros2srrc_data/local/lib/python3.10/dist-packages:/home/u/work/install/ros2_robotiqgripper/local/lib/python3.10/dist-packages:/home/u/work/install/objectpose_msgs/local/lib/python3.10/dist-packages:/home/u/work/install/linkpose_msgs/local/lib/python3.10/dist-packages:/home/u/work/install/linkattacher_msgs/local/lib/python3.10/dist-packages:/home/u/work/install/abb_robot_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/u/work/build/ros2srrc_execution -- -j20 -l20
+[0.273s] Invoking command in '/home/u/work/build/ros2srrc_execution': AMENT_PREFIX_PATH=/home/u/work/install/ros2_objectpose:/home/u/work/install/ros2_linkpose:/home/u/work/install/ros2_linkattacher:/home/u/work/install/ros2srrc_data:/home/u/work/install/ros2_robotiqgripper:/home/u/work/install/objectpose_msgs:/home/u/work/install/linkpose_msgs:/home/u/work/install/linkattacher_msgs:/home/u/work/install/abb_robot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/u/work/install/ros2_objectpose:/home/u/work/install/ros2_linkpose:/home/u/work/install/ros2_linkattacher:/home/u/work/install/ros2srrc_data:/home/u/work/install/ros2_robotiqgripper:/home/u/work/install/objectpose_msgs:/home/u/work/install/linkpose_msgs:/home/u/work/install/linkattacher_msgs:/home/u/work/install/abb_robot_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/u/work/install/ros2_objectpose/lib:/home/u/work/install/ros2_linkpose/lib:/home/u/work/install/ros2_linkattacher/lib:/home/u/work/install/ros2srrc_data/lib:/home/u/work/install/ros2_robotiqgripper/lib:/home/u/work/install/objectpose_msgs/lib:/home/u/work/install/linkpose_msgs/lib:/home/u/work/install/linkattacher_msgs/lib:/home/u/work/install/abb_robot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/u/work/install/ros2srrc_data/local/lib/python3.10/dist-packages:/home/u/work/install/ros2_robotiqgripper/local/lib/python3.10/dist-packages:/home/u/work/install/objectpose_msgs/local/lib/python3.10/dist-packages:/home/u/work/install/linkpose_msgs/local/lib/python3.10/dist-packages:/home/u/work/install/linkattacher_msgs/local/lib/python3.10/dist-packages:/home/u/work/install/abb_robot_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/u/work/build/ros2srrc_execution
+[0.279s] -- Install configuration: ""
+[0.279s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/lib/ros2srrc_execution/move
+[0.279s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/lib/ros2srrc_execution/robmove
+[0.279s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/lib/ros2srrc_execution/robpose
+[0.279s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/include/
+[0.279s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/include//ros2srrc_execution
+[0.279s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/include//ros2srrc_execution/moverp.h
+[0.279s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/include//ros2srrc_execution/movej.h
+[0.279s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/include//ros2srrc_execution/mover.h
+[0.279s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/include//ros2srrc_execution/moveg.h
+[0.279s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/include//ros2srrc_execution/movel.h
+[0.279s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/include//ros2srrc_execution/moverot.h
+[0.279s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ros2srrc_execution/python
+[0.279s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ros2srrc_execution/python/testClients
+[0.279s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ros2srrc_execution/python/testClients/test_Move.py
+[0.279s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ros2srrc_execution/python/testClients/test_RobMove.py
+[0.279s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ros2srrc_execution/python/testClients/test_VG.py
+[0.279s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ros2srrc_execution/python/testClients/test_PG.py
+[0.280s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ros2srrc_execution/python/endeffector
+[0.280s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ros2srrc_execution/python/endeffector/robotiq_ur.py
+[0.280s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ros2srrc_execution/python/endeffector/schunk_abb.py
+[0.280s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ros2srrc_execution/python/endeffector/vgr_abb.py
+[0.280s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ros2srrc_execution/python/endeffector/zimmer_abb.py
+[0.280s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ros2srrc_execution/python/endeffector_gz
+[0.280s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ros2srrc_execution/python/endeffector_gz/vacuumGripper.py
+[0.280s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ros2srrc_execution/python/endeffector_gz/parallelGripper.py
+[0.280s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ros2srrc_execution/python/ExecuteProgram.py
+[0.280s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ros2srrc_execution/python/robot
+[0.280s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ros2srrc_execution/python/robot/robot.py
+[0.280s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ros2srrc_execution/python/SpawnObject.py
+[0.280s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ros2srrc_execution/python/RobotState.py
+[0.280s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ros2srrc_execution/programs
+[0.280s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ros2srrc_execution/programs/ur3e_demo.yaml
+[0.280s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ros2srrc_execution/programs/irb6640_demo.yaml
+[0.280s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ros2srrc_execution/programs/rx160_demo.yaml
+[0.280s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ros2srrc_execution/programs/ur20_demo.yaml
+[0.280s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ros2srrc_execution/programs/templates.txt
+[0.280s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ros2srrc_execution/programs/ur10_demo.yaml
+[0.280s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ros2srrc_execution/programs/ur3_demo.yaml
+[0.280s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ros2srrc_execution/programs/irb1200_demo.yaml
+[0.280s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ros2srrc_execution/programs/ar4_demo.yaml
+[0.280s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ros2srrc_execution/programs/irb1600_demo.yaml
+[0.280s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ros2srrc_execution/programs/iiwa_demo.yaml
+[0.280s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ros2srrc_execution/programs/irb120_demo.yaml
+[0.280s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ros2srrc_execution/programs/ur16e_demo.yaml
+[0.280s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ros2srrc_execution/programs/ur10e_demo.yaml
+[0.280s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ros2srrc_execution/programs/ur5_demo.yaml
+[0.280s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ros2srrc_execution/programs/ur5e_demo.yaml
+[0.280s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/lib/ros2srrc_execution/RobotState.py
+[0.281s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/lib/ros2srrc_execution/SpawnObject.py
+[0.281s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/lib/ros2srrc_execution/ExecuteProgram.py
+[0.281s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/lib/ros2srrc_execution/test_Move.py
+[0.281s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/lib/ros2srrc_execution/test_RobMove.py
+[0.281s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/lib/ros2srrc_execution/test_PG.py
+[0.281s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/lib/ros2srrc_execution/test_VG.py
+[0.281s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ament_index/resource_index/package_run_dependencies/ros2srrc_execution
+[0.281s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ament_index/resource_index/parent_prefix_path/ros2srrc_execution
+[0.281s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ros2srrc_execution/environment/ament_prefix_path.sh
+[0.281s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ros2srrc_execution/environment/ament_prefix_path.dsv
+[0.281s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ros2srrc_execution/environment/path.sh
+[0.281s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ros2srrc_execution/environment/path.dsv
+[0.281s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ros2srrc_execution/local_setup.bash
+[0.281s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ros2srrc_execution/local_setup.sh
+[0.281s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ros2srrc_execution/local_setup.zsh
+[0.281s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ros2srrc_execution/local_setup.dsv
+[0.281s] -- Installing: /home/u/work/install/ros2srrc_execution/share/ros2srrc_execution/package.dsv
+[0.282s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ament_index/resource_index/packages/ros2srrc_execution
+[0.282s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ros2srrc_execution/cmake/ros2srrc_executionConfig.cmake
+[0.282s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ros2srrc_execution/cmake/ros2srrc_executionConfig-version.cmake
+[0.282s] -- Up-to-date: /home/u/work/install/ros2srrc_execution/share/ros2srrc_execution/package.xml
+[0.283s] Invoked command in '/home/u/work/build/ros2srrc_execution' returned '0': AMENT_PREFIX_PATH=/home/u/work/install/ros2_objectpose:/home/u/work/install/ros2_linkpose:/home/u/work/install/ros2_linkattacher:/home/u/work/install/ros2srrc_data:/home/u/work/install/ros2_robotiqgripper:/home/u/work/install/objectpose_msgs:/home/u/work/install/linkpose_msgs:/home/u/work/install/linkattacher_msgs:/home/u/work/install/abb_robot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/u/work/install/ros2_objectpose:/home/u/work/install/ros2_linkpose:/home/u/work/install/ros2_linkattacher:/home/u/work/install/ros2srrc_data:/home/u/work/install/ros2_robotiqgripper:/home/u/work/install/objectpose_msgs:/home/u/work/install/linkpose_msgs:/home/u/work/install/linkattacher_msgs:/home/u/work/install/abb_robot_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/u/work/install/ros2_objectpose/lib:/home/u/work/install/ros2_linkpose/lib:/home/u/work/install/ros2_linkattacher/lib:/home/u/work/install/ros2srrc_data/lib:/home/u/work/install/ros2_robotiqgripper/lib:/home/u/work/install/objectpose_msgs/lib:/home/u/work/install/linkpose_msgs/lib:/home/u/work/install/linkattacher_msgs/lib:/home/u/work/install/abb_robot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/u/work/install/ros2srrc_data/local/lib/python3.10/dist-packages:/home/u/work/install/ros2_robotiqgripper/local/lib/python3.10/dist-packages:/home/u/work/install/objectpose_msgs/local/lib/python3.10/dist-packages:/home/u/work/install/linkpose_msgs/local/lib/python3.10/dist-packages:/home/u/work/install/linkattacher_msgs/local/lib/python3.10/dist-packages:/home/u/work/install/abb_robot_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/u/work/build/ros2srrc_execution

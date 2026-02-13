@@ -1,0 +1,27 @@
+[35m[1mConsolidate compiler generated dependencies of target tm_send_command[0m
+[ 50%] Built target tm_send_command
+[ 75%] [32mBuilding CXX object CMakeFiles/sub_img.dir/src/sub_img.cpp.o[0m
+[100%] [32m[1mLinking CXX executable sub_img[0m
+[100%] Built target sub_img
+-- Install configuration: ""
+-- Installing: /home/u/work/install/custom_package/lib/custom_package/tm_send_command
+-- Set runtime path of "/home/u/work/install/custom_package/lib/custom_package/tm_send_command" to ""
+-- Installing: /home/u/work/install/custom_package/lib/custom_package/sub_img
+-- Set runtime path of "/home/u/work/install/custom_package/lib/custom_package/sub_img" to ""
+-- Installing: /home/u/work/install/custom_package/share/custom_package/image
+-- Installing: /home/u/work/install/custom_package/share/custom_package/image/techman_robot.jpg
+-- Installing: /home/u/work/install/custom_package/share/ament_index/resource_index/package_run_dependencies/custom_package
+-- Installing: /home/u/work/install/custom_package/share/ament_index/resource_index/parent_prefix_path/custom_package
+-- Installing: /home/u/work/install/custom_package/share/custom_package/environment/ament_prefix_path.sh
+-- Installing: /home/u/work/install/custom_package/share/custom_package/environment/ament_prefix_path.dsv
+-- Installing: /home/u/work/install/custom_package/share/custom_package/environment/path.sh
+-- Installing: /home/u/work/install/custom_package/share/custom_package/environment/path.dsv
+-- Installing: /home/u/work/install/custom_package/share/custom_package/local_setup.bash
+-- Installing: /home/u/work/install/custom_package/share/custom_package/local_setup.sh
+-- Installing: /home/u/work/install/custom_package/share/custom_package/local_setup.zsh
+-- Installing: /home/u/work/install/custom_package/share/custom_package/local_setup.dsv
+-- Installing: /home/u/work/install/custom_package/share/custom_package/package.dsv
+-- Installing: /home/u/work/install/custom_package/share/ament_index/resource_index/packages/custom_package
+-- Installing: /home/u/work/install/custom_package/share/custom_package/cmake/custom_packageConfig.cmake
+-- Installing: /home/u/work/install/custom_package/share/custom_package/cmake/custom_packageConfig-version.cmake
+-- Installing: /home/u/work/install/custom_package/share/custom_package/package.xml

@@ -1,0 +1,196 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-d4edaa028a7345858a0f.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "demo",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "demo_ask_item::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-demo_ask_item-b194a0b076b3d52d673f.json",
+					"name" : "demo_ask_item",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "demo_ask_sta::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-demo_ask_sta-2531c18f7ab9dcaec943.json",
+					"name" : "demo_ask_sta",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "demo_connect_tm::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-demo_connect_tm-14ecb3a565eac5e3e3d9.json",
+					"name" : "demo_connect_tm",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "demo_get_feedback::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-demo_get_feedback-fab37d2998d9b9160d0c.json",
+					"name" : "demo_get_feedback",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "demo_get_sct_response::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-demo_get_sct_response-6c73130e8119aac86d90.json",
+					"name" : "demo_get_sct_response",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "demo_get_sta_response::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-demo_get_sta_response-6e27b094f83abc9cafd8.json",
+					"name" : "demo_get_sta_response",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "demo_get_svr_response::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-demo_get_svr_response-2098b6151c2f4d83902a.json",
+					"name" : "demo_get_svr_response",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "demo_get_torque_feedback::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-demo_get_torque_feedback-189a6f7cb0a5b90384d2.json",
+					"name" : "demo_get_torque_feedback",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "demo_leave_listen_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-demo_leave_listen_node-7fa761d10c4cc39d1a7a.json",
+					"name" : "demo_leave_listen_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "demo_send_script::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-demo_send_script-10405a68d490fe74d5e1.json",
+					"name" : "demo_send_script",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "demo_set_event::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-demo_set_event-6db72d53d4f5297e8fcc.json",
+					"name" : "demo_set_event",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "demo_set_io::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-demo_set_io-cf79dfd6941e90255988.json",
+					"name" : "demo_set_io",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "demo_set_positions::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-demo_set_positions-5f2324a82eee967ebdf8.json",
+					"name" : "demo_set_positions",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "demo_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-demo_uninstall-44071728075851a8c84c.json",
+					"name" : "demo_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "demo_write_item::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-demo_write_item-1a71277a33c0c6c1038c.json",
+					"name" : "demo_write_item",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-7c0f736359d9aec9228a.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/u/work/build/demo",
+		"source" : "/home/u/work/src/tmr_ros2/demo"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

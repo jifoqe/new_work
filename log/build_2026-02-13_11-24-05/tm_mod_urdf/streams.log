@@ -1,0 +1,22 @@
+[0.979s] Invoking command in '/home/u/work/src/tmr_ros2/tm_mod_urdf': PYTHONPATH=/home/u/work/build/tm_mod_urdf/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/u/work/install/tm_mod_urdf/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/tm_mod_urdf build --build-base /home/u/work/build/tm_mod_urdf/build install --record /home/u/work/build/tm_mod_urdf/install.log --single-version-externally-managed install_data
+[1.133s] running egg_info
+[1.133s] writing ../../../build/tm_mod_urdf/tm_mod_urdf.egg-info/PKG-INFO
+[1.134s] writing dependency_links to ../../../build/tm_mod_urdf/tm_mod_urdf.egg-info/dependency_links.txt
+[1.134s] writing entry points to ../../../build/tm_mod_urdf/tm_mod_urdf.egg-info/entry_points.txt
+[1.134s] writing requirements to ../../../build/tm_mod_urdf/tm_mod_urdf.egg-info/requires.txt
+[1.134s] writing top-level names to ../../../build/tm_mod_urdf/tm_mod_urdf.egg-info/top_level.txt
+[1.135s] reading manifest file '../../../build/tm_mod_urdf/tm_mod_urdf.egg-info/SOURCES.txt'
+[1.135s] writing manifest file '../../../build/tm_mod_urdf/tm_mod_urdf.egg-info/SOURCES.txt'
+[1.135s] running build
+[1.135s] running build_py
+[1.136s] running install
+[1.136s] running install_lib
+[1.136s] running install_data
+[1.137s] running install_egg_info
+[1.138s] removing '/home/u/work/install/tm_mod_urdf/lib/python3.10/site-packages/tm_mod_urdf-1.2.0-py3.10.egg-info' (and everything under it)
+[1.138s] Copying ../../../build/tm_mod_urdf/tm_mod_urdf.egg-info to /home/u/work/install/tm_mod_urdf/lib/python3.10/site-packages/tm_mod_urdf-1.2.0-py3.10.egg-info
+[1.138s] running install_scripts
+[1.152s] Installing modify_urdf script to /home/u/work/install/tm_mod_urdf/lib/tm_mod_urdf
+[1.152s] Installing modify_xacro script to /home/u/work/install/tm_mod_urdf/lib/tm_mod_urdf
+[1.152s] writing list of installed files to '/home/u/work/build/tm_mod_urdf/install.log'
+[1.167s] Invoked command in '/home/u/work/src/tmr_ros2/tm_mod_urdf' returned '0': PYTHONPATH=/home/u/work/build/tm_mod_urdf/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/u/work/install/tm_mod_urdf/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/tm_mod_urdf build --build-base /home/u/work/build/tm_mod_urdf/build install --record /home/u/work/build/tm_mod_urdf/install.log --single-version-externally-managed install_data

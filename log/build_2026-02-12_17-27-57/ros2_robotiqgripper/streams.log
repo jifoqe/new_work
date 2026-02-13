@@ -1,0 +1,241 @@
+[0.048s] Invoking command in '/home/u/work/build/ros2_robotiqgripper': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake /home/u/work/src/ros2_RobotiqGripper -DCMAKE_INSTALL_PREFIX=/home/u/work/install/ros2_robotiqgripper
+[0.690s] -- The C compiler identification is GNU 11.4.0
+[0.690s] -- The CXX compiler identification is GNU 11.4.0
+[0.691s] -- Detecting C compiler ABI info
+[0.691s] -- Detecting C compiler ABI info - done
+[0.691s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.691s] -- Detecting C compile features
+[0.692s] -- Detecting C compile features - done
+[0.692s] -- Detecting CXX compiler ABI info
+[0.692s] -- Detecting CXX compiler ABI info - done
+[0.692s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.692s] -- Detecting CXX compile features
+[0.692s] -- Detecting CXX compile features - done
+[0.692s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.692s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.692s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.749s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.761s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.769s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.823s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.212s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.529s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.034s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.089s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[2.092s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[2.132s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[2.133s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[2.133s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[2.133s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[2.194s] -- Found PythonExtra: .so  
+[2.274s] -- Added test 'flake8' to check Python code syntax and style conventions
+[2.276s] -- Added test 'lint_cmake' to check CMake code style
+[2.278s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[2.285s] -- Added test 'xmllint' to check XML markup files
+[2.296s] -- Configuring done
+[2.331s] -- Generating done
+[2.344s] -- Build files have been written to: /home/u/work/build/ros2_robotiqgripper
+[2.396s] Invoked command in '/home/u/work/build/ros2_robotiqgripper' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake /home/u/work/src/ros2_RobotiqGripper -DCMAKE_INSTALL_PREFIX=/home/u/work/install/ros2_robotiqgripper
+[2.396s] Invoking command in '/home/u/work/build/ros2_robotiqgripper': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --build /home/u/work/build/ros2_robotiqgripper -- -j20 -l20
+[2.536s] [  3%] [34m[1mGenerating C code for ROS interfaces[0m
+[2.547s] [  3%] Built target ament_cmake_python_copy_ros2_robotiqgripper
+[2.575s] [  6%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[3.068s] running egg_info
+[3.070s] creating ros2_robotiqgripper.egg-info
+[3.070s] writing ros2_robotiqgripper.egg-info/PKG-INFO
+[3.071s] writing dependency_links to ros2_robotiqgripper.egg-info/dependency_links.txt
+[3.071s] writing top-level names to ros2_robotiqgripper.egg-info/top_level.txt
+[3.071s] writing manifest file 'ros2_robotiqgripper.egg-info/SOURCES.txt'
+[3.085s] reading manifest file 'ros2_robotiqgripper.egg-info/SOURCES.txt'
+[3.088s] writing manifest file 'ros2_robotiqgripper.egg-info/SOURCES.txt'
+[3.219s] [  6%] Built target ament_cmake_python_build_ros2_robotiqgripper_egg
+[3.338s] [  6%] Built target ros2_robotiqgripper__cpp
+[3.346s] [  9%] [32mBuilding C object CMakeFiles/ros2_robotiqgripper__rosidl_generator_c.dir/rosidl_generator_c/ros2_robotiqgripper/srv/detail/robotiq_gripper__functions.c.o[0m
+[3.369s] [ 12%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[3.372s] [ 16%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[3.374s] [ 19%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[3.643s] [ 22%] [32m[1mLinking C shared library libros2_robotiqgripper__rosidl_generator_c.so[0m
+[3.712s] [ 22%] Built target ros2_robotiqgripper__rosidl_generator_c
+[3.734s] [ 25%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[3.739s] [ 29%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[3.742s] [ 32%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[3.972s] [ 35%] [32mBuilding CXX object CMakeFiles/ros2_robotiqgripper__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ros2_robotiqgripper/srv/robotiq_gripper__type_support.cpp.o[0m
+[4.112s] [ 38%] [32mBuilding CXX object CMakeFiles/ros2_robotiqgripper__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ros2_robotiqgripper/srv/detail/dds_fastrtps/robotiq_gripper__type_support.cpp.o[0m
+[4.591s] [ 41%] [32mBuilding CXX object CMakeFiles/ros2_robotiqgripper__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ros2_robotiqgripper/srv/detail/robotiq_gripper__type_support.cpp.o[0m
+[4.626s] [ 45%] [32mBuilding CXX object CMakeFiles/ros2_robotiqgripper__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ros2_robotiqgripper/srv/detail/robotiq_gripper__type_support_c.cpp.o[0m
+[4.659s] [ 48%] [32mBuilding CXX object CMakeFiles/ros2_robotiqgripper__rosidl_typesupport_c.dir/rosidl_typesupport_c/ros2_robotiqgripper/srv/robotiq_gripper__type_support.cpp.o[0m
+[4.689s] [ 51%] [32m[1mLinking CXX shared library libros2_robotiqgripper__rosidl_typesupport_cpp.so[0m
+[4.759s] [ 54%] [32m[1mLinking CXX shared library libros2_robotiqgripper__rosidl_typesupport_c.so[0m
+[4.785s] [ 58%] [32mBuilding C object CMakeFiles/ros2_robotiqgripper__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ros2_robotiqgripper/srv/detail/robotiq_gripper__type_support.c.o[0m
+[4.808s] [ 58%] Built target ros2_robotiqgripper__rosidl_typesupport_cpp
+[4.850s] [ 58%] Built target ros2_robotiqgripper__rosidl_typesupport_c
+[4.915s] [ 61%] [32m[1mLinking C shared library libros2_robotiqgripper__rosidl_typesupport_introspection_c.so[0m
+[5.013s] [ 61%] Built target ros2_robotiqgripper__rosidl_typesupport_introspection_c
+[5.176s] [ 64%] [32m[1mLinking CXX shared library libros2_robotiqgripper__rosidl_typesupport_fastrtps_c.so[0m
+[5.310s] [ 67%] [32m[1mLinking CXX shared library libros2_robotiqgripper__rosidl_typesupport_fastrtps_cpp.so[0m
+[5.379s] [ 67%] Built target ros2_robotiqgripper__rosidl_typesupport_fastrtps_c
+[5.538s] [ 67%] Built target ros2_robotiqgripper__rosidl_typesupport_fastrtps_cpp
+[5.591s] [ 70%] [32m[1mLinking CXX shared library libros2_robotiqgripper__rosidl_typesupport_introspection_cpp.so[0m
+[5.739s] [ 70%] Built target ros2_robotiqgripper__rosidl_typesupport_introspection_cpp
+[5.803s] [ 70%] Built target ros2_robotiqgripper
+[5.857s] [ 74%] [34m[1mGenerating Python code for ROS interfaces[0m
+[6.529s] [ 74%] Built target ros2_robotiqgripper__py
+[6.567s] [ 77%] [32mBuilding C object CMakeFiles/ros2_robotiqgripper__rosidl_generator_py.dir/rosidl_generator_py/ros2_robotiqgripper/srv/_robotiq_gripper_s.c.o[0m
+[6.793s] [ 80%] [32m[1mLinking C shared library rosidl_generator_py/ros2_robotiqgripper/libros2_robotiqgripper__rosidl_generator_py.so[0m
+[6.870s] [ 80%] Built target ros2_robotiqgripper__rosidl_generator_py
+[6.907s] [ 83%] [32mBuilding C object CMakeFiles/ros2_robotiqgripper__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/ros2_robotiqgripper/_ros2_robotiqgripper_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[6.908s] [ 87%] [32mBuilding C object CMakeFiles/ros2_robotiqgripper__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/ros2_robotiqgripper/_ros2_robotiqgripper_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[6.908s] [ 90%] [32mBuilding C object CMakeFiles/ros2_robotiqgripper__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/ros2_robotiqgripper/_ros2_robotiqgripper_s.ep.rosidl_typesupport_c.c.o[0m
+[7.058s] [ 93%] [32m[1mLinking C shared library rosidl_generator_py/ros2_robotiqgripper/ros2_robotiqgripper_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[7.099s] [ 96%] [32m[1mLinking C shared library rosidl_generator_py/ros2_robotiqgripper/ros2_robotiqgripper_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[7.156s] [100%] [32m[1mLinking C shared library rosidl_generator_py/ros2_robotiqgripper/ros2_robotiqgripper_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[7.180s] [100%] Built target ros2_robotiqgripper__rosidl_typesupport_introspection_c__pyext
+[7.197s] [100%] Built target ros2_robotiqgripper__rosidl_typesupport_c__pyext
+[7.261s] [100%] Built target ros2_robotiqgripper__rosidl_typesupport_fastrtps_c__pyext
+[7.364s] Invoked command in '/home/u/work/build/ros2_robotiqgripper' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --build /home/u/work/build/ros2_robotiqgripper -- -j20 -l20
+[7.365s] Invoking command in '/home/u/work/build/ros2_robotiqgripper': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --install /home/u/work/build/ros2_robotiqgripper
+[9.196s] -- Install configuration: ""
+[9.196s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ros2_robotiqgripper/srv
+[9.197s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ros2_robotiqgripper/srv/RobotiqGripper.srv
+[9.197s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ros2_robotiqgripper/python
+[9.197s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ros2_robotiqgripper/python/server.py
+[9.197s] -- Installing: /home/u/work/install/ros2_robotiqgripper/lib/ros2_robotiqgripper/server.py
+[9.197s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ament_index/resource_index/rosidl_interfaces/ros2_robotiqgripper
+[9.197s] -- Installing: /home/u/work/install/ros2_robotiqgripper/include/ros2_robotiqgripper/ros2_robotiqgripper
+[9.197s] -- Installing: /home/u/work/install/ros2_robotiqgripper/include/ros2_robotiqgripper/ros2_robotiqgripper/srv
+[9.197s] -- Installing: /home/u/work/install/ros2_robotiqgripper/include/ros2_robotiqgripper/ros2_robotiqgripper/srv/robotiq_gripper.h
+[9.197s] -- Installing: /home/u/work/install/ros2_robotiqgripper/include/ros2_robotiqgripper/ros2_robotiqgripper/srv/detail
+[9.197s] -- Installing: /home/u/work/install/ros2_robotiqgripper/include/ros2_robotiqgripper/ros2_robotiqgripper/srv/detail/robotiq_gripper__type_support.h
+[9.197s] -- Installing: /home/u/work/install/ros2_robotiqgripper/include/ros2_robotiqgripper/ros2_robotiqgripper/srv/detail/robotiq_gripper__functions.h
+[9.197s] -- Installing: /home/u/work/install/ros2_robotiqgripper/include/ros2_robotiqgripper/ros2_robotiqgripper/srv/detail/robotiq_gripper__functions.c
+[9.197s] -- Installing: /home/u/work/install/ros2_robotiqgripper/include/ros2_robotiqgripper/ros2_robotiqgripper/srv/detail/robotiq_gripper__struct.h
+[9.197s] -- Installing: /home/u/work/install/ros2_robotiqgripper/include/ros2_robotiqgripper/ros2_robotiqgripper/msg
+[9.197s] -- Installing: /home/u/work/install/ros2_robotiqgripper/include/ros2_robotiqgripper/ros2_robotiqgripper/msg/rosidl_generator_c__visibility_control.h
+[9.197s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ros2_robotiqgripper/environment/library_path.sh
+[9.198s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ros2_robotiqgripper/environment/library_path.dsv
+[9.198s] -- Installing: /home/u/work/install/ros2_robotiqgripper/lib/libros2_robotiqgripper__rosidl_generator_c.so
+[9.198s] -- Set runtime path of "/home/u/work/install/ros2_robotiqgripper/lib/libros2_robotiqgripper__rosidl_generator_c.so" to ""
+[9.198s] -- Up-to-date: /home/u/work/install/ros2_robotiqgripper/include/ros2_robotiqgripper/ros2_robotiqgripper
+[9.198s] -- Up-to-date: /home/u/work/install/ros2_robotiqgripper/include/ros2_robotiqgripper/ros2_robotiqgripper/srv
+[9.198s] -- Up-to-date: /home/u/work/install/ros2_robotiqgripper/include/ros2_robotiqgripper/ros2_robotiqgripper/srv/detail
+[9.198s] -- Installing: /home/u/work/install/ros2_robotiqgripper/include/ros2_robotiqgripper/ros2_robotiqgripper/srv/detail/robotiq_gripper__rosidl_typesupport_fastrtps_c.h
+[9.198s] -- Up-to-date: /home/u/work/install/ros2_robotiqgripper/include/ros2_robotiqgripper/ros2_robotiqgripper/msg
+[9.198s] -- Installing: /home/u/work/install/ros2_robotiqgripper/include/ros2_robotiqgripper/ros2_robotiqgripper/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[9.198s] -- Installing: /home/u/work/install/ros2_robotiqgripper/lib/libros2_robotiqgripper__rosidl_typesupport_fastrtps_c.so
+[9.198s] -- Set runtime path of "/home/u/work/install/ros2_robotiqgripper/lib/libros2_robotiqgripper__rosidl_typesupport_fastrtps_c.so" to ""
+[9.198s] -- Up-to-date: /home/u/work/install/ros2_robotiqgripper/include/ros2_robotiqgripper/ros2_robotiqgripper
+[9.216s] -- Up-to-date: /home/u/work/install/ros2_robotiqgripper/include/ros2_robotiqgripper/ros2_robotiqgripper/srv
+[9.216s] -- Up-to-date: /home/u/work/install/ros2_robotiqgripper/include/ros2_robotiqgripper/ros2_robotiqgripper/srv/detail
+[9.216s] -- Installing: /home/u/work/install/ros2_robotiqgripper/include/ros2_robotiqgripper/ros2_robotiqgripper/srv/detail/robotiq_gripper__type_support.c
+[9.216s] -- Installing: /home/u/work/install/ros2_robotiqgripper/include/ros2_robotiqgripper/ros2_robotiqgripper/srv/detail/robotiq_gripper__rosidl_typesupport_introspection_c.h
+[9.216s] -- Up-to-date: /home/u/work/install/ros2_robotiqgripper/include/ros2_robotiqgripper/ros2_robotiqgripper/msg
+[9.216s] -- Installing: /home/u/work/install/ros2_robotiqgripper/include/ros2_robotiqgripper/ros2_robotiqgripper/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[9.216s] -- Installing: /home/u/work/install/ros2_robotiqgripper/lib/libros2_robotiqgripper__rosidl_typesupport_introspection_c.so
+[9.216s] -- Set runtime path of "/home/u/work/install/ros2_robotiqgripper/lib/libros2_robotiqgripper__rosidl_typesupport_introspection_c.so" to ""
+[9.216s] -- Installing: /home/u/work/install/ros2_robotiqgripper/lib/libros2_robotiqgripper__rosidl_typesupport_c.so
+[9.216s] -- Set runtime path of "/home/u/work/install/ros2_robotiqgripper/lib/libros2_robotiqgripper__rosidl_typesupport_c.so" to ""
+[9.216s] -- Up-to-date: /home/u/work/install/ros2_robotiqgripper/include/ros2_robotiqgripper/ros2_robotiqgripper
+[9.216s] -- Up-to-date: /home/u/work/install/ros2_robotiqgripper/include/ros2_robotiqgripper/ros2_robotiqgripper/srv
+[9.216s] -- Installing: /home/u/work/install/ros2_robotiqgripper/include/ros2_robotiqgripper/ros2_robotiqgripper/srv/robotiq_gripper.hpp
+[9.216s] -- Up-to-date: /home/u/work/install/ros2_robotiqgripper/include/ros2_robotiqgripper/ros2_robotiqgripper/srv/detail
+[9.216s] -- Installing: /home/u/work/install/ros2_robotiqgripper/include/ros2_robotiqgripper/ros2_robotiqgripper/srv/detail/robotiq_gripper__traits.hpp
+[9.217s] -- Installing: /home/u/work/install/ros2_robotiqgripper/include/ros2_robotiqgripper/ros2_robotiqgripper/srv/detail/robotiq_gripper__struct.hpp
+[9.217s] -- Installing: /home/u/work/install/ros2_robotiqgripper/include/ros2_robotiqgripper/ros2_robotiqgripper/srv/detail/robotiq_gripper__type_support.hpp
+[9.217s] -- Installing: /home/u/work/install/ros2_robotiqgripper/include/ros2_robotiqgripper/ros2_robotiqgripper/srv/detail/robotiq_gripper__builder.hpp
+[9.217s] -- Up-to-date: /home/u/work/install/ros2_robotiqgripper/include/ros2_robotiqgripper/ros2_robotiqgripper/msg
+[9.217s] -- Installing: /home/u/work/install/ros2_robotiqgripper/include/ros2_robotiqgripper/ros2_robotiqgripper/msg/rosidl_generator_cpp__visibility_control.hpp
+[9.217s] -- Up-to-date: /home/u/work/install/ros2_robotiqgripper/include/ros2_robotiqgripper/ros2_robotiqgripper
+[9.217s] -- Up-to-date: /home/u/work/install/ros2_robotiqgripper/include/ros2_robotiqgripper/ros2_robotiqgripper/srv
+[9.217s] -- Up-to-date: /home/u/work/install/ros2_robotiqgripper/include/ros2_robotiqgripper/ros2_robotiqgripper/srv/detail
+[9.217s] -- Installing: /home/u/work/install/ros2_robotiqgripper/include/ros2_robotiqgripper/ros2_robotiqgripper/srv/detail/dds_fastrtps
+[9.217s] -- Installing: /home/u/work/install/ros2_robotiqgripper/include/ros2_robotiqgripper/ros2_robotiqgripper/srv/detail/robotiq_gripper__rosidl_typesupport_fastrtps_cpp.hpp
+[9.217s] -- Up-to-date: /home/u/work/install/ros2_robotiqgripper/include/ros2_robotiqgripper/ros2_robotiqgripper/msg
+[9.217s] -- Installing: /home/u/work/install/ros2_robotiqgripper/include/ros2_robotiqgripper/ros2_robotiqgripper/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[9.217s] -- Installing: /home/u/work/install/ros2_robotiqgripper/lib/libros2_robotiqgripper__rosidl_typesupport_fastrtps_cpp.so
+[9.217s] -- Set runtime path of "/home/u/work/install/ros2_robotiqgripper/lib/libros2_robotiqgripper__rosidl_typesupport_fastrtps_cpp.so" to ""
+[9.217s] -- Up-to-date: /home/u/work/install/ros2_robotiqgripper/include/ros2_robotiqgripper/ros2_robotiqgripper
+[9.217s] -- Up-to-date: /home/u/work/install/ros2_robotiqgripper/include/ros2_robotiqgripper/ros2_robotiqgripper/srv
+[9.217s] -- Up-to-date: /home/u/work/install/ros2_robotiqgripper/include/ros2_robotiqgripper/ros2_robotiqgripper/srv/detail
+[9.217s] -- Installing: /home/u/work/install/ros2_robotiqgripper/include/ros2_robotiqgripper/ros2_robotiqgripper/srv/detail/robotiq_gripper__rosidl_typesupport_introspection_cpp.hpp
+[9.217s] -- Installing: /home/u/work/install/ros2_robotiqgripper/include/ros2_robotiqgripper/ros2_robotiqgripper/srv/detail/robotiq_gripper__type_support.cpp
+[9.217s] -- Installing: /home/u/work/install/ros2_robotiqgripper/lib/libros2_robotiqgripper__rosidl_typesupport_introspection_cpp.so
+[9.217s] -- Set runtime path of "/home/u/work/install/ros2_robotiqgripper/lib/libros2_robotiqgripper__rosidl_typesupport_introspection_cpp.so" to ""
+[9.217s] -- Installing: /home/u/work/install/ros2_robotiqgripper/lib/libros2_robotiqgripper__rosidl_typesupport_cpp.so
+[9.218s] -- Set runtime path of "/home/u/work/install/ros2_robotiqgripper/lib/libros2_robotiqgripper__rosidl_typesupport_cpp.so" to ""
+[9.218s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ros2_robotiqgripper/environment/pythonpath.sh
+[9.218s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ros2_robotiqgripper/environment/pythonpath.dsv
+[9.218s] -- Installing: /home/u/work/install/ros2_robotiqgripper/local/lib/python3.10/dist-packages/ros2_robotiqgripper-1.0.0-py3.10.egg-info
+[9.218s] -- Installing: /home/u/work/install/ros2_robotiqgripper/local/lib/python3.10/dist-packages/ros2_robotiqgripper-1.0.0-py3.10.egg-info/dependency_links.txt
+[9.218s] -- Installing: /home/u/work/install/ros2_robotiqgripper/local/lib/python3.10/dist-packages/ros2_robotiqgripper-1.0.0-py3.10.egg-info/SOURCES.txt
+[9.218s] -- Installing: /home/u/work/install/ros2_robotiqgripper/local/lib/python3.10/dist-packages/ros2_robotiqgripper-1.0.0-py3.10.egg-info/PKG-INFO
+[9.218s] -- Installing: /home/u/work/install/ros2_robotiqgripper/local/lib/python3.10/dist-packages/ros2_robotiqgripper-1.0.0-py3.10.egg-info/top_level.txt
+[9.218s] -- Installing: /home/u/work/install/ros2_robotiqgripper/local/lib/python3.10/dist-packages/ros2_robotiqgripper
+[9.218s] -- Installing: /home/u/work/install/ros2_robotiqgripper/local/lib/python3.10/dist-packages/ros2_robotiqgripper/srv
+[9.218s] -- Installing: /home/u/work/install/ros2_robotiqgripper/local/lib/python3.10/dist-packages/ros2_robotiqgripper/srv/_robotiq_gripper_s.c
+[9.218s] -- Installing: /home/u/work/install/ros2_robotiqgripper/local/lib/python3.10/dist-packages/ros2_robotiqgripper/srv/__init__.py
+[9.218s] -- Installing: /home/u/work/install/ros2_robotiqgripper/local/lib/python3.10/dist-packages/ros2_robotiqgripper/srv/_robotiq_gripper.py
+[9.218s] -- Installing: /home/u/work/install/ros2_robotiqgripper/local/lib/python3.10/dist-packages/ros2_robotiqgripper/ros2_robotiqgripper_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[9.218s] -- Installing: /home/u/work/install/ros2_robotiqgripper/local/lib/python3.10/dist-packages/ros2_robotiqgripper/__init__.py
+[9.225s] -- Installing: /home/u/work/install/ros2_robotiqgripper/local/lib/python3.10/dist-packages/ros2_robotiqgripper/_ros2_robotiqgripper_s.ep.rosidl_typesupport_c.c
+[9.225s] -- Installing: /home/u/work/install/ros2_robotiqgripper/local/lib/python3.10/dist-packages/ros2_robotiqgripper/_ros2_robotiqgripper_s.ep.rosidl_typesupport_fastrtps_c.c
+[9.225s] -- Installing: /home/u/work/install/ros2_robotiqgripper/local/lib/python3.10/dist-packages/ros2_robotiqgripper/ros2_robotiqgripper_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[9.225s] -- Installing: /home/u/work/install/ros2_robotiqgripper/local/lib/python3.10/dist-packages/ros2_robotiqgripper/libros2_robotiqgripper__rosidl_generator_py.so
+[9.225s] -- Installing: /home/u/work/install/ros2_robotiqgripper/local/lib/python3.10/dist-packages/ros2_robotiqgripper/ros2_robotiqgripper_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[9.226s] -- Installing: /home/u/work/install/ros2_robotiqgripper/local/lib/python3.10/dist-packages/ros2_robotiqgripper/_ros2_robotiqgripper_s.ep.rosidl_typesupport_introspection_c.c
+[9.226s] Listing '/home/u/work/install/ros2_robotiqgripper/local/lib/python3.10/dist-packages/ros2_robotiqgripper'...
+[9.226s] Compiling '/home/u/work/install/ros2_robotiqgripper/local/lib/python3.10/dist-packages/ros2_robotiqgripper/__init__.py'...
+[9.226s] Listing '/home/u/work/install/ros2_robotiqgripper/local/lib/python3.10/dist-packages/ros2_robotiqgripper/srv'...
+[9.226s] Compiling '/home/u/work/install/ros2_robotiqgripper/local/lib/python3.10/dist-packages/ros2_robotiqgripper/srv/__init__.py'...
+[9.226s] Compiling '/home/u/work/install/ros2_robotiqgripper/local/lib/python3.10/dist-packages/ros2_robotiqgripper/srv/_robotiq_gripper.py'...
+[9.229s] -- Installing: /home/u/work/install/ros2_robotiqgripper/local/lib/python3.10/dist-packages/ros2_robotiqgripper/ros2_robotiqgripper_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[9.230s] -- Set runtime path of "/home/u/work/install/ros2_robotiqgripper/local/lib/python3.10/dist-packages/ros2_robotiqgripper/ros2_robotiqgripper_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[9.230s] -- Installing: /home/u/work/install/ros2_robotiqgripper/local/lib/python3.10/dist-packages/ros2_robotiqgripper/ros2_robotiqgripper_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[9.230s] -- Set runtime path of "/home/u/work/install/ros2_robotiqgripper/local/lib/python3.10/dist-packages/ros2_robotiqgripper/ros2_robotiqgripper_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[9.230s] -- Installing: /home/u/work/install/ros2_robotiqgripper/local/lib/python3.10/dist-packages/ros2_robotiqgripper/ros2_robotiqgripper_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[9.230s] -- Set runtime path of "/home/u/work/install/ros2_robotiqgripper/local/lib/python3.10/dist-packages/ros2_robotiqgripper/ros2_robotiqgripper_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[9.230s] -- Installing: /home/u/work/install/ros2_robotiqgripper/lib/libros2_robotiqgripper__rosidl_generator_py.so
+[9.230s] -- Set runtime path of "/home/u/work/install/ros2_robotiqgripper/lib/libros2_robotiqgripper__rosidl_generator_py.so" to ""
+[9.230s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ros2_robotiqgripper/srv/RobotiqGripper.idl
+[9.230s] -- Up-to-date: /home/u/work/install/ros2_robotiqgripper/share/ros2_robotiqgripper/srv/RobotiqGripper.srv
+[9.230s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ros2_robotiqgripper/srv/RobotiqGripper_Request.msg
+[9.230s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ros2_robotiqgripper/srv/RobotiqGripper_Response.msg
+[9.230s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ament_index/resource_index/package_run_dependencies/ros2_robotiqgripper
+[9.230s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ament_index/resource_index/parent_prefix_path/ros2_robotiqgripper
+[9.230s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ros2_robotiqgripper/environment/ament_prefix_path.sh
+[9.231s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ros2_robotiqgripper/environment/ament_prefix_path.dsv
+[9.231s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ros2_robotiqgripper/environment/path.sh
+[9.231s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ros2_robotiqgripper/environment/path.dsv
+[9.231s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ros2_robotiqgripper/local_setup.bash
+[9.231s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ros2_robotiqgripper/local_setup.sh
+[9.231s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ros2_robotiqgripper/local_setup.zsh
+[9.231s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ros2_robotiqgripper/local_setup.dsv
+[9.231s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ros2_robotiqgripper/package.dsv
+[9.231s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ament_index/resource_index/packages/ros2_robotiqgripper
+[9.231s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ros2_robotiqgripper/cmake/export_ros2_robotiqgripper__rosidl_generator_cExport.cmake
+[9.231s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ros2_robotiqgripper/cmake/export_ros2_robotiqgripper__rosidl_generator_cExport-noconfig.cmake
+[9.231s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ros2_robotiqgripper/cmake/export_ros2_robotiqgripper__rosidl_typesupport_fastrtps_cExport.cmake
+[9.231s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ros2_robotiqgripper/cmake/export_ros2_robotiqgripper__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[9.231s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ros2_robotiqgripper/cmake/ros2_robotiqgripper__rosidl_typesupport_introspection_cExport.cmake
+[9.231s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ros2_robotiqgripper/cmake/ros2_robotiqgripper__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[9.231s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ros2_robotiqgripper/cmake/ros2_robotiqgripper__rosidl_typesupport_cExport.cmake
+[9.231s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ros2_robotiqgripper/cmake/ros2_robotiqgripper__rosidl_typesupport_cExport-noconfig.cmake
+[9.232s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ros2_robotiqgripper/cmake/export_ros2_robotiqgripper__rosidl_generator_cppExport.cmake
+[9.232s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ros2_robotiqgripper/cmake/export_ros2_robotiqgripper__rosidl_typesupport_fastrtps_cppExport.cmake
+[9.232s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ros2_robotiqgripper/cmake/export_ros2_robotiqgripper__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[9.232s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ros2_robotiqgripper/cmake/ros2_robotiqgripper__rosidl_typesupport_introspection_cppExport.cmake
+[9.232s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ros2_robotiqgripper/cmake/ros2_robotiqgripper__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[9.232s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ros2_robotiqgripper/cmake/ros2_robotiqgripper__rosidl_typesupport_cppExport.cmake
+[9.236s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ros2_robotiqgripper/cmake/ros2_robotiqgripper__rosidl_typesupport_cppExport-noconfig.cmake
+[9.240s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ros2_robotiqgripper/cmake/export_ros2_robotiqgripper__rosidl_generator_pyExport.cmake
+[9.240s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ros2_robotiqgripper/cmake/export_ros2_robotiqgripper__rosidl_generator_pyExport-noconfig.cmake
+[9.249s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ros2_robotiqgripper/cmake/rosidl_cmake-extras.cmake
+[9.250s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ros2_robotiqgripper/cmake/ament_cmake_export_include_directories-extras.cmake
+[9.250s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ros2_robotiqgripper/cmake/ament_cmake_export_libraries-extras.cmake
+[9.250s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ros2_robotiqgripper/cmake/ament_cmake_export_targets-extras.cmake
+[9.250s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ros2_robotiqgripper/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[9.251s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ros2_robotiqgripper/cmake/ament_cmake_export_dependencies-extras.cmake
+[9.251s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ros2_robotiqgripper/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[9.251s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ros2_robotiqgripper/cmake/ros2_robotiqgripperConfig.cmake
+[9.251s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ros2_robotiqgripper/cmake/ros2_robotiqgripperConfig-version.cmake
+[9.251s] -- Installing: /home/u/work/install/ros2_robotiqgripper/share/ros2_robotiqgripper/package.xml
+[9.372s] Invoked command in '/home/u/work/build/ros2_robotiqgripper' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --install /home/u/work/build/ros2_robotiqgripper

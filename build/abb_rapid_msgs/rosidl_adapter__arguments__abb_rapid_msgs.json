@@ -1,0 +1,16 @@
+{
+  "package_name": "abb_rapid_msgs",
+  "non_idl_tuples": [
+    "/home/u/work/src/ABBDriver/abb_ros2_msgs/abb_rapid_msgs:msg/ConfData.msg",
+    "/home/u/work/src/ABBDriver/abb_ros2_msgs/abb_rapid_msgs:msg/ExtJoint.msg",
+    "/home/u/work/src/ABBDriver/abb_ros2_msgs/abb_rapid_msgs:msg/JointTarget.msg",
+    "/home/u/work/src/ABBDriver/abb_ros2_msgs/abb_rapid_msgs:msg/LoadData.msg",
+    "/home/u/work/src/ABBDriver/abb_ros2_msgs/abb_rapid_msgs:msg/Orient.msg",
+    "/home/u/work/src/ABBDriver/abb_ros2_msgs/abb_rapid_msgs:msg/Pos.msg",
+    "/home/u/work/src/ABBDriver/abb_ros2_msgs/abb_rapid_msgs:msg/Pose.msg",
+    "/home/u/work/src/ABBDriver/abb_ros2_msgs/abb_rapid_msgs:msg/RobJoint.msg",
+    "/home/u/work/src/ABBDriver/abb_ros2_msgs/abb_rapid_msgs:msg/RobTarget.msg",
+    "/home/u/work/src/ABBDriver/abb_ros2_msgs/abb_rapid_msgs:msg/ToolData.msg",
+    "/home/u/work/src/ABBDriver/abb_ros2_msgs/abb_rapid_msgs:msg/WObjData.msg"
+  ]
+}

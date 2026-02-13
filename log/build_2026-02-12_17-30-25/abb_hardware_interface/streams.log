@@ -1,0 +1,83 @@
+[0.013s] Invoking command in '/home/u/work/build/abb_hardware_interface': CMAKE_MODULE_PATH=/home/u/work/install/abb_librws/share/abb_librws/cmake CMAKE_PREFIX_PATH=/home/u/work/install/abb_egm_rws_managers:/home/u/work/install/abb_librws:/home/u/work/install/abb_libegm:/opt/ros/humble LD_LIBRARY_PATH=/home/u/work/install/abb_egm_rws_managers/lib:/home/u/work/install/abb_librws/lib:/home/u/work/install/abb_libegm/lib:${LD_LIBRARY_PATH} PKG_CONFIG_PATH=/home/u/work/install/abb_egm_rws_managers/lib/x86_64-linux-gnu/pkgconfig:/home/u/work/install/abb_egm_rws_managers/lib/pkgconfig:/home/u/work/install/abb_librws/lib/x86_64-linux-gnu/pkgconfig:/home/u/work/install/abb_librws/lib/pkgconfig:/home/u/work/install/abb_libegm/lib/x86_64-linux-gnu/pkgconfig:/home/u/work/install/abb_libegm/lib/pkgconfig /usr/bin/cmake /home/u/work/src/ABBDriver/abb_ros2/abb_hardware_interface -DCMAKE_INSTALL_PREFIX=/home/u/work/install/abb_hardware_interface
+[0.068s] -- The C compiler identification is GNU 11.4.0
+[0.116s] -- The CXX compiler identification is GNU 11.4.0
+[0.123s] -- Detecting C compiler ABI info
+[0.180s] -- Detecting C compiler ABI info - done
+[0.185s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.186s] -- Detecting C compile features
+[0.186s] -- Detecting C compile features - done
+[0.189s] -- Detecting CXX compiler ABI info
+[0.254s] -- Detecting CXX compiler ABI info - done
+[0.260s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.260s] -- Detecting CXX compile features
+[0.261s] -- Detecting CXX compile features - done
+[0.269s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.404s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.492s] -- Looking for pthread.h
+[0.552s] -- Looking for pthread.h - found
+[0.552s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.612s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.613s] -- Found Threads: TRUE  
+[0.638s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: regex system thread 
+[0.640s] -- Searching for Poco library...
+[0.650s] --   Found Poco!
+[0.650s] -- components found: Foundation, Net, Util, XML.
+[0.663s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") 
+[0.667s] -- Found hardware_interface: 2.53.0 (/opt/ros/humble/share/hardware_interface/cmake)
+[0.707s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.712s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.720s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.733s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.748s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.940s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.943s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.966s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[1.014s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[1.017s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[1.029s] -- Found FastRTPS: /opt/ros/humble/include  
+[1.032s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[1.037s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[1.045s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.092s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.145s] -- Configuring done
+[1.154s] -- Generating done
+[1.156s] -- Build files have been written to: /home/u/work/build/abb_hardware_interface
+[1.163s] Invoked command in '/home/u/work/build/abb_hardware_interface' returned '0': CMAKE_MODULE_PATH=/home/u/work/install/abb_librws/share/abb_librws/cmake CMAKE_PREFIX_PATH=/home/u/work/install/abb_egm_rws_managers:/home/u/work/install/abb_librws:/home/u/work/install/abb_libegm:/opt/ros/humble LD_LIBRARY_PATH=/home/u/work/install/abb_egm_rws_managers/lib:/home/u/work/install/abb_librws/lib:/home/u/work/install/abb_libegm/lib:${LD_LIBRARY_PATH} PKG_CONFIG_PATH=/home/u/work/install/abb_egm_rws_managers/lib/x86_64-linux-gnu/pkgconfig:/home/u/work/install/abb_egm_rws_managers/lib/pkgconfig:/home/u/work/install/abb_librws/lib/x86_64-linux-gnu/pkgconfig:/home/u/work/install/abb_librws/lib/pkgconfig:/home/u/work/install/abb_libegm/lib/x86_64-linux-gnu/pkgconfig:/home/u/work/install/abb_libegm/lib/pkgconfig /usr/bin/cmake /home/u/work/src/ABBDriver/abb_ros2/abb_hardware_interface -DCMAKE_INSTALL_PREFIX=/home/u/work/install/abb_hardware_interface
+[1.165s] Invoking command in '/home/u/work/build/abb_hardware_interface': CMAKE_MODULE_PATH=/home/u/work/install/abb_librws/share/abb_librws/cmake CMAKE_PREFIX_PATH=/home/u/work/install/abb_egm_rws_managers:/home/u/work/install/abb_librws:/home/u/work/install/abb_libegm:/opt/ros/humble LD_LIBRARY_PATH=/home/u/work/install/abb_egm_rws_managers/lib:/home/u/work/install/abb_librws/lib:/home/u/work/install/abb_libegm/lib:${LD_LIBRARY_PATH} PKG_CONFIG_PATH=/home/u/work/install/abb_egm_rws_managers/lib/x86_64-linux-gnu/pkgconfig:/home/u/work/install/abb_egm_rws_managers/lib/pkgconfig:/home/u/work/install/abb_librws/lib/x86_64-linux-gnu/pkgconfig:/home/u/work/install/abb_librws/lib/pkgconfig:/home/u/work/install/abb_libegm/lib/x86_64-linux-gnu/pkgconfig:/home/u/work/install/abb_libegm/lib/pkgconfig /usr/bin/cmake --build /home/u/work/build/abb_hardware_interface -- -j20 -l20
+[1.205s] [ 33%] [32mBuilding CXX object CMakeFiles/abb_hardware_interface.dir/src/utilities.cpp.o[0m
+[1.205s] [ 66%] [32mBuilding CXX object CMakeFiles/abb_hardware_interface.dir/src/abb_hardware_interface.cpp.o[0m
+[9.245s] [100%] [32m[1mLinking CXX shared library libabb_hardware_interface.so[0m
+[9.441s] [100%] Built target abb_hardware_interface
+[9.452s] Invoked command in '/home/u/work/build/abb_hardware_interface' returned '0': CMAKE_MODULE_PATH=/home/u/work/install/abb_librws/share/abb_librws/cmake CMAKE_PREFIX_PATH=/home/u/work/install/abb_egm_rws_managers:/home/u/work/install/abb_librws:/home/u/work/install/abb_libegm:/opt/ros/humble LD_LIBRARY_PATH=/home/u/work/install/abb_egm_rws_managers/lib:/home/u/work/install/abb_librws/lib:/home/u/work/install/abb_libegm/lib:${LD_LIBRARY_PATH} PKG_CONFIG_PATH=/home/u/work/install/abb_egm_rws_managers/lib/x86_64-linux-gnu/pkgconfig:/home/u/work/install/abb_egm_rws_managers/lib/pkgconfig:/home/u/work/install/abb_librws/lib/x86_64-linux-gnu/pkgconfig:/home/u/work/install/abb_librws/lib/pkgconfig:/home/u/work/install/abb_libegm/lib/x86_64-linux-gnu/pkgconfig:/home/u/work/install/abb_libegm/lib/pkgconfig /usr/bin/cmake --build /home/u/work/build/abb_hardware_interface -- -j20 -l20
+[9.454s] Invoking command in '/home/u/work/build/abb_hardware_interface': CMAKE_MODULE_PATH=/home/u/work/install/abb_librws/share/abb_librws/cmake CMAKE_PREFIX_PATH=/home/u/work/install/abb_egm_rws_managers:/home/u/work/install/abb_librws:/home/u/work/install/abb_libegm:/opt/ros/humble LD_LIBRARY_PATH=/home/u/work/install/abb_egm_rws_managers/lib:/home/u/work/install/abb_librws/lib:/home/u/work/install/abb_libegm/lib:${LD_LIBRARY_PATH} PKG_CONFIG_PATH=/home/u/work/install/abb_egm_rws_managers/lib/x86_64-linux-gnu/pkgconfig:/home/u/work/install/abb_egm_rws_managers/lib/pkgconfig:/home/u/work/install/abb_librws/lib/x86_64-linux-gnu/pkgconfig:/home/u/work/install/abb_librws/lib/pkgconfig:/home/u/work/install/abb_libegm/lib/x86_64-linux-gnu/pkgconfig:/home/u/work/install/abb_libegm/lib/pkgconfig /usr/bin/cmake --install /home/u/work/build/abb_hardware_interface
+[9.462s] -- Install configuration: ""
+[9.462s] -- Installing: /home/u/work/install/abb_hardware_interface/share/abb_hardware_interface/abb_hardware_interface.xml
+[9.463s] -- Installing: /home/u/work/install/abb_hardware_interface/lib/libabb_hardware_interface.so
+[9.464s] -- Set runtime path of "/home/u/work/install/abb_hardware_interface/lib/libabb_hardware_interface.so" to ""
+[9.464s] -- Installing: /home/u/work/install/abb_hardware_interface/include
+[9.465s] -- Installing: /home/u/work/install/abb_hardware_interface/include/abb_hardware_interface
+[9.465s] -- Installing: /home/u/work/install/abb_hardware_interface/include/abb_hardware_interface/abb_hardware_interface.hpp
+[9.465s] -- Installing: /home/u/work/install/abb_hardware_interface/include/abb_hardware_interface/utilities.hpp
+[9.465s] -- Installing: /home/u/work/install/abb_hardware_interface/include/abb_hardware_interface/visibility_control.h
+[9.465s] -- Installing: /home/u/work/install/abb_hardware_interface/share/abb_hardware_interface/environment/library_path.sh
+[9.465s] -- Installing: /home/u/work/install/abb_hardware_interface/share/abb_hardware_interface/environment/library_path.dsv
+[9.465s] -- Installing: /home/u/work/install/abb_hardware_interface/share/ament_index/resource_index/package_run_dependencies/abb_hardware_interface
+[9.465s] -- Installing: /home/u/work/install/abb_hardware_interface/share/ament_index/resource_index/parent_prefix_path/abb_hardware_interface
+[9.465s] -- Installing: /home/u/work/install/abb_hardware_interface/share/abb_hardware_interface/environment/ament_prefix_path.sh
+[9.465s] -- Installing: /home/u/work/install/abb_hardware_interface/share/abb_hardware_interface/environment/ament_prefix_path.dsv
+[9.465s] -- Installing: /home/u/work/install/abb_hardware_interface/share/abb_hardware_interface/environment/path.sh
+[9.466s] -- Installing: /home/u/work/install/abb_hardware_interface/share/abb_hardware_interface/environment/path.dsv
+[9.466s] -- Installing: /home/u/work/install/abb_hardware_interface/share/abb_hardware_interface/local_setup.bash
+[9.466s] -- Installing: /home/u/work/install/abb_hardware_interface/share/abb_hardware_interface/local_setup.sh
+[9.466s] -- Installing: /home/u/work/install/abb_hardware_interface/share/abb_hardware_interface/local_setup.zsh
+[9.466s] -- Installing: /home/u/work/install/abb_hardware_interface/share/abb_hardware_interface/local_setup.dsv
+[9.466s] -- Installing: /home/u/work/install/abb_hardware_interface/share/abb_hardware_interface/package.dsv
+[9.466s] -- Installing: /home/u/work/install/abb_hardware_interface/share/ament_index/resource_index/packages/abb_hardware_interface
+[9.466s] -- Installing: /home/u/work/install/abb_hardware_interface/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/abb_hardware_interface
+[9.467s] -- Installing: /home/u/work/install/abb_hardware_interface/share/abb_hardware_interface/cmake/ament_cmake_export_include_directories-extras.cmake
+[9.467s] -- Installing: /home/u/work/install/abb_hardware_interface/share/abb_hardware_interface/cmake/ament_cmake_export_libraries-extras.cmake
+[9.467s] -- Installing: /home/u/work/install/abb_hardware_interface/share/abb_hardware_interface/cmake/ament_cmake_export_dependencies-extras.cmake
+[9.467s] -- Installing: /home/u/work/install/abb_hardware_interface/share/abb_hardware_interface/cmake/abb_hardware_interfaceConfig.cmake
+[9.467s] -- Installing: /home/u/work/install/abb_hardware_interface/share/abb_hardware_interface/cmake/abb_hardware_interfaceConfig-version.cmake
+[9.467s] -- Installing: /home/u/work/install/abb_hardware_interface/share/abb_hardware_interface/package.xml
+[9.469s] Invoked command in '/home/u/work/build/abb_hardware_interface' returned '0': CMAKE_MODULE_PATH=/home/u/work/install/abb_librws/share/abb_librws/cmake CMAKE_PREFIX_PATH=/home/u/work/install/abb_egm_rws_managers:/home/u/work/install/abb_librws:/home/u/work/install/abb_libegm:/opt/ros/humble LD_LIBRARY_PATH=/home/u/work/install/abb_egm_rws_managers/lib:/home/u/work/install/abb_librws/lib:/home/u/work/install/abb_libegm/lib:${LD_LIBRARY_PATH} PKG_CONFIG_PATH=/home/u/work/install/abb_egm_rws_managers/lib/x86_64-linux-gnu/pkgconfig:/home/u/work/install/abb_egm_rws_managers/lib/pkgconfig:/home/u/work/install/abb_librws/lib/x86_64-linux-gnu/pkgconfig:/home/u/work/install/abb_librws/lib/pkgconfig:/home/u/work/install/abb_libegm/lib/x86_64-linux-gnu/pkgconfig:/home/u/work/install/abb_libegm/lib/pkgconfig /usr/bin/cmake --install /home/u/work/build/abb_hardware_interface

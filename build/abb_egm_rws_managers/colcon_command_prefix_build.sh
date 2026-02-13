@@ -1,0 +1,3 @@
+# generated from colcon_core/shell/template/command_prefix.sh.em
+. "/home/u/work/install/abb_libegm/share/abb_libegm/package.sh"
+. "/home/u/work/install/abb_librws/share/abb_librws/package.sh"

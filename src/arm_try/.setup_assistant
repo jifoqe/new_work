@@ -1,0 +1,26 @@
+moveit_setup_assistant_config:
+  urdf:
+    package: tm_description
+    relative_path: urdf/tm5x-700-nominal.urdf
+    xacro_args: /home/u/work/src/tmr_ros2/tm_description/xacro/tm5-700.urdf.xacro
+  srdf:
+    relative_path: config/tm5x-700.srdf
+  package_settings:
+    author_name: ros_master
+    author_email: 10914132@gs.ltivs.ilc.edu.tw
+    generated_timestamp: 1770958743
+  control_xacro:
+    command:
+      - position
+    state:
+      - position
+      - velocity
+  modified_urdf:
+    xacros:
+      - control_xacro
+  control_xacro:
+    command:
+      - position
+    state:
+      - position
+      - velocity

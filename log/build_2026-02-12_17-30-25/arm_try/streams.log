@@ -1,0 +1,41 @@
+[0.103s] Invoking command in '/home/u/work/build/arm_try': AMENT_PREFIX_PATH=/home/u/work/install/tm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/u/work/install/tm_description:/opt/ros/humble /usr/bin/cmake --build /home/u/work/build/arm_try -- -j20 -l20
+[0.151s] Invoked command in '/home/u/work/build/arm_try' returned '0': AMENT_PREFIX_PATH=/home/u/work/install/tm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/u/work/install/tm_description:/opt/ros/humble /usr/bin/cmake --build /home/u/work/build/arm_try -- -j20 -l20
+[0.166s] Invoking command in '/home/u/work/build/arm_try': AMENT_PREFIX_PATH=/home/u/work/install/tm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/u/work/install/tm_description:/opt/ros/humble /usr/bin/cmake --install /home/u/work/build/arm_try
+[0.208s] -- Install configuration: ""
+[0.208s] -- Up-to-date: /home/u/work/install/arm_try/share/ament_index/resource_index/package_run_dependencies/arm_try
+[0.208s] -- Up-to-date: /home/u/work/install/arm_try/share/ament_index/resource_index/parent_prefix_path/arm_try
+[0.208s] -- Up-to-date: /home/u/work/install/arm_try/share/arm_try/environment/ament_prefix_path.sh
+[0.208s] -- Up-to-date: /home/u/work/install/arm_try/share/arm_try/environment/ament_prefix_path.dsv
+[0.208s] -- Up-to-date: /home/u/work/install/arm_try/share/arm_try/environment/path.sh
+[0.208s] -- Up-to-date: /home/u/work/install/arm_try/share/arm_try/environment/path.dsv
+[0.208s] -- Up-to-date: /home/u/work/install/arm_try/share/arm_try/local_setup.bash
+[0.208s] -- Up-to-date: /home/u/work/install/arm_try/share/arm_try/local_setup.sh
+[0.208s] -- Up-to-date: /home/u/work/install/arm_try/share/arm_try/local_setup.zsh
+[0.208s] -- Up-to-date: /home/u/work/install/arm_try/share/arm_try/local_setup.dsv
+[0.209s] -- Up-to-date: /home/u/work/install/arm_try/share/arm_try/package.dsv
+[0.209s] -- Up-to-date: /home/u/work/install/arm_try/share/ament_index/resource_index/packages/arm_try
+[0.209s] -- Up-to-date: /home/u/work/install/arm_try/share/arm_try/cmake/arm_tryConfig.cmake
+[0.209s] -- Up-to-date: /home/u/work/install/arm_try/share/arm_try/cmake/arm_tryConfig-version.cmake
+[0.209s] -- Up-to-date: /home/u/work/install/arm_try/share/arm_try/package.xml
+[0.209s] -- Up-to-date: /home/u/work/install/arm_try/share/arm_try/launch
+[0.209s] -- Up-to-date: /home/u/work/install/arm_try/share/arm_try/launch/rsp.launch.py
+[0.209s] -- Up-to-date: /home/u/work/install/arm_try/share/arm_try/launch/moveit_rviz.launch.py
+[0.209s] -- Up-to-date: /home/u/work/install/arm_try/share/arm_try/launch/move_group.launch.py
+[0.209s] -- Up-to-date: /home/u/work/install/arm_try/share/arm_try/launch/demo.launch.py
+[0.209s] -- Up-to-date: /home/u/work/install/arm_try/share/arm_try/launch/static_virtual_joint_tfs.launch.py
+[0.209s] -- Up-to-date: /home/u/work/install/arm_try/share/arm_try/launch/spawn_controllers.launch.py
+[0.209s] -- Up-to-date: /home/u/work/install/arm_try/share/arm_try/launch/warehouse_db.launch.py
+[0.209s] -- Up-to-date: /home/u/work/install/arm_try/share/arm_try/launch/setup_assistant.launch.py
+[0.209s] -- Up-to-date: /home/u/work/install/arm_try/share/arm_try/config
+[0.209s] -- Up-to-date: /home/u/work/install/arm_try/share/arm_try/config/joint_limits.yaml
+[0.210s] -- Up-to-date: /home/u/work/install/arm_try/share/arm_try/config/initial_positions.yaml
+[0.210s] -- Up-to-date: /home/u/work/install/arm_try/share/arm_try/config/pilz_cartesian_limits.yaml
+[0.210s] -- Up-to-date: /home/u/work/install/arm_try/share/arm_try/config/tm5-900.ros2_control.xacro
+[0.210s] -- Up-to-date: /home/u/work/install/arm_try/share/arm_try/config/tm5-900.urdf.xacro
+[0.210s] -- Up-to-date: /home/u/work/install/arm_try/share/arm_try/config/moveit.rviz
+[0.210s] -- Up-to-date: /home/u/work/install/arm_try/share/arm_try/config/tm5-900.srdf
+[0.210s] -- Up-to-date: /home/u/work/install/arm_try/share/arm_try/config/ros2_controllers.yaml
+[0.210s] -- Up-to-date: /home/u/work/install/arm_try/share/arm_try/config/kinematics.yaml
+[0.210s] -- Up-to-date: /home/u/work/install/arm_try/share/arm_try/config/moveit_controllers.yaml
+[0.210s] -- Up-to-date: /home/u/work/install/arm_try/share/arm_try/.setup_assistant
+[0.251s] Invoked command in '/home/u/work/build/arm_try' returned '0': AMENT_PREFIX_PATH=/home/u/work/install/tm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/u/work/install/tm_description:/opt/ros/humble /usr/bin/cmake --install /home/u/work/build/arm_try

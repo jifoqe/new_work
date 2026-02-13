@@ -1,0 +1,90 @@
+[0.101s] Invoking command in '/home/u/work/build/demo': AMENT_PREFIX_PATH=/home/u/work/install/tm_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/u/work/install/tm_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/u/work/install/tm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/u/work/install/tm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/u/work/build/demo -- -j20 -l20
+[0.180s] [  3%] [32mBuilding CXX object CMakeFiles/demo_ask_sta.dir/src/demo_ask_sta.cpp.o[0m
+[0.181s] [  7%] [32mBuilding CXX object CMakeFiles/demo_connect_tm.dir/src/demo_connect_tm.cpp.o[0m
+[0.181s] [ 10%] [32mBuilding CXX object CMakeFiles/demo_send_script.dir/src/demo_send_script.cpp.o[0m
+[0.181s] [ 14%] [32mBuilding CXX object CMakeFiles/demo_set_io.dir/src/demo_set_io.cpp.o[0m
+[0.181s] [ 17%] [32mBuilding CXX object CMakeFiles/demo_set_event.dir/src/demo_set_event.cpp.o[0m
+[0.181s] [ 21%] [32mBuilding CXX object CMakeFiles/demo_ask_item.dir/src/demo_ask_item.cpp.o[0m
+[0.181s] [ 25%] [32mBuilding CXX object CMakeFiles/demo_set_positions.dir/src/demo_set_positions.cpp.o[0m
+[0.186s] [ 28%] [32mBuilding CXX object CMakeFiles/demo_write_item.dir/src/demo_write_item.cpp.o[0m
+[0.189s] [ 32%] [32mBuilding CXX object CMakeFiles/demo_get_sta_response.dir/get_status_demo_src/demo_get_sta_response.cpp.o[0m
+[0.190s] [ 39%] [32mBuilding CXX object CMakeFiles/demo_leave_listen_node.dir/src/demo_leave_listen_node.cpp.o[0m
+[0.190s] [ 39%] [32mBuilding CXX object CMakeFiles/demo_get_feedback.dir/get_status_demo_src/demo_get_feedback.cpp.o[0m
+[0.192s] [ 42%] [32mBuilding CXX object CMakeFiles/demo_get_torque_feedback.dir/get_status_demo_src/demo_get_torque_feedback.cpp.o[0m
+[0.193s] [ 46%] [32mBuilding CXX object CMakeFiles/demo_get_sct_response.dir/get_status_demo_src/demo_get_sct_response.cpp.o[0m
+[0.197s] [ 50%] [32mBuilding CXX object CMakeFiles/demo_get_svr_response.dir/get_status_demo_src/demo_get_svr_response.cpp.o[0m
+[4.672s] [ 53%] [32m[1mLinking CXX executable demo_leave_listen_node[0m
+[5.167s] [ 53%] Built target demo_leave_listen_node
+[6.578s] [ 57%] [32m[1mLinking CXX executable demo_send_script[0m
+[7.082s] [ 57%] Built target demo_send_script
+[8.276s] [ 60%] [32m[1mLinking CXX executable demo_set_io[0m
+[8.678s] [ 60%] Built target demo_set_io
+[9.050s] [ 64%] [32m[1mLinking CXX executable demo_ask_sta[0m
+[9.270s] [ 67%] [32m[1mLinking CXX executable demo_connect_tm[0m
+[9.370s] [ 67%] Built target demo_ask_sta
+[9.479s] [ 71%] [32m[1mLinking CXX executable demo_set_event[0m
+[9.534s] [ 71%] Built target demo_connect_tm
+[9.718s] [ 71%] Built target demo_set_event
+[9.867s] [ 75%] [32m[1mLinking CXX executable demo_set_positions[0m
+[9.919s] [ 78%] [32m[1mLinking CXX executable demo_ask_item[0m
+[10.153s] [ 78%] Built target demo_set_positions
+[10.222s] [ 78%] Built target demo_ask_item
+[10.466s] [ 82%] [32m[1mLinking CXX executable demo_write_item[0m
+[10.675s] [ 82%] Built target demo_write_item
+[13.040s] [ 85%] [32m[1mLinking CXX executable demo_get_feedback[0m
+[13.480s] [ 89%] [32m[1mLinking CXX executable demo_get_torque_feedback[0m
+[13.480s] [ 89%] Built target demo_get_feedback
+[13.664s] [ 92%] [32m[1mLinking CXX executable demo_get_svr_response[0m
+[13.943s] [ 92%] Built target demo_get_torque_feedback
+[14.137s] [ 92%] Built target demo_get_svr_response
+[14.235s] [ 96%] [32m[1mLinking CXX executable demo_get_sct_response[0m
+[14.471s] [100%] [32m[1mLinking CXX executable demo_get_sta_response[0m
+[14.534s] [100%] Built target demo_get_sct_response
+[14.866s] [100%] Built target demo_get_sta_response
+[14.890s] Invoked command in '/home/u/work/build/demo' returned '0': AMENT_PREFIX_PATH=/home/u/work/install/tm_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/u/work/install/tm_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/u/work/install/tm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/u/work/install/tm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/u/work/build/demo -- -j20 -l20
+[14.892s] Invoking command in '/home/u/work/build/demo': AMENT_PREFIX_PATH=/home/u/work/install/tm_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/u/work/install/tm_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/u/work/install/tm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/u/work/install/tm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/u/work/build/demo
+[14.901s] -- Install configuration: ""
+[14.901s] -- Installing: /home/u/work/install/demo/lib/demo/demo_send_script
+[14.903s] -- Set runtime path of "/home/u/work/install/demo/lib/demo/demo_send_script" to ""
+[14.903s] -- Installing: /home/u/work/install/demo/lib/demo/demo_ask_sta
+[14.903s] -- Set runtime path of "/home/u/work/install/demo/lib/demo/demo_ask_sta" to ""
+[14.903s] -- Installing: /home/u/work/install/demo/lib/demo/demo_connect_tm
+[14.904s] -- Set runtime path of "/home/u/work/install/demo/lib/demo/demo_connect_tm" to ""
+[14.904s] -- Installing: /home/u/work/install/demo/lib/demo/demo_set_event
+[14.904s] -- Set runtime path of "/home/u/work/install/demo/lib/demo/demo_set_event" to ""
+[14.904s] -- Installing: /home/u/work/install/demo/lib/demo/demo_set_io
+[14.905s] -- Set runtime path of "/home/u/work/install/demo/lib/demo/demo_set_io" to ""
+[14.905s] -- Installing: /home/u/work/install/demo/lib/demo/demo_set_positions
+[14.905s] -- Set runtime path of "/home/u/work/install/demo/lib/demo/demo_set_positions" to ""
+[14.905s] -- Installing: /home/u/work/install/demo/lib/demo/demo_write_item
+[14.906s] -- Set runtime path of "/home/u/work/install/demo/lib/demo/demo_write_item" to ""
+[14.906s] -- Installing: /home/u/work/install/demo/lib/demo/demo_ask_item
+[14.906s] -- Set runtime path of "/home/u/work/install/demo/lib/demo/demo_ask_item" to ""
+[14.906s] -- Installing: /home/u/work/install/demo/lib/demo/demo_get_feedback
+[14.908s] -- Set runtime path of "/home/u/work/install/demo/lib/demo/demo_get_feedback" to ""
+[14.908s] -- Installing: /home/u/work/install/demo/lib/demo/demo_get_torque_feedback
+[14.910s] -- Set runtime path of "/home/u/work/install/demo/lib/demo/demo_get_torque_feedback" to ""
+[14.910s] -- Installing: /home/u/work/install/demo/lib/demo/demo_get_sct_response
+[14.911s] -- Set runtime path of "/home/u/work/install/demo/lib/demo/demo_get_sct_response" to ""
+[14.912s] -- Installing: /home/u/work/install/demo/lib/demo/demo_get_sta_response
+[14.914s] -- Set runtime path of "/home/u/work/install/demo/lib/demo/demo_get_sta_response" to ""
+[14.914s] -- Installing: /home/u/work/install/demo/lib/demo/demo_get_svr_response
+[14.915s] -- Set runtime path of "/home/u/work/install/demo/lib/demo/demo_get_svr_response" to ""
+[14.916s] -- Installing: /home/u/work/install/demo/lib/demo/demo_leave_listen_node
+[14.916s] -- Set runtime path of "/home/u/work/install/demo/lib/demo/demo_leave_listen_node" to ""
+[14.917s] -- Installing: /home/u/work/install/demo/share/ament_index/resource_index/package_run_dependencies/demo
+[14.917s] -- Installing: /home/u/work/install/demo/share/ament_index/resource_index/parent_prefix_path/demo
+[14.917s] -- Installing: /home/u/work/install/demo/share/demo/environment/ament_prefix_path.sh
+[14.917s] -- Installing: /home/u/work/install/demo/share/demo/environment/ament_prefix_path.dsv
+[14.917s] -- Installing: /home/u/work/install/demo/share/demo/environment/path.sh
+[14.917s] -- Installing: /home/u/work/install/demo/share/demo/environment/path.dsv
+[14.917s] -- Installing: /home/u/work/install/demo/share/demo/local_setup.bash
+[14.918s] -- Installing: /home/u/work/install/demo/share/demo/local_setup.sh
+[14.918s] -- Installing: /home/u/work/install/demo/share/demo/local_setup.zsh
+[14.918s] -- Installing: /home/u/work/install/demo/share/demo/local_setup.dsv
+[14.918s] -- Installing: /home/u/work/install/demo/share/demo/package.dsv
+[14.918s] -- Installing: /home/u/work/install/demo/share/ament_index/resource_index/packages/demo
+[14.918s] -- Installing: /home/u/work/install/demo/share/demo/cmake/demoConfig.cmake
+[14.918s] -- Installing: /home/u/work/install/demo/share/demo/cmake/demoConfig-version.cmake
+[14.918s] -- Installing: /home/u/work/install/demo/share/demo/package.xml
+[14.921s] Invoked command in '/home/u/work/build/demo' returned '0': AMENT_PREFIX_PATH=/home/u/work/install/tm_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/u/work/install/tm_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/u/work/install/tm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/u/work/install/tm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/u/work/build/demo

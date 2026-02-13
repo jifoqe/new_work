@@ -1,0 +1,48 @@
+[0.054s] Invoking command in '/home/u/work/build/ros2srrc_ar4': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake /home/u/work/src/ros2_SimRealRobotControl/packages/ros2srrc_ar4 -DCMAKE_INSTALL_PREFIX=/home/u/work/install/ros2srrc_ar4
+[0.793s] -- The C compiler identification is GNU 11.4.0
+[0.793s] -- The CXX compiler identification is GNU 11.4.0
+[0.793s] -- Detecting C compiler ABI info
+[0.794s] -- Detecting C compiler ABI info - done
+[0.794s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.794s] -- Detecting C compile features
+[0.794s] -- Detecting C compile features - done
+[0.794s] -- Detecting CXX compiler ABI info
+[0.794s] -- Detecting CXX compiler ABI info - done
+[0.794s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.794s] -- Detecting CXX compile features
+[0.794s] -- Detecting CXX compile features - done
+[0.794s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.794s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.794s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.794s] -- Added test 'copyright' to check source files copyright and LICENSE
+[0.794s] -- Added test 'lint_cmake' to check CMake code style
+[0.794s] -- Added test 'xmllint' to check XML markup files
+[0.794s] -- Configuring done
+[0.794s] -- Generating done
+[0.794s] -- Build files have been written to: /home/u/work/build/ros2srrc_ar4
+[0.802s] Invoked command in '/home/u/work/build/ros2srrc_ar4' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake /home/u/work/src/ros2_SimRealRobotControl/packages/ros2srrc_ar4 -DCMAKE_INSTALL_PREFIX=/home/u/work/install/ros2srrc_ar4
+[0.803s] Invoking command in '/home/u/work/build/ros2srrc_ar4': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --build /home/u/work/build/ros2srrc_ar4 -- -j20 -l20
+[2.408s] Invoked command in '/home/u/work/build/ros2srrc_ar4' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --build /home/u/work/build/ros2srrc_ar4 -- -j20 -l20
+[2.409s] Invoking command in '/home/u/work/build/ros2srrc_ar4': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --install /home/u/work/build/ros2srrc_ar4
+[2.534s] -- Install configuration: ""
+[2.534s] -- Installing: /home/u/work/install/ros2srrc_ar4/share/ros2srrc_ar4/config
+[2.534s] -- Installing: /home/u/work/install/ros2srrc_ar4/share/ros2srrc_ar4/config/configurations.yaml
+[2.534s] -- Installing: /home/u/work/install/ros2srrc_ar4/share/ros2srrc_ar4/urdf
+[2.534s] -- Installing: /home/u/work/install/ros2srrc_ar4/share/ros2srrc_ar4/urdf/ar4.urdf.xacro
+[2.534s] -- Installing: /home/u/work/install/ros2srrc_ar4/share/ros2srrc_ar4/urdf/ar4_ar4gripper.urdf.xacro
+[2.534s] -- Installing: /home/u/work/install/ros2srrc_ar4/share/ament_index/resource_index/package_run_dependencies/ros2srrc_ar4
+[2.535s] -- Installing: /home/u/work/install/ros2srrc_ar4/share/ament_index/resource_index/parent_prefix_path/ros2srrc_ar4
+[2.535s] -- Installing: /home/u/work/install/ros2srrc_ar4/share/ros2srrc_ar4/environment/ament_prefix_path.sh
+[2.535s] -- Installing: /home/u/work/install/ros2srrc_ar4/share/ros2srrc_ar4/environment/ament_prefix_path.dsv
+[2.535s] -- Installing: /home/u/work/install/ros2srrc_ar4/share/ros2srrc_ar4/environment/path.sh
+[2.535s] -- Installing: /home/u/work/install/ros2srrc_ar4/share/ros2srrc_ar4/environment/path.dsv
+[2.535s] -- Installing: /home/u/work/install/ros2srrc_ar4/share/ros2srrc_ar4/local_setup.bash
+[2.535s] -- Installing: /home/u/work/install/ros2srrc_ar4/share/ros2srrc_ar4/local_setup.sh
+[2.535s] -- Installing: /home/u/work/install/ros2srrc_ar4/share/ros2srrc_ar4/local_setup.zsh
+[2.535s] -- Installing: /home/u/work/install/ros2srrc_ar4/share/ros2srrc_ar4/local_setup.dsv
+[2.535s] -- Installing: /home/u/work/install/ros2srrc_ar4/share/ros2srrc_ar4/package.dsv
+[2.535s] -- Installing: /home/u/work/install/ros2srrc_ar4/share/ament_index/resource_index/packages/ros2srrc_ar4
+[2.535s] -- Installing: /home/u/work/install/ros2srrc_ar4/share/ros2srrc_ar4/cmake/ros2srrc_ar4Config.cmake
+[2.535s] -- Installing: /home/u/work/install/ros2srrc_ar4/share/ros2srrc_ar4/cmake/ros2srrc_ar4Config-version.cmake
+[2.535s] -- Installing: /home/u/work/install/ros2srrc_ar4/share/ros2srrc_ar4/package.xml
+[2.652s] Invoked command in '/home/u/work/build/ros2srrc_ar4' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --install /home/u/work/build/ros2srrc_ar4

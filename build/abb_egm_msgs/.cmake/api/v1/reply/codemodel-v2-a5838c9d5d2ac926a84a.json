@@ -1,0 +1,233 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-d1c7abca112ff1f53300.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				},
+				{
+					"build" : "abb_egm_msgs__py",
+					"jsonFile" : "directory-abb_egm_msgs__py-cea7d3ce369044d2900b.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/u/work/build/abb_egm_msgs/abb_egm_msgs__py",
+					"targetIndexes" : 
+					[
+						2
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "abb_egm_msgs",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "abb_egm_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-abb_egm_msgs-8bdf62c5cff8c71c6353.json",
+					"name" : "abb_egm_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "abb_egm_msgs__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-abb_egm_msgs__cpp-3d71fe070c5b54ffced5.json",
+					"name" : "abb_egm_msgs__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "abb_egm_msgs__py::@eb1fa53c2f17c3b8eecf",
+					"jsonFile" : "target-abb_egm_msgs__py-c14966c192c592b25a93.json",
+					"name" : "abb_egm_msgs__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "abb_egm_msgs__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-abb_egm_msgs__rosidl_generator_c-359ead7fe4675a088126.json",
+					"name" : "abb_egm_msgs__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "abb_egm_msgs__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-abb_egm_msgs__rosidl_generator_py-bcbf700a050bc769a5ee.json",
+					"name" : "abb_egm_msgs__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "abb_egm_msgs__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-abb_egm_msgs__rosidl_typesupport_c-20aa75cef9f564b841fb.json",
+					"name" : "abb_egm_msgs__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "abb_egm_msgs__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-abb_egm_msgs__rosidl_typesupport_c__pyext-5f4a71f9a4e3a3380891.json",
+					"name" : "abb_egm_msgs__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "abb_egm_msgs__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-abb_egm_msgs__rosidl_typesupport_cpp-608e68cc69f6e704fb8c.json",
+					"name" : "abb_egm_msgs__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "abb_egm_msgs__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-abb_egm_msgs__rosidl_typesupport_fastrtps_c-179bc955a1686c064f7c.json",
+					"name" : "abb_egm_msgs__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "abb_egm_msgs__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-abb_egm_msgs__rosidl_typesupport_fastrtps_c__pyext-c35c341243651c6e5ccf.json",
+					"name" : "abb_egm_msgs__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "abb_egm_msgs__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-abb_egm_msgs__rosidl_typesupport_fastrtps_cpp-fa6305e657dc3fced37a.json",
+					"name" : "abb_egm_msgs__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "abb_egm_msgs__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-abb_egm_msgs__rosidl_typesupport_introspection_c-fce886a40361a683335b.json",
+					"name" : "abb_egm_msgs__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "abb_egm_msgs__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-abb_egm_msgs__rosidl_typesupport_introspection_c__pyext-ce8c0564e255f82cea48.json",
+					"name" : "abb_egm_msgs__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "abb_egm_msgs__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-abb_egm_msgs__rosidl_typesupport_introspection_cpp-9aa625557abf0ae44a7d.json",
+					"name" : "abb_egm_msgs__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "abb_egm_msgs_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-abb_egm_msgs_uninstall-d982c0aeafc942a9bf69.json",
+					"name" : "abb_egm_msgs_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_abb_egm_msgs_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_abb_egm_msgs_egg-3cf8ac9e3a837ceca0ae.json",
+					"name" : "ament_cmake_python_build_abb_egm_msgs_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_abb_egm_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_abb_egm_msgs-7a5fd14b1e83d3b9863a.json",
+					"name" : "ament_cmake_python_copy_abb_egm_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-30025aecb6f6fb286a16.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/u/work/build/abb_egm_msgs",
+		"source" : "/home/u/work/src/ABBDriver/abb_ros2_msgs/abb_egm_msgs"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

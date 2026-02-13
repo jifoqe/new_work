@@ -1,0 +1,146 @@
+[0.082s] Invoking command in '/home/u/work/build/objectpose_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --build /home/u/work/build/objectpose_msgs -- -j20 -l20
+[0.159s] [  3%] Built target objectpose_msgs__cpp
+[0.159s] [ 12%] Built target objectpose_msgs__rosidl_generator_c
+[0.159s] [ 12%] Built target ament_cmake_python_copy_objectpose_msgs
+[0.159s] [ 22%] Built target objectpose_msgs__rosidl_typesupport_cpp
+[0.194s] [ 32%] Built target objectpose_msgs__rosidl_typesupport_introspection_cpp
+[0.194s] [ 41%] Built target objectpose_msgs__rosidl_typesupport_c
+[0.206s] [ 51%] Built target objectpose_msgs__rosidl_typesupport_introspection_c
+[0.206s] [ 61%] Built target objectpose_msgs__rosidl_typesupport_fastrtps_cpp
+[0.235s] [ 70%] Built target objectpose_msgs__rosidl_typesupport_fastrtps_c
+[0.279s] [ 70%] Built target objectpose_msgs
+[0.335s] [ 74%] Built target objectpose_msgs__py
+[0.335s] [ 80%] Built target objectpose_msgs__rosidl_generator_py
+[0.352s] [ 87%] Built target objectpose_msgs__rosidl_typesupport_fastrtps_c__pyext
+[0.359s] [ 93%] Built target objectpose_msgs__rosidl_typesupport_introspection_c__pyext
+[0.369s] [100%] Built target objectpose_msgs__rosidl_typesupport_c__pyext
+[0.511s] running egg_info
+[0.512s] writing objectpose_msgs.egg-info/PKG-INFO
+[0.512s] writing dependency_links to objectpose_msgs.egg-info/dependency_links.txt
+[0.512s] writing top-level names to objectpose_msgs.egg-info/top_level.txt
+[0.515s] reading manifest file 'objectpose_msgs.egg-info/SOURCES.txt'
+[0.516s] writing manifest file 'objectpose_msgs.egg-info/SOURCES.txt'
+[0.548s] [100%] Built target ament_cmake_python_build_objectpose_msgs_egg
+[0.591s] Invoked command in '/home/u/work/build/objectpose_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --build /home/u/work/build/objectpose_msgs -- -j20 -l20
+[0.605s] Invoking command in '/home/u/work/build/objectpose_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --install /home/u/work/build/objectpose_msgs
+[0.671s] -- Install configuration: ""
+[0.672s] -- Up-to-date: /home/u/work/install/objectpose_msgs/share/objectpose_msgs/msg
+[0.672s] -- Up-to-date: /home/u/work/install/objectpose_msgs/share/objectpose_msgs/msg/ObjectPose.msg
+[0.672s] -- Up-to-date: /home/u/work/install/objectpose_msgs/share/ament_index/resource_index/rosidl_interfaces/objectpose_msgs
+[0.672s] -- Up-to-date: /home/u/work/install/objectpose_msgs/include/objectpose_msgs/objectpose_msgs
+[0.672s] -- Up-to-date: /home/u/work/install/objectpose_msgs/include/objectpose_msgs/objectpose_msgs/msg
+[0.672s] -- Up-to-date: /home/u/work/install/objectpose_msgs/include/objectpose_msgs/objectpose_msgs/msg/object_pose.h
+[0.672s] -- Up-to-date: /home/u/work/install/objectpose_msgs/include/objectpose_msgs/objectpose_msgs/msg/rosidl_generator_c__visibility_control.h
+[0.672s] -- Up-to-date: /home/u/work/install/objectpose_msgs/include/objectpose_msgs/objectpose_msgs/msg/detail
+[0.672s] -- Up-to-date: /home/u/work/install/objectpose_msgs/include/objectpose_msgs/objectpose_msgs/msg/detail/object_pose__struct.h
+[0.672s] -- Up-to-date: /home/u/work/install/objectpose_msgs/include/objectpose_msgs/objectpose_msgs/msg/detail/object_pose__type_support.h
+[0.673s] -- Up-to-date: /home/u/work/install/objectpose_msgs/include/objectpose_msgs/objectpose_msgs/msg/detail/object_pose__functions.h
+[0.673s] -- Up-to-date: /home/u/work/install/objectpose_msgs/include/objectpose_msgs/objectpose_msgs/msg/detail/object_pose__functions.c
+[0.673s] -- Up-to-date: /home/u/work/install/objectpose_msgs/share/objectpose_msgs/environment/library_path.sh
+[0.673s] -- Up-to-date: /home/u/work/install/objectpose_msgs/share/objectpose_msgs/environment/library_path.dsv
+[0.673s] -- Up-to-date: /home/u/work/install/objectpose_msgs/lib/libobjectpose_msgs__rosidl_generator_c.so
+[0.673s] -- Up-to-date: /home/u/work/install/objectpose_msgs/include/objectpose_msgs/objectpose_msgs
+[0.673s] -- Up-to-date: /home/u/work/install/objectpose_msgs/include/objectpose_msgs/objectpose_msgs/msg
+[0.673s] -- Up-to-date: /home/u/work/install/objectpose_msgs/include/objectpose_msgs/objectpose_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[0.673s] -- Up-to-date: /home/u/work/install/objectpose_msgs/include/objectpose_msgs/objectpose_msgs/msg/detail
+[0.673s] -- Up-to-date: /home/u/work/install/objectpose_msgs/include/objectpose_msgs/objectpose_msgs/msg/detail/object_pose__rosidl_typesupport_fastrtps_c.h
+[0.673s] -- Up-to-date: /home/u/work/install/objectpose_msgs/lib/libobjectpose_msgs__rosidl_typesupport_fastrtps_c.so
+[0.673s] -- Up-to-date: /home/u/work/install/objectpose_msgs/include/objectpose_msgs/objectpose_msgs
+[0.673s] -- Up-to-date: /home/u/work/install/objectpose_msgs/include/objectpose_msgs/objectpose_msgs/msg
+[0.673s] -- Up-to-date: /home/u/work/install/objectpose_msgs/include/objectpose_msgs/objectpose_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[0.674s] -- Up-to-date: /home/u/work/install/objectpose_msgs/include/objectpose_msgs/objectpose_msgs/msg/detail
+[0.674s] -- Up-to-date: /home/u/work/install/objectpose_msgs/include/objectpose_msgs/objectpose_msgs/msg/detail/object_pose__type_support.c
+[0.674s] -- Up-to-date: /home/u/work/install/objectpose_msgs/include/objectpose_msgs/objectpose_msgs/msg/detail/object_pose__rosidl_typesupport_introspection_c.h
+[0.674s] -- Up-to-date: /home/u/work/install/objectpose_msgs/lib/libobjectpose_msgs__rosidl_typesupport_introspection_c.so
+[0.674s] -- Up-to-date: /home/u/work/install/objectpose_msgs/lib/libobjectpose_msgs__rosidl_typesupport_c.so
+[0.674s] -- Up-to-date: /home/u/work/install/objectpose_msgs/include/objectpose_msgs/objectpose_msgs
+[0.674s] -- Up-to-date: /home/u/work/install/objectpose_msgs/include/objectpose_msgs/objectpose_msgs/msg
+[0.674s] -- Up-to-date: /home/u/work/install/objectpose_msgs/include/objectpose_msgs/objectpose_msgs/msg/object_pose.hpp
+[0.674s] -- Up-to-date: /home/u/work/install/objectpose_msgs/include/objectpose_msgs/objectpose_msgs/msg/detail
+[0.674s] -- Up-to-date: /home/u/work/install/objectpose_msgs/include/objectpose_msgs/objectpose_msgs/msg/detail/object_pose__type_support.hpp
+[0.674s] -- Up-to-date: /home/u/work/install/objectpose_msgs/include/objectpose_msgs/objectpose_msgs/msg/detail/object_pose__builder.hpp
+[0.677s] -- Up-to-date: /home/u/work/install/objectpose_msgs/include/objectpose_msgs/objectpose_msgs/msg/detail/object_pose__traits.hpp
+[0.677s] -- Up-to-date: /home/u/work/install/objectpose_msgs/include/objectpose_msgs/objectpose_msgs/msg/detail/object_pose__struct.hpp
+[0.677s] -- Up-to-date: /home/u/work/install/objectpose_msgs/include/objectpose_msgs/objectpose_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[0.677s] -- Up-to-date: /home/u/work/install/objectpose_msgs/include/objectpose_msgs/objectpose_msgs
+[0.677s] -- Up-to-date: /home/u/work/install/objectpose_msgs/include/objectpose_msgs/objectpose_msgs/msg
+[0.677s] -- Up-to-date: /home/u/work/install/objectpose_msgs/include/objectpose_msgs/objectpose_msgs/msg/detail
+[0.678s] -- Up-to-date: /home/u/work/install/objectpose_msgs/include/objectpose_msgs/objectpose_msgs/msg/detail/dds_fastrtps
+[0.678s] -- Up-to-date: /home/u/work/install/objectpose_msgs/include/objectpose_msgs/objectpose_msgs/msg/detail/object_pose__rosidl_typesupport_fastrtps_cpp.hpp
+[0.678s] -- Up-to-date: /home/u/work/install/objectpose_msgs/include/objectpose_msgs/objectpose_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[0.678s] -- Up-to-date: /home/u/work/install/objectpose_msgs/lib/libobjectpose_msgs__rosidl_typesupport_fastrtps_cpp.so
+[0.678s] -- Up-to-date: /home/u/work/install/objectpose_msgs/include/objectpose_msgs/objectpose_msgs
+[0.678s] -- Up-to-date: /home/u/work/install/objectpose_msgs/include/objectpose_msgs/objectpose_msgs/msg
+[0.678s] -- Up-to-date: /home/u/work/install/objectpose_msgs/include/objectpose_msgs/objectpose_msgs/msg/detail
+[0.678s] -- Up-to-date: /home/u/work/install/objectpose_msgs/include/objectpose_msgs/objectpose_msgs/msg/detail/object_pose__rosidl_typesupport_introspection_cpp.hpp
+[0.678s] -- Up-to-date: /home/u/work/install/objectpose_msgs/include/objectpose_msgs/objectpose_msgs/msg/detail/object_pose__type_support.cpp
+[0.678s] -- Up-to-date: /home/u/work/install/objectpose_msgs/lib/libobjectpose_msgs__rosidl_typesupport_introspection_cpp.so
+[0.678s] -- Up-to-date: /home/u/work/install/objectpose_msgs/lib/libobjectpose_msgs__rosidl_typesupport_cpp.so
+[0.678s] -- Up-to-date: /home/u/work/install/objectpose_msgs/share/objectpose_msgs/environment/pythonpath.sh
+[0.678s] -- Up-to-date: /home/u/work/install/objectpose_msgs/share/objectpose_msgs/environment/pythonpath.dsv
+[0.678s] -- Up-to-date: /home/u/work/install/objectpose_msgs/local/lib/python3.10/dist-packages/objectpose_msgs-0.0.0-py3.10.egg-info
+[0.678s] -- Installing: /home/u/work/install/objectpose_msgs/local/lib/python3.10/dist-packages/objectpose_msgs-0.0.0-py3.10.egg-info/dependency_links.txt
+[0.678s] -- Installing: /home/u/work/install/objectpose_msgs/local/lib/python3.10/dist-packages/objectpose_msgs-0.0.0-py3.10.egg-info/SOURCES.txt
+[0.678s] -- Installing: /home/u/work/install/objectpose_msgs/local/lib/python3.10/dist-packages/objectpose_msgs-0.0.0-py3.10.egg-info/PKG-INFO
+[0.678s] -- Installing: /home/u/work/install/objectpose_msgs/local/lib/python3.10/dist-packages/objectpose_msgs-0.0.0-py3.10.egg-info/top_level.txt
+[0.678s] -- Up-to-date: /home/u/work/install/objectpose_msgs/local/lib/python3.10/dist-packages/objectpose_msgs
+[0.678s] -- Up-to-date: /home/u/work/install/objectpose_msgs/local/lib/python3.10/dist-packages/objectpose_msgs/objectpose_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[0.678s] -- Up-to-date: /home/u/work/install/objectpose_msgs/local/lib/python3.10/dist-packages/objectpose_msgs/__init__.py
+[0.678s] -- Up-to-date: /home/u/work/install/objectpose_msgs/local/lib/python3.10/dist-packages/objectpose_msgs/_objectpose_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[0.678s] -- Up-to-date: /home/u/work/install/objectpose_msgs/local/lib/python3.10/dist-packages/objectpose_msgs/objectpose_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[0.678s] -- Up-to-date: /home/u/work/install/objectpose_msgs/local/lib/python3.10/dist-packages/objectpose_msgs/_objectpose_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[0.678s] -- Up-to-date: /home/u/work/install/objectpose_msgs/local/lib/python3.10/dist-packages/objectpose_msgs/libobjectpose_msgs__rosidl_generator_py.so
+[0.678s] -- Up-to-date: /home/u/work/install/objectpose_msgs/local/lib/python3.10/dist-packages/objectpose_msgs/msg
+[0.678s] -- Up-to-date: /home/u/work/install/objectpose_msgs/local/lib/python3.10/dist-packages/objectpose_msgs/msg/__init__.py
+[0.678s] -- Up-to-date: /home/u/work/install/objectpose_msgs/local/lib/python3.10/dist-packages/objectpose_msgs/msg/_object_pose.py
+[0.678s] -- Up-to-date: /home/u/work/install/objectpose_msgs/local/lib/python3.10/dist-packages/objectpose_msgs/msg/_object_pose_s.c
+[0.678s] -- Up-to-date: /home/u/work/install/objectpose_msgs/local/lib/python3.10/dist-packages/objectpose_msgs/objectpose_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[0.678s] -- Up-to-date: /home/u/work/install/objectpose_msgs/local/lib/python3.10/dist-packages/objectpose_msgs/_objectpose_msgs_s.ep.rosidl_typesupport_c.c
+[0.678s] Listing '/home/u/work/install/objectpose_msgs/local/lib/python3.10/dist-packages/objectpose_msgs'...
+[0.679s] Listing '/home/u/work/install/objectpose_msgs/local/lib/python3.10/dist-packages/objectpose_msgs/msg'...
+[0.686s] -- Up-to-date: /home/u/work/install/objectpose_msgs/local/lib/python3.10/dist-packages/objectpose_msgs/objectpose_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[0.686s] -- Up-to-date: /home/u/work/install/objectpose_msgs/local/lib/python3.10/dist-packages/objectpose_msgs/objectpose_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[0.686s] -- Up-to-date: /home/u/work/install/objectpose_msgs/local/lib/python3.10/dist-packages/objectpose_msgs/objectpose_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[0.686s] -- Up-to-date: /home/u/work/install/objectpose_msgs/lib/libobjectpose_msgs__rosidl_generator_py.so
+[0.687s] -- Up-to-date: /home/u/work/install/objectpose_msgs/share/objectpose_msgs/msg/ObjectPose.idl
+[0.687s] -- Up-to-date: /home/u/work/install/objectpose_msgs/share/objectpose_msgs/msg/ObjectPose.msg
+[0.687s] -- Up-to-date: /home/u/work/install/objectpose_msgs/share/ament_index/resource_index/package_run_dependencies/objectpose_msgs
+[0.687s] -- Up-to-date: /home/u/work/install/objectpose_msgs/share/ament_index/resource_index/parent_prefix_path/objectpose_msgs
+[0.687s] -- Up-to-date: /home/u/work/install/objectpose_msgs/share/objectpose_msgs/environment/ament_prefix_path.sh
+[0.687s] -- Up-to-date: /home/u/work/install/objectpose_msgs/share/objectpose_msgs/environment/ament_prefix_path.dsv
+[0.687s] -- Up-to-date: /home/u/work/install/objectpose_msgs/share/objectpose_msgs/environment/path.sh
+[0.687s] -- Up-to-date: /home/u/work/install/objectpose_msgs/share/objectpose_msgs/environment/path.dsv
+[0.687s] -- Up-to-date: /home/u/work/install/objectpose_msgs/share/objectpose_msgs/local_setup.bash
+[0.687s] -- Up-to-date: /home/u/work/install/objectpose_msgs/share/objectpose_msgs/local_setup.sh
+[0.687s] -- Up-to-date: /home/u/work/install/objectpose_msgs/share/objectpose_msgs/local_setup.zsh
+[0.687s] -- Up-to-date: /home/u/work/install/objectpose_msgs/share/objectpose_msgs/local_setup.dsv
+[0.687s] -- Installing: /home/u/work/install/objectpose_msgs/share/objectpose_msgs/package.dsv
+[0.688s] -- Up-to-date: /home/u/work/install/objectpose_msgs/share/ament_index/resource_index/packages/objectpose_msgs
+[0.688s] -- Up-to-date: /home/u/work/install/objectpose_msgs/share/objectpose_msgs/cmake/export_objectpose_msgs__rosidl_generator_cExport.cmake
+[0.688s] -- Up-to-date: /home/u/work/install/objectpose_msgs/share/objectpose_msgs/cmake/export_objectpose_msgs__rosidl_generator_cExport-noconfig.cmake
+[0.688s] -- Up-to-date: /home/u/work/install/objectpose_msgs/share/objectpose_msgs/cmake/export_objectpose_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[0.688s] -- Up-to-date: /home/u/work/install/objectpose_msgs/share/objectpose_msgs/cmake/export_objectpose_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[0.688s] -- Up-to-date: /home/u/work/install/objectpose_msgs/share/objectpose_msgs/cmake/objectpose_msgs__rosidl_typesupport_introspection_cExport.cmake
+[0.688s] -- Up-to-date: /home/u/work/install/objectpose_msgs/share/objectpose_msgs/cmake/objectpose_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[0.688s] -- Up-to-date: /home/u/work/install/objectpose_msgs/share/objectpose_msgs/cmake/objectpose_msgs__rosidl_typesupport_cExport.cmake
+[0.688s] -- Up-to-date: /home/u/work/install/objectpose_msgs/share/objectpose_msgs/cmake/objectpose_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[0.688s] -- Up-to-date: /home/u/work/install/objectpose_msgs/share/objectpose_msgs/cmake/export_objectpose_msgs__rosidl_generator_cppExport.cmake
+[0.688s] -- Up-to-date: /home/u/work/install/objectpose_msgs/share/objectpose_msgs/cmake/export_objectpose_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[0.688s] -- Up-to-date: /home/u/work/install/objectpose_msgs/share/objectpose_msgs/cmake/export_objectpose_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[0.688s] -- Up-to-date: /home/u/work/install/objectpose_msgs/share/objectpose_msgs/cmake/objectpose_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[0.688s] -- Up-to-date: /home/u/work/install/objectpose_msgs/share/objectpose_msgs/cmake/objectpose_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[0.688s] -- Up-to-date: /home/u/work/install/objectpose_msgs/share/objectpose_msgs/cmake/objectpose_msgs__rosidl_typesupport_cppExport.cmake
+[0.688s] -- Up-to-date: /home/u/work/install/objectpose_msgs/share/objectpose_msgs/cmake/objectpose_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[0.688s] -- Up-to-date: /home/u/work/install/objectpose_msgs/share/objectpose_msgs/cmake/export_objectpose_msgs__rosidl_generator_pyExport.cmake
+[0.688s] -- Up-to-date: /home/u/work/install/objectpose_msgs/share/objectpose_msgs/cmake/export_objectpose_msgs__rosidl_generator_pyExport-noconfig.cmake
+[0.688s] -- Up-to-date: /home/u/work/install/objectpose_msgs/share/objectpose_msgs/cmake/rosidl_cmake-extras.cmake
+[0.688s] -- Up-to-date: /home/u/work/install/objectpose_msgs/share/objectpose_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.688s] -- Up-to-date: /home/u/work/install/objectpose_msgs/share/objectpose_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[0.688s] -- Up-to-date: /home/u/work/install/objectpose_msgs/share/objectpose_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[0.688s] -- Up-to-date: /home/u/work/install/objectpose_msgs/share/objectpose_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[0.688s] -- Up-to-date: /home/u/work/install/objectpose_msgs/share/objectpose_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.688s] -- Up-to-date: /home/u/work/install/objectpose_msgs/share/objectpose_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[0.688s] -- Up-to-date: /home/u/work/install/objectpose_msgs/share/objectpose_msgs/cmake/objectpose_msgsConfig.cmake
+[0.688s] -- Up-to-date: /home/u/work/install/objectpose_msgs/share/objectpose_msgs/cmake/objectpose_msgsConfig-version.cmake
+[0.688s] -- Up-to-date: /home/u/work/install/objectpose_msgs/share/objectpose_msgs/package.xml
+[0.778s] Invoked command in '/home/u/work/build/objectpose_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --install /home/u/work/build/objectpose_msgs

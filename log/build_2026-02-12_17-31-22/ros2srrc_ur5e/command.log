@@ -1,0 +1,4 @@
+Invoking command in '/home/u/work/build/ros2srrc_ur5e': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/u/work/build/ros2srrc_ur5e -- -j20 -l20
+Invoked command in '/home/u/work/build/ros2srrc_ur5e' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/u/work/build/ros2srrc_ur5e -- -j20 -l20
+Invoking command in '/home/u/work/build/ros2srrc_ur5e': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/u/work/build/ros2srrc_ur5e
+Invoked command in '/home/u/work/build/ros2srrc_ur5e' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/u/work/build/ros2srrc_ur5e

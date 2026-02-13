@@ -1,0 +1,26 @@
+[0.137s] Invoking command in '/home/u/work/build/ros2srrc_ur3e': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --build /home/u/work/build/ros2srrc_ur3e -- -j20 -l20
+[0.562s] Invoked command in '/home/u/work/build/ros2srrc_ur3e' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --build /home/u/work/build/ros2srrc_ur3e -- -j20 -l20
+[0.564s] Invoking command in '/home/u/work/build/ros2srrc_ur3e': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --install /home/u/work/build/ros2srrc_ur3e
+[0.602s] -- Install configuration: ""
+[0.602s] -- Up-to-date: /home/u/work/install/ros2srrc_ur3e/share/ros2srrc_ur3e/config
+[0.602s] -- Up-to-date: /home/u/work/install/ros2srrc_ur3e/share/ros2srrc_ur3e/config/configurations.yaml
+[0.602s] -- Up-to-date: /home/u/work/install/ros2srrc_ur3e/share/ros2srrc_ur3e/urdf
+[0.602s] -- Up-to-date: /home/u/work/install/ros2srrc_ur3e/share/ros2srrc_ur3e/urdf/ur3e_robotiq_2f85.urdf.xacro
+[0.602s] -- Up-to-date: /home/u/work/install/ros2srrc_ur3e/share/ros2srrc_ur3e/urdf/ur3e.urdf.xacro
+[0.602s] -- Up-to-date: /home/u/work/install/ros2srrc_ur3e/share/ros2srrc_ur3e/urdf/ur3e_robotiq_hande.urdf.xacro
+[0.602s] -- Up-to-date: /home/u/work/install/ros2srrc_ur3e/share/ament_index/resource_index/package_run_dependencies/ros2srrc_ur3e
+[0.602s] -- Up-to-date: /home/u/work/install/ros2srrc_ur3e/share/ament_index/resource_index/parent_prefix_path/ros2srrc_ur3e
+[0.602s] -- Up-to-date: /home/u/work/install/ros2srrc_ur3e/share/ros2srrc_ur3e/environment/ament_prefix_path.sh
+[0.602s] -- Up-to-date: /home/u/work/install/ros2srrc_ur3e/share/ros2srrc_ur3e/environment/ament_prefix_path.dsv
+[0.602s] -- Up-to-date: /home/u/work/install/ros2srrc_ur3e/share/ros2srrc_ur3e/environment/path.sh
+[0.602s] -- Up-to-date: /home/u/work/install/ros2srrc_ur3e/share/ros2srrc_ur3e/environment/path.dsv
+[0.602s] -- Up-to-date: /home/u/work/install/ros2srrc_ur3e/share/ros2srrc_ur3e/local_setup.bash
+[0.602s] -- Up-to-date: /home/u/work/install/ros2srrc_ur3e/share/ros2srrc_ur3e/local_setup.sh
+[0.602s] -- Up-to-date: /home/u/work/install/ros2srrc_ur3e/share/ros2srrc_ur3e/local_setup.zsh
+[0.603s] -- Up-to-date: /home/u/work/install/ros2srrc_ur3e/share/ros2srrc_ur3e/local_setup.dsv
+[0.603s] -- Installing: /home/u/work/install/ros2srrc_ur3e/share/ros2srrc_ur3e/package.dsv
+[0.603s] -- Up-to-date: /home/u/work/install/ros2srrc_ur3e/share/ament_index/resource_index/packages/ros2srrc_ur3e
+[0.603s] -- Up-to-date: /home/u/work/install/ros2srrc_ur3e/share/ros2srrc_ur3e/cmake/ros2srrc_ur3eConfig.cmake
+[0.603s] -- Up-to-date: /home/u/work/install/ros2srrc_ur3e/share/ros2srrc_ur3e/cmake/ros2srrc_ur3eConfig-version.cmake
+[0.603s] -- Up-to-date: /home/u/work/install/ros2srrc_ur3e/share/ros2srrc_ur3e/package.xml
+[0.700s] Invoked command in '/home/u/work/build/ros2srrc_ur3e' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --install /home/u/work/build/ros2srrc_ur3e

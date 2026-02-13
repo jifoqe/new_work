@@ -1,0 +1,27 @@
+[0.104s] Invoking command in '/home/u/work/build/abb_egm_rws_managers': CMAKE_MODULE_PATH=/home/u/work/install/abb_librws/share/abb_librws/cmake CMAKE_PREFIX_PATH=/home/u/work/install/abb_librws:/home/u/work/install/abb_libegm:/opt/ros/humble LD_LIBRARY_PATH=/home/u/work/install/abb_librws/lib:/home/u/work/install/abb_libegm/lib:${LD_LIBRARY_PATH} PKG_CONFIG_PATH=/home/u/work/install/abb_librws/lib/x86_64-linux-gnu/pkgconfig:/home/u/work/install/abb_librws/lib/pkgconfig:/home/u/work/install/abb_libegm/lib/x86_64-linux-gnu/pkgconfig:/home/u/work/install/abb_libegm/lib/pkgconfig /usr/bin/cmake --build /home/u/work/build/abb_egm_rws_managers -- -j20 -l20
+[0.124s] [35m[1mConsolidate compiler generated dependencies of target abb_egm_rws_managers[0m
+[0.155s] [ 14%] [32mBuilding CXX object CMakeFiles/abb_egm_rws_managers.dir/src/system_data_parser.cpp.o[0m
+[0.155s] [ 28%] [32mBuilding CXX object CMakeFiles/abb_egm_rws_managers.dir/src/rws_manager.cpp.o[0m
+[19.423s] [ 42%] [32m[1mLinking CXX shared library libabb_egm_rws_managers.so[0m
+[19.628s] [100%] Built target abb_egm_rws_managers
+[19.648s] Invoked command in '/home/u/work/build/abb_egm_rws_managers' returned '0': CMAKE_MODULE_PATH=/home/u/work/install/abb_librws/share/abb_librws/cmake CMAKE_PREFIX_PATH=/home/u/work/install/abb_librws:/home/u/work/install/abb_libegm:/opt/ros/humble LD_LIBRARY_PATH=/home/u/work/install/abb_librws/lib:/home/u/work/install/abb_libegm/lib:${LD_LIBRARY_PATH} PKG_CONFIG_PATH=/home/u/work/install/abb_librws/lib/x86_64-linux-gnu/pkgconfig:/home/u/work/install/abb_librws/lib/pkgconfig:/home/u/work/install/abb_libegm/lib/x86_64-linux-gnu/pkgconfig:/home/u/work/install/abb_libegm/lib/pkgconfig /usr/bin/cmake --build /home/u/work/build/abb_egm_rws_managers -- -j20 -l20
+[19.650s] Invoking command in '/home/u/work/build/abb_egm_rws_managers': CMAKE_MODULE_PATH=/home/u/work/install/abb_librws/share/abb_librws/cmake CMAKE_PREFIX_PATH=/home/u/work/install/abb_librws:/home/u/work/install/abb_libegm:/opt/ros/humble LD_LIBRARY_PATH=/home/u/work/install/abb_librws/lib:/home/u/work/install/abb_libegm/lib:${LD_LIBRARY_PATH} PKG_CONFIG_PATH=/home/u/work/install/abb_librws/lib/x86_64-linux-gnu/pkgconfig:/home/u/work/install/abb_librws/lib/pkgconfig:/home/u/work/install/abb_libegm/lib/x86_64-linux-gnu/pkgconfig:/home/u/work/install/abb_libegm/lib/pkgconfig /usr/bin/cmake --install /home/u/work/build/abb_egm_rws_managers
+[19.657s] -- Install configuration: "RelWithDebInfo"
+[19.657s] -- Installing: /home/u/work/install/abb_egm_rws_managers/include
+[19.657s] -- Installing: /home/u/work/install/abb_egm_rws_managers/include/abb_egm_rws_managers
+[19.657s] -- Installing: /home/u/work/install/abb_egm_rws_managers/include/abb_egm_rws_managers/utilities.h
+[19.657s] -- Installing: /home/u/work/install/abb_egm_rws_managers/include/abb_egm_rws_managers/egm_manager.h
+[19.657s] -- Installing: /home/u/work/install/abb_egm_rws_managers/include/abb_egm_rws_managers/rws_manager.h
+[19.657s] -- Installing: /home/u/work/install/abb_egm_rws_managers/include/abb_egm_rws_managers/system_data_parser.h
+[19.658s] -- Installing: /home/u/work/install/abb_egm_rws_managers/include/abb_egm_rws_managers/data_containers.h
+[19.658s] -- Installing: /home/u/work/install/abb_egm_rws_managers/include/abb_egm_rws_managers/robot_controller_description.proto
+[19.658s] -- Installing: /home/u/work/install/abb_egm_rws_managers/include/abb_egm_rws_managers/robot_controller_description.pb.h
+[19.659s] -- Installing: /home/u/work/install/abb_egm_rws_managers/include/abb_egm_rws_managers/abb_egm_rws_managers_export.h
+[19.659s] -- Installing: /home/u/work/install/abb_egm_rws_managers/share/abb_egm_rws_managers/abb_egm_rws_managersConfig.cmake
+[19.659s] -- Installing: /home/u/work/install/abb_egm_rws_managers/share/abb_egm_rws_managers/abb_egm_rws_managersConfigVersion.cmake
+[19.659s] -- Installing: /home/u/work/install/abb_egm_rws_managers/share/abb_egm_rws_managers/package.xml
+[19.659s] -- Installing: /home/u/work/install/abb_egm_rws_managers/lib/libabb_egm_rws_managers.so
+[19.665s] -- Set runtime path of "/home/u/work/install/abb_egm_rws_managers/lib/libabb_egm_rws_managers.so" to ""
+[19.665s] -- Installing: /home/u/work/install/abb_egm_rws_managers/share/abb_egm_rws_managers/abb_egm_rws_managersTargets.cmake
+[19.665s] -- Installing: /home/u/work/install/abb_egm_rws_managers/share/abb_egm_rws_managers/abb_egm_rws_managersTargets-relwithdebinfo.cmake
+[19.667s] Invoked command in '/home/u/work/build/abb_egm_rws_managers' returned '0': CMAKE_MODULE_PATH=/home/u/work/install/abb_librws/share/abb_librws/cmake CMAKE_PREFIX_PATH=/home/u/work/install/abb_librws:/home/u/work/install/abb_libegm:/opt/ros/humble LD_LIBRARY_PATH=/home/u/work/install/abb_librws/lib:/home/u/work/install/abb_libegm/lib:${LD_LIBRARY_PATH} PKG_CONFIG_PATH=/home/u/work/install/abb_librws/lib/x86_64-linux-gnu/pkgconfig:/home/u/work/install/abb_librws/lib/pkgconfig:/home/u/work/install/abb_libegm/lib/x86_64-linux-gnu/pkgconfig:/home/u/work/install/abb_libegm/lib/pkgconfig /usr/bin/cmake --install /home/u/work/build/abb_egm_rws_managers

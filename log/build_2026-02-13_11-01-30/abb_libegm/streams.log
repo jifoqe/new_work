@@ -1,0 +1,29 @@
+[0.087s] Invoking command in '/home/u/work/build/abb_libegm': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --build /home/u/work/build/abb_libegm -- -j20 -l20
+[0.167s] [100%] Built target abb_libegm
+[0.312s] Invoked command in '/home/u/work/build/abb_libegm' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --build /home/u/work/build/abb_libegm -- -j20 -l20
+[0.313s] Invoking command in '/home/u/work/build/abb_libegm': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --install /home/u/work/build/abb_libegm
+[0.399s] -- Install configuration: ""
+[0.399s] -- Up-to-date: /home/u/work/install/abb_libegm/include
+[0.399s] -- Up-to-date: /home/u/work/install/abb_libegm/include/abb_libegm
+[0.399s] -- Up-to-date: /home/u/work/install/abb_libegm/include/abb_libegm/egm_common.h
+[0.399s] -- Up-to-date: /home/u/work/install/abb_libegm/include/abb_libegm/egm_base_interface.h
+[0.399s] -- Up-to-date: /home/u/work/install/abb_libegm/include/abb_libegm/egm_trajectory_interface.h
+[0.401s] -- Up-to-date: /home/u/work/install/abb_libegm/include/abb_libegm/egm_common_auxiliary.h
+[0.401s] -- Up-to-date: /home/u/work/install/abb_libegm/include/abb_libegm/egm_controller_interface.h
+[0.401s] -- Up-to-date: /home/u/work/install/abb_libegm/include/abb_libegm/egm_udp_server.h
+[0.401s] -- Up-to-date: /home/u/work/install/abb_libegm/include/abb_libegm/egm_interpolator.h
+[0.401s] -- Up-to-date: /home/u/work/install/abb_libegm/include/abb_libegm/egm_logger.h
+[0.401s] -- Up-to-date: /home/u/work/install/abb_libegm/include/abb_libegm/egm.proto
+[0.401s] -- Up-to-date: /home/u/work/install/abb_libegm/include/abb_libegm/egm_wrapper.proto
+[0.401s] -- Up-to-date: /home/u/work/install/abb_libegm/include/abb_libegm/egm_wrapper_trajectory.proto
+[0.401s] -- Up-to-date: /home/u/work/install/abb_libegm/include/abb_libegm/egm.pb.h
+[0.401s] -- Up-to-date: /home/u/work/install/abb_libegm/include/abb_libegm/egm_wrapper.pb.h
+[0.402s] -- Up-to-date: /home/u/work/install/abb_libegm/include/abb_libegm/egm_wrapper_trajectory.pb.h
+[0.402s] -- Up-to-date: /home/u/work/install/abb_libegm/include/abb_libegm/abb_libegm_export.h
+[0.402s] -- Up-to-date: /home/u/work/install/abb_libegm/lib/libabb_libegm.so
+[0.402s] -- Up-to-date: /home/u/work/install/abb_libegm/share/abb_libegm/abb_libegmConfig.cmake
+[0.402s] -- Up-to-date: /home/u/work/install/abb_libegm/share/abb_libegm/abb_libegmConfigVersion.cmake
+[0.402s] -- Up-to-date: /home/u/work/install/abb_libegm/share/abb_libegm/package.xml
+[0.402s] -- Up-to-date: /home/u/work/install/abb_libegm/share/abb_libegm/abb_libegmTargets.cmake
+[0.402s] -- Up-to-date: /home/u/work/install/abb_libegm/share/abb_libegm/abb_libegmTargets-noconfig.cmake
+[0.503s] Invoked command in '/home/u/work/build/abb_libegm' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --install /home/u/work/build/abb_libegm

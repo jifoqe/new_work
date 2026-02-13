@@ -1,0 +1,17 @@
+/home/u/work/install/ros2srrc_rx160/share/ros2srrc_rx160/config/configurations.yaml
+/home/u/work/install/ros2srrc_rx160/share/ros2srrc_rx160/urdf/rx160.urdf.xacro
+/home/u/work/install/ros2srrc_rx160/share/ament_index/resource_index/package_run_dependencies/ros2srrc_rx160
+/home/u/work/install/ros2srrc_rx160/share/ament_index/resource_index/parent_prefix_path/ros2srrc_rx160
+/home/u/work/install/ros2srrc_rx160/share/ros2srrc_rx160/environment/ament_prefix_path.sh
+/home/u/work/install/ros2srrc_rx160/share/ros2srrc_rx160/environment/ament_prefix_path.dsv
+/home/u/work/install/ros2srrc_rx160/share/ros2srrc_rx160/environment/path.sh
+/home/u/work/install/ros2srrc_rx160/share/ros2srrc_rx160/environment/path.dsv
+/home/u/work/install/ros2srrc_rx160/share/ros2srrc_rx160/local_setup.bash
+/home/u/work/install/ros2srrc_rx160/share/ros2srrc_rx160/local_setup.sh
+/home/u/work/install/ros2srrc_rx160/share/ros2srrc_rx160/local_setup.zsh
+/home/u/work/install/ros2srrc_rx160/share/ros2srrc_rx160/local_setup.dsv
+/home/u/work/install/ros2srrc_rx160/share/ros2srrc_rx160/package.dsv
+/home/u/work/install/ros2srrc_rx160/share/ament_index/resource_index/packages/ros2srrc_rx160
+/home/u/work/install/ros2srrc_rx160/share/ros2srrc_rx160/cmake/ros2srrc_rx160Config.cmake
+/home/u/work/install/ros2srrc_rx160/share/ros2srrc_rx160/cmake/ros2srrc_rx160Config-version.cmake
+/home/u/work/install/ros2srrc_rx160/share/ros2srrc_rx160/package.xml

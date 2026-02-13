@@ -1,0 +1,25 @@
+[0.074s] Invoking command in '/home/u/work/build/ros2srrc_irb6640': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --build /home/u/work/build/ros2srrc_irb6640 -- -j20 -l20
+[0.230s] Invoked command in '/home/u/work/build/ros2srrc_irb6640' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --build /home/u/work/build/ros2srrc_irb6640 -- -j20 -l20
+[0.231s] Invoking command in '/home/u/work/build/ros2srrc_irb6640': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --install /home/u/work/build/ros2srrc_irb6640
+[0.275s] -- Install configuration: ""
+[0.275s] -- Up-to-date: /home/u/work/install/ros2srrc_irb6640/share/ros2srrc_irb6640/config
+[0.275s] -- Up-to-date: /home/u/work/install/ros2srrc_irb6640/share/ros2srrc_irb6640/config/configurations.yaml
+[0.275s] -- Up-to-date: /home/u/work/install/ros2srrc_irb6640/share/ros2srrc_irb6640/urdf
+[0.275s] -- Up-to-date: /home/u/work/install/ros2srrc_irb6640/share/ros2srrc_irb6640/urdf/irb6640.urdf.xacro
+[0.275s] -- Up-to-date: /home/u/work/install/ros2srrc_irb6640/share/ros2srrc_irb6640/urdf/irb6640_gpp5010nc.urdf.xacro
+[0.275s] -- Up-to-date: /home/u/work/install/ros2srrc_irb6640/share/ament_index/resource_index/package_run_dependencies/ros2srrc_irb6640
+[0.275s] -- Up-to-date: /home/u/work/install/ros2srrc_irb6640/share/ament_index/resource_index/parent_prefix_path/ros2srrc_irb6640
+[0.275s] -- Up-to-date: /home/u/work/install/ros2srrc_irb6640/share/ros2srrc_irb6640/environment/ament_prefix_path.sh
+[0.275s] -- Up-to-date: /home/u/work/install/ros2srrc_irb6640/share/ros2srrc_irb6640/environment/ament_prefix_path.dsv
+[0.275s] -- Up-to-date: /home/u/work/install/ros2srrc_irb6640/share/ros2srrc_irb6640/environment/path.sh
+[0.275s] -- Up-to-date: /home/u/work/install/ros2srrc_irb6640/share/ros2srrc_irb6640/environment/path.dsv
+[0.275s] -- Up-to-date: /home/u/work/install/ros2srrc_irb6640/share/ros2srrc_irb6640/local_setup.bash
+[0.275s] -- Up-to-date: /home/u/work/install/ros2srrc_irb6640/share/ros2srrc_irb6640/local_setup.sh
+[0.275s] -- Up-to-date: /home/u/work/install/ros2srrc_irb6640/share/ros2srrc_irb6640/local_setup.zsh
+[0.275s] -- Up-to-date: /home/u/work/install/ros2srrc_irb6640/share/ros2srrc_irb6640/local_setup.dsv
+[0.276s] -- Installing: /home/u/work/install/ros2srrc_irb6640/share/ros2srrc_irb6640/package.dsv
+[0.276s] -- Up-to-date: /home/u/work/install/ros2srrc_irb6640/share/ament_index/resource_index/packages/ros2srrc_irb6640
+[0.276s] -- Up-to-date: /home/u/work/install/ros2srrc_irb6640/share/ros2srrc_irb6640/cmake/ros2srrc_irb6640Config.cmake
+[0.276s] -- Up-to-date: /home/u/work/install/ros2srrc_irb6640/share/ros2srrc_irb6640/cmake/ros2srrc_irb6640Config-version.cmake
+[0.276s] -- Up-to-date: /home/u/work/install/ros2srrc_irb6640/share/ros2srrc_irb6640/package.xml
+[0.384s] Invoked command in '/home/u/work/build/ros2srrc_irb6640' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/u/work/install/tm_mod_urdf:/home/u/work/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --install /home/u/work/build/ros2srrc_irb6640

@@ -1,0 +1,233 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-dac064374770c9182273.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				},
+				{
+					"build" : "linkpose_msgs__py",
+					"jsonFile" : "directory-linkpose_msgs__py-e45ef01f1486661c1280.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/u/work/build/linkpose_msgs/linkpose_msgs__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "linkpose_msgs",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_linkpose_msgs_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_linkpose_msgs_egg-7244bcd2893843da644a.json",
+					"name" : "ament_cmake_python_build_linkpose_msgs_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_linkpose_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_linkpose_msgs-2080b867df18b7a976dc.json",
+					"name" : "ament_cmake_python_copy_linkpose_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "linkpose_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-linkpose_msgs-2bbfe988913968eac85f.json",
+					"name" : "linkpose_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "linkpose_msgs__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-linkpose_msgs__cpp-248d70e0d5b1eec3ee3e.json",
+					"name" : "linkpose_msgs__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "linkpose_msgs__py::@7dd8b489efb6c06d976d",
+					"jsonFile" : "target-linkpose_msgs__py-06a9eb130350e4e3eb29.json",
+					"name" : "linkpose_msgs__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "linkpose_msgs__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-linkpose_msgs__rosidl_generator_c-f60b6f3cbe5f61b5f7a5.json",
+					"name" : "linkpose_msgs__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "linkpose_msgs__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-linkpose_msgs__rosidl_generator_py-47fcb9a2170fa878ef48.json",
+					"name" : "linkpose_msgs__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "linkpose_msgs__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-linkpose_msgs__rosidl_typesupport_c-16455a5595263b2edc0d.json",
+					"name" : "linkpose_msgs__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "linkpose_msgs__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-linkpose_msgs__rosidl_typesupport_c__pyext-17b65e9712b8b4c83f42.json",
+					"name" : "linkpose_msgs__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "linkpose_msgs__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-linkpose_msgs__rosidl_typesupport_cpp-a99cff89338df456a00a.json",
+					"name" : "linkpose_msgs__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "linkpose_msgs__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-linkpose_msgs__rosidl_typesupport_fastrtps_c-8d0f44007c3bc77d8276.json",
+					"name" : "linkpose_msgs__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "linkpose_msgs__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-linkpose_msgs__rosidl_typesupport_fastrtps_c__pyext-e434f7ee05b842a3209f.json",
+					"name" : "linkpose_msgs__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "linkpose_msgs__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-linkpose_msgs__rosidl_typesupport_fastrtps_cpp-bf1dfa71bdf2276a3467.json",
+					"name" : "linkpose_msgs__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "linkpose_msgs__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-linkpose_msgs__rosidl_typesupport_introspection_c-e0a7b054ad9e5cb573a0.json",
+					"name" : "linkpose_msgs__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "linkpose_msgs__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-linkpose_msgs__rosidl_typesupport_introspection_c__pyext-62b8530a3355ca6f0c45.json",
+					"name" : "linkpose_msgs__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "linkpose_msgs__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-linkpose_msgs__rosidl_typesupport_introspection_cpp-fffb144598f4664befde.json",
+					"name" : "linkpose_msgs__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "linkpose_msgs_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-linkpose_msgs_uninstall-27d9b04cb8d2d8b342c2.json",
+					"name" : "linkpose_msgs_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-c3c27cb90afc9954bde6.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/u/work/build/linkpose_msgs",
+		"source" : "/home/u/work/src/IFRA_LinkPose/linkpose_msgs"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

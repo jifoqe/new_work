@@ -1,0 +1,22 @@
+[0.815s] Invoking command in '/home/u/work/src/tmr_ros2/techman_robot_get_status': PYTHONPATH=/home/u/work/build/tm_get_status/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/u/work/install/tm_get_status/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/tm_get_status build --build-base /home/u/work/build/tm_get_status/build install --record /home/u/work/build/tm_get_status/install.log --single-version-externally-managed install_data
+[0.979s] running egg_info
+[0.979s] writing ../../../build/tm_get_status/tm_get_status.egg-info/PKG-INFO
+[0.980s] writing dependency_links to ../../../build/tm_get_status/tm_get_status.egg-info/dependency_links.txt
+[0.980s] writing entry points to ../../../build/tm_get_status/tm_get_status.egg-info/entry_points.txt
+[0.980s] writing requirements to ../../../build/tm_get_status/tm_get_status.egg-info/requires.txt
+[0.980s] writing top-level names to ../../../build/tm_get_status/tm_get_status.egg-info/top_level.txt
+[0.981s] reading manifest file '../../../build/tm_get_status/tm_get_status.egg-info/SOURCES.txt'
+[0.981s] writing manifest file '../../../build/tm_get_status/tm_get_status.egg-info/SOURCES.txt'
+[0.981s] running build
+[0.981s] running build_py
+[0.981s] running install
+[0.981s] running install_lib
+[0.982s] running install_data
+[0.982s] running install_egg_info
+[0.984s] removing '/home/u/work/install/tm_get_status/lib/python3.10/site-packages/tm_get_status-1.0.1-py3.10.egg-info' (and everything under it)
+[0.984s] Copying ../../../build/tm_get_status/tm_get_status.egg-info to /home/u/work/install/tm_get_status/lib/python3.10/site-packages/tm_get_status-1.0.1-py3.10.egg-info
+[0.984s] running install_scripts
+[0.997s] Installing image_talker script to /home/u/work/install/tm_get_status/lib/tm_get_status
+[0.998s] Installing status_talker script to /home/u/work/install/tm_get_status/lib/tm_get_status
+[0.998s] writing list of installed files to '/home/u/work/build/tm_get_status/install.log'
+[1.043s] Invoked command in '/home/u/work/src/tmr_ros2/techman_robot_get_status' returned '0': PYTHONPATH=/home/u/work/build/tm_get_status/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/u/work/install/tm_get_status/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/tm_get_status build --build-base /home/u/work/build/tm_get_status/build install --record /home/u/work/build/tm_get_status/install.log --single-version-externally-managed install_data
